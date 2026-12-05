@@ -1,0 +1,4 @@
+# iCalendar payloads must keep CRLF line endings (RFC 5545), so Git must not
+# normalise them to LF.
+*.ics -text
+*.sh text eol=lf

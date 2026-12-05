@@ -6,13 +6,19 @@ METHOD:PUBLISH
 X-WR-CALNAME:ICC Test Cricket
 BEGIN:VEVENT
 UID:ca-40185-day-1@ical.ndrwstn.github.io
-DTSTAMP:20261205T185550Z
+DTSTAMP:20261205T193816Z
 DTSTART:20261209T022000Z
 DTEND:20261209T092000Z
 SUMMARY:Australia v. New Zealand — 1st Test — Day 1
-LOCATION:Perth Stadium\, 333 Victoria Park Drive\, Burswood WA 6100\, Australia
-DESCRIPTION:Series: Australia v New Zealand Tests 2026-27 - Men\nScheduled day estimate\; actual play may change due to weather\, light\, or match conditions.\nTimes use the board's scheduled match start where provided.\nOfficial board source: https://www.cricket.com.au/matches/series/CA:4605/australia-v-new-zealand-tests-2026-27-men
-URL:https://www.cricket.com.au/matches/series/CA:4605/australia-v-new-zealand-tests-2026-27-men
+LOCATION:Perth Stadium\, 333 Victoria Park Drive\, Burswood WA 6100\, Austr
+ alia
+DESCRIPTION:Series: Australia v New Zealand Tests 2026-27 - Men\nScheduled 
+ day estimate\; actual play may change due to weather\, light\, or match co
+ nditions.\nTimes use the board's scheduled match start where provided.\nOf
+ ficial board source: https://www.cricket.com.au/matches/series/CA:4605/aus
+ tralia-v-new-zealand-tests-2026-27-men
+URL:https://www.cricket.com.au/matches/series/CA:4605/australia-v-new-zeala
+ nd-tests-2026-27-men
 STATUS:CONFIRMED
 BEGIN:VALARM
 TRIGGER:PT0M
@@ -22,13 +28,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ca-40185-day-2@ical.ndrwstn.github.io
-DTSTAMP:20261205T185550Z
+DTSTAMP:20261205T193816Z
 DTSTART:20261210T022000Z
 DTEND:20261210T092000Z
 SUMMARY:Australia v. New Zealand — 1st Test — Day 2
-LOCATION:Perth Stadium\, 333 Victoria Park Drive\, Burswood WA 6100\, Australia
-DESCRIPTION:Series: Australia v New Zealand Tests 2026-27 - Men\nScheduled day estimate\; actual play may change due to weather\, light\, or match conditions.\nTimes use the board's scheduled match start where provided.\nOfficial board source: https://www.cricket.com.au/matches/series/CA:4605/australia-v-new-zealand-tests-2026-27-men
-URL:https://www.cricket.com.au/matches/series/CA:4605/australia-v-new-zealand-tests-2026-27-men
+LOCATION:Perth Stadium\, 333 Victoria Park Drive\, Burswood WA 6100\, Austr
+ alia
+DESCRIPTION:Series: Australia v New Zealand Tests 2026-27 - Men\nScheduled 
+ day estimate\; actual play may change due to weather\, light\, or match co
+ nditions.\nTimes use the board's scheduled match start where provided.\nOf
+ ficial board source: https://www.cricket.com.au/matches/series/CA:4605/aus
+ tralia-v-new-zealand-tests-2026-27-men
+URL:https://www.cricket.com.au/matches/series/CA:4605/australia-v-new-zeala
+ nd-tests-2026-27-men
 STATUS:CONFIRMED
 BEGIN:VALARM
 TRIGGER:PT0M
@@ -38,13 +50,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ca-40185-day-3@ical.ndrwstn.github.io
-DTSTAMP:20261205T185550Z
+DTSTAMP:20261205T193816Z
 DTSTART:20261211T022000Z
 DTEND:20261211T092000Z
 SUMMARY:Australia v. New Zealand — 1st Test — Day 3
-LOCATION:Perth Stadium\, 333 Victoria Park Drive\, Burswood WA 6100\, Australia
-DESCRIPTION:Series: Australia v New Zealand Tests 2026-27 - Men\nScheduled day estimate\; actual play may change due to weather\, light\, or match conditions.\nTimes use the board's scheduled match start where provided.\nOfficial board source: https://www.cricket.com.au/matches/series/CA:4605/australia-v-new-zealand-tests-2026-27-men
-URL:https://www.cricket.com.au/matches/series/CA:4605/australia-v-new-zealand-tests-2026-27-men
+LOCATION:Perth Stadium\, 333 Victoria Park Drive\, Burswood WA 6100\, Austr
+ alia
+DESCRIPTION:Series: Australia v New Zealand Tests 2026-27 - Men\nScheduled 
+ day estimate\; actual play may change due to weather\, light\, or match co
+ nditions.\nTimes use the board's scheduled match start where provided.\nOf
+ ficial board source: https://www.cricket.com.au/matches/series/CA:4605/aus
+ tralia-v-new-zealand-tests-2026-27-men
+URL:https://www.cricket.com.au/matches/series/CA:4605/australia-v-new-zeala
+ nd-tests-2026-27-men
 STATUS:CONFIRMED
 BEGIN:VALARM
 TRIGGER:PT0M
@@ -54,13 +72,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ca-40185-day-4@ical.ndrwstn.github.io
-DTSTAMP:20261205T185550Z
+DTSTAMP:20261205T193816Z
 DTSTART:20261212T022000Z
 DTEND:20261212T092000Z
 SUMMARY:Australia v. New Zealand — 1st Test — Day 4
-LOCATION:Perth Stadium\, 333 Victoria Park Drive\, Burswood WA 6100\, Australia
-DESCRIPTION:Series: Australia v New Zealand Tests 2026-27 - Men\nScheduled day estimate\; actual play may change due to weather\, light\, or match conditions.\nTimes use the board's scheduled match start where provided.\nOfficial board source: https://www.cricket.com.au/matches/series/CA:4605/australia-v-new-zealand-tests-2026-27-men
-URL:https://www.cricket.com.au/matches/series/CA:4605/australia-v-new-zealand-tests-2026-27-men
+LOCATION:Perth Stadium\, 333 Victoria Park Drive\, Burswood WA 6100\, Austr
+ alia
+DESCRIPTION:Series: Australia v New Zealand Tests 2026-27 - Men\nScheduled 
+ day estimate\; actual play may change due to weather\, light\, or match co
+ nditions.\nTimes use the board's scheduled match start where provided.\nOf
+ ficial board source: https://www.cricket.com.au/matches/series/CA:4605/aus
+ tralia-v-new-zealand-tests-2026-27-men
+URL:https://www.cricket.com.au/matches/series/CA:4605/australia-v-new-zeala
+ nd-tests-2026-27-men
 STATUS:CONFIRMED
 BEGIN:VALARM
 TRIGGER:PT0M
@@ -70,13 +94,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ca-40185-day-5@ical.ndrwstn.github.io
-DTSTAMP:20261205T185550Z
+DTSTAMP:20261205T193816Z
 DTSTART:20261213T022000Z
 DTEND:20261213T092000Z
 SUMMARY:Australia v. New Zealand — 1st Test — Day 5
-LOCATION:Perth Stadium\, 333 Victoria Park Drive\, Burswood WA 6100\, Australia
-DESCRIPTION:Series: Australia v New Zealand Tests 2026-27 - Men\nScheduled day estimate\; actual play may change due to weather\, light\, or match conditions.\nTimes use the board's scheduled match start where provided.\nOfficial board source: https://www.cricket.com.au/matches/series/CA:4605/australia-v-new-zealand-tests-2026-27-men
-URL:https://www.cricket.com.au/matches/series/CA:4605/australia-v-new-zealand-tests-2026-27-men
+LOCATION:Perth Stadium\, 333 Victoria Park Drive\, Burswood WA 6100\, Austr
+ alia
+DESCRIPTION:Series: Australia v New Zealand Tests 2026-27 - Men\nScheduled 
+ day estimate\; actual play may change due to weather\, light\, or match co
+ nditions.\nTimes use the board's scheduled match start where provided.\nOf
+ ficial board source: https://www.cricket.com.au/matches/series/CA:4605/aus
+ tralia-v-new-zealand-tests-2026-27-men
+URL:https://www.cricket.com.au/matches/series/CA:4605/australia-v-new-zeala
+ nd-tests-2026-27-men
 STATUS:CONFIRMED
 BEGIN:VALARM
 TRIGGER:PT0M
@@ -86,13 +116,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ca-40186-day-1@ical.ndrwstn.github.io
-DTSTAMP:20261205T185550Z
+DTSTAMP:20261205T193816Z
 DTSTART:20261217T003000Z
 DTEND:20261217T073000Z
 SUMMARY:Australia v. New Zealand — 2nd Test — Day 1
-LOCATION:Adelaide Oval\, War Memorial Drive\, North Adelaide SA 5006\, Australia
-DESCRIPTION:Series: Australia v New Zealand Tests 2026-27 - Men\nScheduled day estimate\; actual play may change due to weather\, light\, or match conditions.\nTimes use the board's scheduled match start where provided.\nOfficial board source: https://www.cricket.com.au/matches/series/CA:4605/australia-v-new-zealand-tests-2026-27-men
-URL:https://www.cricket.com.au/matches/series/CA:4605/australia-v-new-zealand-tests-2026-27-men
+LOCATION:Adelaide Oval\, War Memorial Drive\, North Adelaide SA 5006\, Aust
+ ralia
+DESCRIPTION:Series: Australia v New Zealand Tests 2026-27 - Men\nScheduled 
+ day estimate\; actual play may change due to weather\, light\, or match co
+ nditions.\nTimes use the board's scheduled match start where provided.\nOf
+ ficial board source: https://www.cricket.com.au/matches/series/CA:4605/aus
+ tralia-v-new-zealand-tests-2026-27-men
+URL:https://www.cricket.com.au/matches/series/CA:4605/australia-v-new-zeala
+ nd-tests-2026-27-men
 STATUS:CONFIRMED
 BEGIN:VALARM
 TRIGGER:PT0M
@@ -102,13 +138,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ca-40186-day-2@ical.ndrwstn.github.io
-DTSTAMP:20261205T185550Z
+DTSTAMP:20261205T193816Z
 DTSTART:20261218T003000Z
 DTEND:20261218T073000Z
 SUMMARY:Australia v. New Zealand — 2nd Test — Day 2
-LOCATION:Adelaide Oval\, War Memorial Drive\, North Adelaide SA 5006\, Australia
-DESCRIPTION:Series: Australia v New Zealand Tests 2026-27 - Men\nScheduled day estimate\; actual play may change due to weather\, light\, or match conditions.\nTimes use the board's scheduled match start where provided.\nOfficial board source: https://www.cricket.com.au/matches/series/CA:4605/australia-v-new-zealand-tests-2026-27-men
-URL:https://www.cricket.com.au/matches/series/CA:4605/australia-v-new-zealand-tests-2026-27-men
+LOCATION:Adelaide Oval\, War Memorial Drive\, North Adelaide SA 5006\, Aust
+ ralia
+DESCRIPTION:Series: Australia v New Zealand Tests 2026-27 - Men\nScheduled 
+ day estimate\; actual play may change due to weather\, light\, or match co
+ nditions.\nTimes use the board's scheduled match start where provided.\nOf
+ ficial board source: https://www.cricket.com.au/matches/series/CA:4605/aus
+ tralia-v-new-zealand-tests-2026-27-men
+URL:https://www.cricket.com.au/matches/series/CA:4605/australia-v-new-zeala
+ nd-tests-2026-27-men
 STATUS:CONFIRMED
 BEGIN:VALARM
 TRIGGER:PT0M
@@ -118,13 +160,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ca-40186-day-3@ical.ndrwstn.github.io
-DTSTAMP:20261205T185550Z
+DTSTAMP:20261205T193816Z
 DTSTART:20261219T003000Z
 DTEND:20261219T073000Z
 SUMMARY:Australia v. New Zealand — 2nd Test — Day 3
-LOCATION:Adelaide Oval\, War Memorial Drive\, North Adelaide SA 5006\, Australia
-DESCRIPTION:Series: Australia v New Zealand Tests 2026-27 - Men\nScheduled day estimate\; actual play may change due to weather\, light\, or match conditions.\nTimes use the board's scheduled match start where provided.\nOfficial board source: https://www.cricket.com.au/matches/series/CA:4605/australia-v-new-zealand-tests-2026-27-men
-URL:https://www.cricket.com.au/matches/series/CA:4605/australia-v-new-zealand-tests-2026-27-men
+LOCATION:Adelaide Oval\, War Memorial Drive\, North Adelaide SA 5006\, Aust
+ ralia
+DESCRIPTION:Series: Australia v New Zealand Tests 2026-27 - Men\nScheduled 
+ day estimate\; actual play may change due to weather\, light\, or match co
+ nditions.\nTimes use the board's scheduled match start where provided.\nOf
+ ficial board source: https://www.cricket.com.au/matches/series/CA:4605/aus
+ tralia-v-new-zealand-tests-2026-27-men
+URL:https://www.cricket.com.au/matches/series/CA:4605/australia-v-new-zeala
+ nd-tests-2026-27-men
 STATUS:CONFIRMED
 BEGIN:VALARM
 TRIGGER:PT0M
@@ -134,13 +182,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ca-40186-day-4@ical.ndrwstn.github.io
-DTSTAMP:20261205T185550Z
+DTSTAMP:20261205T193816Z
 DTSTART:20261220T003000Z
 DTEND:20261220T073000Z
 SUMMARY:Australia v. New Zealand — 2nd Test — Day 4
-LOCATION:Adelaide Oval\, War Memorial Drive\, North Adelaide SA 5006\, Australia
-DESCRIPTION:Series: Australia v New Zealand Tests 2026-27 - Men\nScheduled day estimate\; actual play may change due to weather\, light\, or match conditions.\nTimes use the board's scheduled match start where provided.\nOfficial board source: https://www.cricket.com.au/matches/series/CA:4605/australia-v-new-zealand-tests-2026-27-men
-URL:https://www.cricket.com.au/matches/series/CA:4605/australia-v-new-zealand-tests-2026-27-men
+LOCATION:Adelaide Oval\, War Memorial Drive\, North Adelaide SA 5006\, Aust
+ ralia
+DESCRIPTION:Series: Australia v New Zealand Tests 2026-27 - Men\nScheduled 
+ day estimate\; actual play may change due to weather\, light\, or match co
+ nditions.\nTimes use the board's scheduled match start where provided.\nOf
+ ficial board source: https://www.cricket.com.au/matches/series/CA:4605/aus
+ tralia-v-new-zealand-tests-2026-27-men
+URL:https://www.cricket.com.au/matches/series/CA:4605/australia-v-new-zeala
+ nd-tests-2026-27-men
 STATUS:CONFIRMED
 BEGIN:VALARM
 TRIGGER:PT0M
@@ -150,13 +204,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ca-40186-day-5@ical.ndrwstn.github.io
-DTSTAMP:20261205T185550Z
+DTSTAMP:20261205T193816Z
 DTSTART:20261221T003000Z
 DTEND:20261221T073000Z
 SUMMARY:Australia v. New Zealand — 2nd Test — Day 5
-LOCATION:Adelaide Oval\, War Memorial Drive\, North Adelaide SA 5006\, Australia
-DESCRIPTION:Series: Australia v New Zealand Tests 2026-27 - Men\nScheduled day estimate\; actual play may change due to weather\, light\, or match conditions.\nTimes use the board's scheduled match start where provided.\nOfficial board source: https://www.cricket.com.au/matches/series/CA:4605/australia-v-new-zealand-tests-2026-27-men
-URL:https://www.cricket.com.au/matches/series/CA:4605/australia-v-new-zealand-tests-2026-27-men
+LOCATION:Adelaide Oval\, War Memorial Drive\, North Adelaide SA 5006\, Aust
+ ralia
+DESCRIPTION:Series: Australia v New Zealand Tests 2026-27 - Men\nScheduled 
+ day estimate\; actual play may change due to weather\, light\, or match co
+ nditions.\nTimes use the board's scheduled match start where provided.\nOf
+ ficial board source: https://www.cricket.com.au/matches/series/CA:4605/aus
+ tralia-v-new-zealand-tests-2026-27-men
+URL:https://www.cricket.com.au/matches/series/CA:4605/australia-v-new-zeala
+ nd-tests-2026-27-men
 STATUS:CONFIRMED
 BEGIN:VALARM
 TRIGGER:PT0M
@@ -166,13 +226,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ca-40200-day-1@ical.ndrwstn.github.io
-DTSTAMP:20261205T185550Z
+DTSTAMP:20261205T193816Z
 DTSTART:20261225T233000Z
 DTEND:20261226T063000Z
 SUMMARY:Australia v. New Zealand — 3rd Test — Day 1
-LOCATION:Melbourne Cricket Ground\, Brunton Avenue\, Richmond VIC 3002\, Australia
-DESCRIPTION:Series: Australia v New Zealand Tests 2026-27 - Men\nScheduled day estimate\; actual play may change due to weather\, light\, or match conditions.\nTimes use the board's scheduled match start where provided.\nOfficial board source: https://www.cricket.com.au/matches/series/CA:4605/australia-v-new-zealand-tests-2026-27-men
-URL:https://www.cricket.com.au/matches/series/CA:4605/australia-v-new-zealand-tests-2026-27-men
+LOCATION:Melbourne Cricket Ground\, Brunton Avenue\, Richmond VIC 3002\, Au
+ stralia
+DESCRIPTION:Series: Australia v New Zealand Tests 2026-27 - Men\nScheduled 
+ day estimate\; actual play may change due to weather\, light\, or match co
+ nditions.\nTimes use the board's scheduled match start where provided.\nOf
+ ficial board source: https://www.cricket.com.au/matches/series/CA:4605/aus
+ tralia-v-new-zealand-tests-2026-27-men
+URL:https://www.cricket.com.au/matches/series/CA:4605/australia-v-new-zeala
+ nd-tests-2026-27-men
 STATUS:CONFIRMED
 BEGIN:VALARM
 TRIGGER:PT0M
@@ -182,13 +248,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ca-40200-day-2@ical.ndrwstn.github.io
-DTSTAMP:20261205T185550Z
+DTSTAMP:20261205T193816Z
 DTSTART:20261226T233000Z
 DTEND:20261227T063000Z
 SUMMARY:Australia v. New Zealand — 3rd Test — Day 2
-LOCATION:Melbourne Cricket Ground\, Brunton Avenue\, Richmond VIC 3002\, Australia
-DESCRIPTION:Series: Australia v New Zealand Tests 2026-27 - Men\nScheduled day estimate\; actual play may change due to weather\, light\, or match conditions.\nTimes use the board's scheduled match start where provided.\nOfficial board source: https://www.cricket.com.au/matches/series/CA:4605/australia-v-new-zealand-tests-2026-27-men
-URL:https://www.cricket.com.au/matches/series/CA:4605/australia-v-new-zealand-tests-2026-27-men
+LOCATION:Melbourne Cricket Ground\, Brunton Avenue\, Richmond VIC 3002\, Au
+ stralia
+DESCRIPTION:Series: Australia v New Zealand Tests 2026-27 - Men\nScheduled 
+ day estimate\; actual play may change due to weather\, light\, or match co
+ nditions.\nTimes use the board's scheduled match start where provided.\nOf
+ ficial board source: https://www.cricket.com.au/matches/series/CA:4605/aus
+ tralia-v-new-zealand-tests-2026-27-men
+URL:https://www.cricket.com.au/matches/series/CA:4605/australia-v-new-zeala
+ nd-tests-2026-27-men
 STATUS:CONFIRMED
 BEGIN:VALARM
 TRIGGER:PT0M
@@ -198,13 +270,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ca-40200-day-3@ical.ndrwstn.github.io
-DTSTAMP:20261205T185550Z
+DTSTAMP:20261205T193816Z
 DTSTART:20261227T233000Z
 DTEND:20261228T063000Z
 SUMMARY:Australia v. New Zealand — 3rd Test — Day 3
-LOCATION:Melbourne Cricket Ground\, Brunton Avenue\, Richmond VIC 3002\, Australia
-DESCRIPTION:Series: Australia v New Zealand Tests 2026-27 - Men\nScheduled day estimate\; actual play may change due to weather\, light\, or match conditions.\nTimes use the board's scheduled match start where provided.\nOfficial board source: https://www.cricket.com.au/matches/series/CA:4605/australia-v-new-zealand-tests-2026-27-men
-URL:https://www.cricket.com.au/matches/series/CA:4605/australia-v-new-zealand-tests-2026-27-men
+LOCATION:Melbourne Cricket Ground\, Brunton Avenue\, Richmond VIC 3002\, Au
+ stralia
+DESCRIPTION:Series: Australia v New Zealand Tests 2026-27 - Men\nScheduled 
+ day estimate\; actual play may change due to weather\, light\, or match co
+ nditions.\nTimes use the board's scheduled match start where provided.\nOf
+ ficial board source: https://www.cricket.com.au/matches/series/CA:4605/aus
+ tralia-v-new-zealand-tests-2026-27-men
+URL:https://www.cricket.com.au/matches/series/CA:4605/australia-v-new-zeala
+ nd-tests-2026-27-men
 STATUS:CONFIRMED
 BEGIN:VALARM
 TRIGGER:PT0M
@@ -214,13 +292,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ca-40200-day-4@ical.ndrwstn.github.io
-DTSTAMP:20261205T185550Z
+DTSTAMP:20261205T193816Z
 DTSTART:20261228T233000Z
 DTEND:20261229T063000Z
 SUMMARY:Australia v. New Zealand — 3rd Test — Day 4
-LOCATION:Melbourne Cricket Ground\, Brunton Avenue\, Richmond VIC 3002\, Australia
-DESCRIPTION:Series: Australia v New Zealand Tests 2026-27 - Men\nScheduled day estimate\; actual play may change due to weather\, light\, or match conditions.\nTimes use the board's scheduled match start where provided.\nOfficial board source: https://www.cricket.com.au/matches/series/CA:4605/australia-v-new-zealand-tests-2026-27-men
-URL:https://www.cricket.com.au/matches/series/CA:4605/australia-v-new-zealand-tests-2026-27-men
+LOCATION:Melbourne Cricket Ground\, Brunton Avenue\, Richmond VIC 3002\, Au
+ stralia
+DESCRIPTION:Series: Australia v New Zealand Tests 2026-27 - Men\nScheduled 
+ day estimate\; actual play may change due to weather\, light\, or match co
+ nditions.\nTimes use the board's scheduled match start where provided.\nOf
+ ficial board source: https://www.cricket.com.au/matches/series/CA:4605/aus
+ tralia-v-new-zealand-tests-2026-27-men
+URL:https://www.cricket.com.au/matches/series/CA:4605/australia-v-new-zeala
+ nd-tests-2026-27-men
 STATUS:CONFIRMED
 BEGIN:VALARM
 TRIGGER:PT0M
@@ -230,13 +314,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ca-40200-day-5@ical.ndrwstn.github.io
-DTSTAMP:20261205T185550Z
+DTSTAMP:20261205T193816Z
 DTSTART:20261229T233000Z
 DTEND:20261230T063000Z
 SUMMARY:Australia v. New Zealand — 3rd Test — Day 5
-LOCATION:Melbourne Cricket Ground\, Brunton Avenue\, Richmond VIC 3002\, Australia
-DESCRIPTION:Series: Australia v New Zealand Tests 2026-27 - Men\nScheduled day estimate\; actual play may change due to weather\, light\, or match conditions.\nTimes use the board's scheduled match start where provided.\nOfficial board source: https://www.cricket.com.au/matches/series/CA:4605/australia-v-new-zealand-tests-2026-27-men
-URL:https://www.cricket.com.au/matches/series/CA:4605/australia-v-new-zealand-tests-2026-27-men
+LOCATION:Melbourne Cricket Ground\, Brunton Avenue\, Richmond VIC 3002\, Au
+ stralia
+DESCRIPTION:Series: Australia v New Zealand Tests 2026-27 - Men\nScheduled 
+ day estimate\; actual play may change due to weather\, light\, or match co
+ nditions.\nTimes use the board's scheduled match start where provided.\nOf
+ ficial board source: https://www.cricket.com.au/matches/series/CA:4605/aus
+ tralia-v-new-zealand-tests-2026-27-men
+URL:https://www.cricket.com.au/matches/series/CA:4605/australia-v-new-zeala
+ nd-tests-2026-27-men
 STATUS:CONFIRMED
 BEGIN:VALARM
 TRIGGER:PT0M
@@ -246,13 +336,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ca-40187-day-1@ical.ndrwstn.github.io
-DTSTAMP:20261205T185550Z
+DTSTAMP:20261205T193816Z
 DTSTART:20270103T233000Z
 DTEND:20270104T063000Z
 SUMMARY:Australia v. New Zealand — 4th Test — Day 1
-LOCATION:Sydney Cricket Ground\, Moore Park Road\, Moore Park NSW 2021\, Australia
-DESCRIPTION:Series: Australia v New Zealand Tests 2026-27 - Men\nScheduled day estimate\; actual play may change due to weather\, light\, or match conditions.\nTimes use the board's scheduled match start where provided.\nOfficial board source: https://www.cricket.com.au/matches/series/CA:4605/australia-v-new-zealand-tests-2026-27-men
-URL:https://www.cricket.com.au/matches/series/CA:4605/australia-v-new-zealand-tests-2026-27-men
+LOCATION:Sydney Cricket Ground\, Moore Park Road\, Moore Park NSW 2021\, Au
+ stralia
+DESCRIPTION:Series: Australia v New Zealand Tests 2026-27 - Men\nScheduled 
+ day estimate\; actual play may change due to weather\, light\, or match co
+ nditions.\nTimes use the board's scheduled match start where provided.\nOf
+ ficial board source: https://www.cricket.com.au/matches/series/CA:4605/aus
+ tralia-v-new-zealand-tests-2026-27-men
+URL:https://www.cricket.com.au/matches/series/CA:4605/australia-v-new-zeala
+ nd-tests-2026-27-men
 STATUS:CONFIRMED
 BEGIN:VALARM
 TRIGGER:PT0M
@@ -262,13 +358,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ca-40187-day-2@ical.ndrwstn.github.io
-DTSTAMP:20261205T185550Z
+DTSTAMP:20261205T193816Z
 DTSTART:20270104T233000Z
 DTEND:20270105T063000Z
 SUMMARY:Australia v. New Zealand — 4th Test — Day 2
-LOCATION:Sydney Cricket Ground\, Moore Park Road\, Moore Park NSW 2021\, Australia
-DESCRIPTION:Series: Australia v New Zealand Tests 2026-27 - Men\nScheduled day estimate\; actual play may change due to weather\, light\, or match conditions.\nTimes use the board's scheduled match start where provided.\nOfficial board source: https://www.cricket.com.au/matches/series/CA:4605/australia-v-new-zealand-tests-2026-27-men
-URL:https://www.cricket.com.au/matches/series/CA:4605/australia-v-new-zealand-tests-2026-27-men
+LOCATION:Sydney Cricket Ground\, Moore Park Road\, Moore Park NSW 2021\, Au
+ stralia
+DESCRIPTION:Series: Australia v New Zealand Tests 2026-27 - Men\nScheduled 
+ day estimate\; actual play may change due to weather\, light\, or match co
+ nditions.\nTimes use the board's scheduled match start where provided.\nOf
+ ficial board source: https://www.cricket.com.au/matches/series/CA:4605/aus
+ tralia-v-new-zealand-tests-2026-27-men
+URL:https://www.cricket.com.au/matches/series/CA:4605/australia-v-new-zeala
+ nd-tests-2026-27-men
 STATUS:CONFIRMED
 BEGIN:VALARM
 TRIGGER:PT0M
@@ -278,13 +380,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ca-40187-day-3@ical.ndrwstn.github.io
-DTSTAMP:20261205T185550Z
+DTSTAMP:20261205T193816Z
 DTSTART:20270105T233000Z
 DTEND:20270106T063000Z
 SUMMARY:Australia v. New Zealand — 4th Test — Day 3
-LOCATION:Sydney Cricket Ground\, Moore Park Road\, Moore Park NSW 2021\, Australia
-DESCRIPTION:Series: Australia v New Zealand Tests 2026-27 - Men\nScheduled day estimate\; actual play may change due to weather\, light\, or match conditions.\nTimes use the board's scheduled match start where provided.\nOfficial board source: https://www.cricket.com.au/matches/series/CA:4605/australia-v-new-zealand-tests-2026-27-men
-URL:https://www.cricket.com.au/matches/series/CA:4605/australia-v-new-zealand-tests-2026-27-men
+LOCATION:Sydney Cricket Ground\, Moore Park Road\, Moore Park NSW 2021\, Au
+ stralia
+DESCRIPTION:Series: Australia v New Zealand Tests 2026-27 - Men\nScheduled 
+ day estimate\; actual play may change due to weather\, light\, or match co
+ nditions.\nTimes use the board's scheduled match start where provided.\nOf
+ ficial board source: https://www.cricket.com.au/matches/series/CA:4605/aus
+ tralia-v-new-zealand-tests-2026-27-men
+URL:https://www.cricket.com.au/matches/series/CA:4605/australia-v-new-zeala
+ nd-tests-2026-27-men
 STATUS:CONFIRMED
 BEGIN:VALARM
 TRIGGER:PT0M
@@ -294,13 +402,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ca-40187-day-4@ical.ndrwstn.github.io
-DTSTAMP:20261205T185550Z
+DTSTAMP:20261205T193816Z
 DTSTART:20270106T233000Z
 DTEND:20270107T063000Z
 SUMMARY:Australia v. New Zealand — 4th Test — Day 4
-LOCATION:Sydney Cricket Ground\, Moore Park Road\, Moore Park NSW 2021\, Australia
-DESCRIPTION:Series: Australia v New Zealand Tests 2026-27 - Men\nScheduled day estimate\; actual play may change due to weather\, light\, or match conditions.\nTimes use the board's scheduled match start where provided.\nOfficial board source: https://www.cricket.com.au/matches/series/CA:4605/australia-v-new-zealand-tests-2026-27-men
-URL:https://www.cricket.com.au/matches/series/CA:4605/australia-v-new-zealand-tests-2026-27-men
+LOCATION:Sydney Cricket Ground\, Moore Park Road\, Moore Park NSW 2021\, Au
+ stralia
+DESCRIPTION:Series: Australia v New Zealand Tests 2026-27 - Men\nScheduled 
+ day estimate\; actual play may change due to weather\, light\, or match co
+ nditions.\nTimes use the board's scheduled match start where provided.\nOf
+ ficial board source: https://www.cricket.com.au/matches/series/CA:4605/aus
+ tralia-v-new-zealand-tests-2026-27-men
+URL:https://www.cricket.com.au/matches/series/CA:4605/australia-v-new-zeala
+ nd-tests-2026-27-men
 STATUS:CONFIRMED
 BEGIN:VALARM
 TRIGGER:PT0M
@@ -310,13 +424,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ca-40187-day-5@ical.ndrwstn.github.io
-DTSTAMP:20261205T185550Z
+DTSTAMP:20261205T193816Z
 DTSTART:20270107T233000Z
 DTEND:20270108T063000Z
 SUMMARY:Australia v. New Zealand — 4th Test — Day 5
-LOCATION:Sydney Cricket Ground\, Moore Park Road\, Moore Park NSW 2021\, Australia
-DESCRIPTION:Series: Australia v New Zealand Tests 2026-27 - Men\nScheduled day estimate\; actual play may change due to weather\, light\, or match conditions.\nTimes use the board's scheduled match start where provided.\nOfficial board source: https://www.cricket.com.au/matches/series/CA:4605/australia-v-new-zealand-tests-2026-27-men
-URL:https://www.cricket.com.au/matches/series/CA:4605/australia-v-new-zealand-tests-2026-27-men
+LOCATION:Sydney Cricket Ground\, Moore Park Road\, Moore Park NSW 2021\, Au
+ stralia
+DESCRIPTION:Series: Australia v New Zealand Tests 2026-27 - Men\nScheduled 
+ day estimate\; actual play may change due to weather\, light\, or match co
+ nditions.\nTimes use the board's scheduled match start where provided.\nOf
+ ficial board source: https://www.cricket.com.au/matches/series/CA:4605/aus
+ tralia-v-new-zealand-tests-2026-27-men
+URL:https://www.cricket.com.au/matches/series/CA:4605/australia-v-new-zeala
+ nd-tests-2026-27-men
 STATUS:CONFIRMED
 BEGIN:VALARM
 TRIGGER:PT0M
@@ -326,13 +446,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ca-40224-day-1@ical.ndrwstn.github.io
-DTSTAMP:20261205T185550Z
+DTSTAMP:20261205T193816Z
 DTSTART:20270121T040000Z
 DTEND:20270121T110000Z
 SUMMARY:India v. Australia — 1st Test — Day 1
 LOCATION:Vidarbha Cricket Association Stadium\, Nagpur
-DESCRIPTION:Series: India v Australia Tests 2027 - Men\nScheduled day estimate\; actual play may change due to weather\, light\, or match conditions.\nTimes use the board's scheduled match start where provided.\nOfficial board source: https://www.cricket.com.au/matches/series/CA:4617/india-v-australia-tests-2027-men
-URL:https://www.cricket.com.au/matches/series/CA:4617/india-v-australia-tests-2027-men
+DESCRIPTION:Series: India v Australia Tests 2027 - Men\nScheduled day estim
+ ate\; actual play may change due to weather\, light\, or match conditions.
+ \nTimes use the board's scheduled match start where provided.\nOfficial bo
+ ard source: https://www.cricket.com.au/matches/series/CA:4617/india-v-aust
+ ralia-tests-2027-men
+URL:https://www.cricket.com.au/matches/series/CA:4617/india-v-australia-tes
+ ts-2027-men
 STATUS:CONFIRMED
 BEGIN:VALARM
 TRIGGER:PT0M
@@ -342,13 +467,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ca-40224-day-2@ical.ndrwstn.github.io
-DTSTAMP:20261205T185550Z
+DTSTAMP:20261205T193816Z
 DTSTART:20270122T040000Z
 DTEND:20270122T110000Z
 SUMMARY:India v. Australia — 1st Test — Day 2
 LOCATION:Vidarbha Cricket Association Stadium\, Nagpur
-DESCRIPTION:Series: India v Australia Tests 2027 - Men\nScheduled day estimate\; actual play may change due to weather\, light\, or match conditions.\nTimes use the board's scheduled match start where provided.\nOfficial board source: https://www.cricket.com.au/matches/series/CA:4617/india-v-australia-tests-2027-men
-URL:https://www.cricket.com.au/matches/series/CA:4617/india-v-australia-tests-2027-men
+DESCRIPTION:Series: India v Australia Tests 2027 - Men\nScheduled day estim
+ ate\; actual play may change due to weather\, light\, or match conditions.
+ \nTimes use the board's scheduled match start where provided.\nOfficial bo
+ ard source: https://www.cricket.com.au/matches/series/CA:4617/india-v-aust
+ ralia-tests-2027-men
+URL:https://www.cricket.com.au/matches/series/CA:4617/india-v-australia-tes
+ ts-2027-men
 STATUS:CONFIRMED
 BEGIN:VALARM
 TRIGGER:PT0M
@@ -358,13 +488,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ca-40224-day-3@ical.ndrwstn.github.io
-DTSTAMP:20261205T185550Z
+DTSTAMP:20261205T193816Z
 DTSTART:20270123T040000Z
 DTEND:20270123T110000Z
 SUMMARY:India v. Australia — 1st Test — Day 3
 LOCATION:Vidarbha Cricket Association Stadium\, Nagpur
-DESCRIPTION:Series: India v Australia Tests 2027 - Men\nScheduled day estimate\; actual play may change due to weather\, light\, or match conditions.\nTimes use the board's scheduled match start where provided.\nOfficial board source: https://www.cricket.com.au/matches/series/CA:4617/india-v-australia-tests-2027-men
-URL:https://www.cricket.com.au/matches/series/CA:4617/india-v-australia-tests-2027-men
+DESCRIPTION:Series: India v Australia Tests 2027 - Men\nScheduled day estim
+ ate\; actual play may change due to weather\, light\, or match conditions.
+ \nTimes use the board's scheduled match start where provided.\nOfficial bo
+ ard source: https://www.cricket.com.au/matches/series/CA:4617/india-v-aust
+ ralia-tests-2027-men
+URL:https://www.cricket.com.au/matches/series/CA:4617/india-v-australia-tes
+ ts-2027-men
 STATUS:CONFIRMED
 BEGIN:VALARM
 TRIGGER:PT0M
@@ -374,13 +509,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ca-40224-day-4@ical.ndrwstn.github.io
-DTSTAMP:20261205T185550Z
+DTSTAMP:20261205T193816Z
 DTSTART:20270124T040000Z
 DTEND:20270124T110000Z
 SUMMARY:India v. Australia — 1st Test — Day 4
 LOCATION:Vidarbha Cricket Association Stadium\, Nagpur
-DESCRIPTION:Series: India v Australia Tests 2027 - Men\nScheduled day estimate\; actual play may change due to weather\, light\, or match conditions.\nTimes use the board's scheduled match start where provided.\nOfficial board source: https://www.cricket.com.au/matches/series/CA:4617/india-v-australia-tests-2027-men
-URL:https://www.cricket.com.au/matches/series/CA:4617/india-v-australia-tests-2027-men
+DESCRIPTION:Series: India v Australia Tests 2027 - Men\nScheduled day estim
+ ate\; actual play may change due to weather\, light\, or match conditions.
+ \nTimes use the board's scheduled match start where provided.\nOfficial bo
+ ard source: https://www.cricket.com.au/matches/series/CA:4617/india-v-aust
+ ralia-tests-2027-men
+URL:https://www.cricket.com.au/matches/series/CA:4617/india-v-australia-tes
+ ts-2027-men
 STATUS:CONFIRMED
 BEGIN:VALARM
 TRIGGER:PT0M
@@ -390,13 +530,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ca-40224-day-5@ical.ndrwstn.github.io
-DTSTAMP:20261205T185550Z
+DTSTAMP:20261205T193816Z
 DTSTART:20270125T040000Z
 DTEND:20270125T110000Z
 SUMMARY:India v. Australia — 1st Test — Day 5
 LOCATION:Vidarbha Cricket Association Stadium\, Nagpur
-DESCRIPTION:Series: India v Australia Tests 2027 - Men\nScheduled day estimate\; actual play may change due to weather\, light\, or match conditions.\nTimes use the board's scheduled match start where provided.\nOfficial board source: https://www.cricket.com.au/matches/series/CA:4617/india-v-australia-tests-2027-men
-URL:https://www.cricket.com.au/matches/series/CA:4617/india-v-australia-tests-2027-men
+DESCRIPTION:Series: India v Australia Tests 2027 - Men\nScheduled day estim
+ ate\; actual play may change due to weather\, light\, or match conditions.
+ \nTimes use the board's scheduled match start where provided.\nOfficial bo
+ ard source: https://www.cricket.com.au/matches/series/CA:4617/india-v-aust
+ ralia-tests-2027-men
+URL:https://www.cricket.com.au/matches/series/CA:4617/india-v-australia-tes
+ ts-2027-men
 STATUS:CONFIRMED
 BEGIN:VALARM
 TRIGGER:PT0M
@@ -406,13 +551,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ca-40225-day-1@ical.ndrwstn.github.io
-DTSTAMP:20261205T185550Z
+DTSTAMP:20261205T193816Z
 DTSTART:20270129T040000Z
 DTEND:20270129T110000Z
 SUMMARY:India v. Australia — 2nd Test — Day 1
 LOCATION:MA Chidambaram Stadium\, Chennai
-DESCRIPTION:Series: India v Australia Tests 2027 - Men\nScheduled day estimate\; actual play may change due to weather\, light\, or match conditions.\nTimes use the board's scheduled match start where provided.\nOfficial board source: https://www.cricket.com.au/matches/series/CA:4617/india-v-australia-tests-2027-men
-URL:https://www.cricket.com.au/matches/series/CA:4617/india-v-australia-tests-2027-men
+DESCRIPTION:Series: India v Australia Tests 2027 - Men\nScheduled day estim
+ ate\; actual play may change due to weather\, light\, or match conditions.
+ \nTimes use the board's scheduled match start where provided.\nOfficial bo
+ ard source: https://www.cricket.com.au/matches/series/CA:4617/india-v-aust
+ ralia-tests-2027-men
+URL:https://www.cricket.com.au/matches/series/CA:4617/india-v-australia-tes
+ ts-2027-men
 STATUS:CONFIRMED
 BEGIN:VALARM
 TRIGGER:PT0M
@@ -422,13 +572,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ca-40225-day-2@ical.ndrwstn.github.io
-DTSTAMP:20261205T185550Z
+DTSTAMP:20261205T193816Z
 DTSTART:20270130T040000Z
 DTEND:20270130T110000Z
 SUMMARY:India v. Australia — 2nd Test — Day 2
 LOCATION:MA Chidambaram Stadium\, Chennai
-DESCRIPTION:Series: India v Australia Tests 2027 - Men\nScheduled day estimate\; actual play may change due to weather\, light\, or match conditions.\nTimes use the board's scheduled match start where provided.\nOfficial board source: https://www.cricket.com.au/matches/series/CA:4617/india-v-australia-tests-2027-men
-URL:https://www.cricket.com.au/matches/series/CA:4617/india-v-australia-tests-2027-men
+DESCRIPTION:Series: India v Australia Tests 2027 - Men\nScheduled day estim
+ ate\; actual play may change due to weather\, light\, or match conditions.
+ \nTimes use the board's scheduled match start where provided.\nOfficial bo
+ ard source: https://www.cricket.com.au/matches/series/CA:4617/india-v-aust
+ ralia-tests-2027-men
+URL:https://www.cricket.com.au/matches/series/CA:4617/india-v-australia-tes
+ ts-2027-men
 STATUS:CONFIRMED
 BEGIN:VALARM
 TRIGGER:PT0M
@@ -438,13 +593,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ca-40225-day-3@ical.ndrwstn.github.io
-DTSTAMP:20261205T185550Z
+DTSTAMP:20261205T193816Z
 DTSTART:20270131T040000Z
 DTEND:20270131T110000Z
 SUMMARY:India v. Australia — 2nd Test — Day 3
 LOCATION:MA Chidambaram Stadium\, Chennai
-DESCRIPTION:Series: India v Australia Tests 2027 - Men\nScheduled day estimate\; actual play may change due to weather\, light\, or match conditions.\nTimes use the board's scheduled match start where provided.\nOfficial board source: https://www.cricket.com.au/matches/series/CA:4617/india-v-australia-tests-2027-men
-URL:https://www.cricket.com.au/matches/series/CA:4617/india-v-australia-tests-2027-men
+DESCRIPTION:Series: India v Australia Tests 2027 - Men\nScheduled day estim
+ ate\; actual play may change due to weather\, light\, or match conditions.
+ \nTimes use the board's scheduled match start where provided.\nOfficial bo
+ ard source: https://www.cricket.com.au/matches/series/CA:4617/india-v-aust
+ ralia-tests-2027-men
+URL:https://www.cricket.com.au/matches/series/CA:4617/india-v-australia-tes
+ ts-2027-men
 STATUS:CONFIRMED
 BEGIN:VALARM
 TRIGGER:PT0M
@@ -454,13 +614,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ca-40225-day-4@ical.ndrwstn.github.io
-DTSTAMP:20261205T185550Z
+DTSTAMP:20261205T193816Z
 DTSTART:20270201T040000Z
 DTEND:20270201T110000Z
 SUMMARY:India v. Australia — 2nd Test — Day 4
 LOCATION:MA Chidambaram Stadium\, Chennai
-DESCRIPTION:Series: India v Australia Tests 2027 - Men\nScheduled day estimate\; actual play may change due to weather\, light\, or match conditions.\nTimes use the board's scheduled match start where provided.\nOfficial board source: https://www.cricket.com.au/matches/series/CA:4617/india-v-australia-tests-2027-men
-URL:https://www.cricket.com.au/matches/series/CA:4617/india-v-australia-tests-2027-men
+DESCRIPTION:Series: India v Australia Tests 2027 - Men\nScheduled day estim
+ ate\; actual play may change due to weather\, light\, or match conditions.
+ \nTimes use the board's scheduled match start where provided.\nOfficial bo
+ ard source: https://www.cricket.com.au/matches/series/CA:4617/india-v-aust
+ ralia-tests-2027-men
+URL:https://www.cricket.com.au/matches/series/CA:4617/india-v-australia-tes
+ ts-2027-men
 STATUS:CONFIRMED
 BEGIN:VALARM
 TRIGGER:PT0M
@@ -470,13 +635,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ca-40225-day-5@ical.ndrwstn.github.io
-DTSTAMP:20261205T185550Z
+DTSTAMP:20261205T193816Z
 DTSTART:20270202T040000Z
 DTEND:20270202T110000Z
 SUMMARY:India v. Australia — 2nd Test — Day 5
 LOCATION:MA Chidambaram Stadium\, Chennai
-DESCRIPTION:Series: India v Australia Tests 2027 - Men\nScheduled day estimate\; actual play may change due to weather\, light\, or match conditions.\nTimes use the board's scheduled match start where provided.\nOfficial board source: https://www.cricket.com.au/matches/series/CA:4617/india-v-australia-tests-2027-men
-URL:https://www.cricket.com.au/matches/series/CA:4617/india-v-australia-tests-2027-men
+DESCRIPTION:Series: India v Australia Tests 2027 - Men\nScheduled day estim
+ ate\; actual play may change due to weather\, light\, or match conditions.
+ \nTimes use the board's scheduled match start where provided.\nOfficial bo
+ ard source: https://www.cricket.com.au/matches/series/CA:4617/india-v-aust
+ ralia-tests-2027-men
+URL:https://www.cricket.com.au/matches/series/CA:4617/india-v-australia-tes
+ ts-2027-men
 STATUS:CONFIRMED
 BEGIN:VALARM
 TRIGGER:PT0M
@@ -486,13 +656,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ca-40226-day-1@ical.ndrwstn.github.io
-DTSTAMP:20261205T185550Z
+DTSTAMP:20261205T193816Z
 DTSTART:20270211T033000Z
 DTEND:20270211T103000Z
 SUMMARY:India v. Australia — 3rd Test — Day 1
 LOCATION:Barsapara Cricket Stadium\, Guwahati
-DESCRIPTION:Series: India v Australia Tests 2027 - Men\nScheduled day estimate\; actual play may change due to weather\, light\, or match conditions.\nTimes use the board's scheduled match start where provided.\nOfficial board source: https://www.cricket.com.au/matches/series/CA:4617/india-v-australia-tests-2027-men
-URL:https://www.cricket.com.au/matches/series/CA:4617/india-v-australia-tests-2027-men
+DESCRIPTION:Series: India v Australia Tests 2027 - Men\nScheduled day estim
+ ate\; actual play may change due to weather\, light\, or match conditions.
+ \nTimes use the board's scheduled match start where provided.\nOfficial bo
+ ard source: https://www.cricket.com.au/matches/series/CA:4617/india-v-aust
+ ralia-tests-2027-men
+URL:https://www.cricket.com.au/matches/series/CA:4617/india-v-australia-tes
+ ts-2027-men
 STATUS:CONFIRMED
 BEGIN:VALARM
 TRIGGER:PT0M
@@ -502,13 +677,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ca-40226-day-2@ical.ndrwstn.github.io
-DTSTAMP:20261205T185550Z
+DTSTAMP:20261205T193816Z
 DTSTART:20270212T033000Z
 DTEND:20270212T103000Z
 SUMMARY:India v. Australia — 3rd Test — Day 2
 LOCATION:Barsapara Cricket Stadium\, Guwahati
-DESCRIPTION:Series: India v Australia Tests 2027 - Men\nScheduled day estimate\; actual play may change due to weather\, light\, or match conditions.\nTimes use the board's scheduled match start where provided.\nOfficial board source: https://www.cricket.com.au/matches/series/CA:4617/india-v-australia-tests-2027-men
-URL:https://www.cricket.com.au/matches/series/CA:4617/india-v-australia-tests-2027-men
+DESCRIPTION:Series: India v Australia Tests 2027 - Men\nScheduled day estim
+ ate\; actual play may change due to weather\, light\, or match conditions.
+ \nTimes use the board's scheduled match start where provided.\nOfficial bo
+ ard source: https://www.cricket.com.au/matches/series/CA:4617/india-v-aust
+ ralia-tests-2027-men
+URL:https://www.cricket.com.au/matches/series/CA:4617/india-v-australia-tes
+ ts-2027-men
 STATUS:CONFIRMED
 BEGIN:VALARM
 TRIGGER:PT0M
@@ -518,13 +698,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ca-40226-day-3@ical.ndrwstn.github.io
-DTSTAMP:20261205T185550Z
+DTSTAMP:20261205T193816Z
 DTSTART:20270213T033000Z
 DTEND:20270213T103000Z
 SUMMARY:India v. Australia — 3rd Test — Day 3
 LOCATION:Barsapara Cricket Stadium\, Guwahati
-DESCRIPTION:Series: India v Australia Tests 2027 - Men\nScheduled day estimate\; actual play may change due to weather\, light\, or match conditions.\nTimes use the board's scheduled match start where provided.\nOfficial board source: https://www.cricket.com.au/matches/series/CA:4617/india-v-australia-tests-2027-men
-URL:https://www.cricket.com.au/matches/series/CA:4617/india-v-australia-tests-2027-men
+DESCRIPTION:Series: India v Australia Tests 2027 - Men\nScheduled day estim
+ ate\; actual play may change due to weather\, light\, or match conditions.
+ \nTimes use the board's scheduled match start where provided.\nOfficial bo
+ ard source: https://www.cricket.com.au/matches/series/CA:4617/india-v-aust
+ ralia-tests-2027-men
+URL:https://www.cricket.com.au/matches/series/CA:4617/india-v-australia-tes
+ ts-2027-men
 STATUS:CONFIRMED
 BEGIN:VALARM
 TRIGGER:PT0M
@@ -534,13 +719,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ca-40226-day-4@ical.ndrwstn.github.io
-DTSTAMP:20261205T185550Z
+DTSTAMP:20261205T193816Z
 DTSTART:20270214T033000Z
 DTEND:20270214T103000Z
 SUMMARY:India v. Australia — 3rd Test — Day 4
 LOCATION:Barsapara Cricket Stadium\, Guwahati
-DESCRIPTION:Series: India v Australia Tests 2027 - Men\nScheduled day estimate\; actual play may change due to weather\, light\, or match conditions.\nTimes use the board's scheduled match start where provided.\nOfficial board source: https://www.cricket.com.au/matches/series/CA:4617/india-v-australia-tests-2027-men
-URL:https://www.cricket.com.au/matches/series/CA:4617/india-v-australia-tests-2027-men
+DESCRIPTION:Series: India v Australia Tests 2027 - Men\nScheduled day estim
+ ate\; actual play may change due to weather\, light\, or match conditions.
+ \nTimes use the board's scheduled match start where provided.\nOfficial bo
+ ard source: https://www.cricket.com.au/matches/series/CA:4617/india-v-aust
+ ralia-tests-2027-men
+URL:https://www.cricket.com.au/matches/series/CA:4617/india-v-australia-tes
+ ts-2027-men
 STATUS:CONFIRMED
 BEGIN:VALARM
 TRIGGER:PT0M
@@ -550,13 +740,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ca-40226-day-5@ical.ndrwstn.github.io
-DTSTAMP:20261205T185550Z
+DTSTAMP:20261205T193816Z
 DTSTART:20270215T033000Z
 DTEND:20270215T103000Z
 SUMMARY:India v. Australia — 3rd Test — Day 5
 LOCATION:Barsapara Cricket Stadium\, Guwahati
-DESCRIPTION:Series: India v Australia Tests 2027 - Men\nScheduled day estimate\; actual play may change due to weather\, light\, or match conditions.\nTimes use the board's scheduled match start where provided.\nOfficial board source: https://www.cricket.com.au/matches/series/CA:4617/india-v-australia-tests-2027-men
-URL:https://www.cricket.com.au/matches/series/CA:4617/india-v-australia-tests-2027-men
+DESCRIPTION:Series: India v Australia Tests 2027 - Men\nScheduled day estim
+ ate\; actual play may change due to weather\, light\, or match conditions.
+ \nTimes use the board's scheduled match start where provided.\nOfficial bo
+ ard source: https://www.cricket.com.au/matches/series/CA:4617/india-v-aust
+ ralia-tests-2027-men
+URL:https://www.cricket.com.au/matches/series/CA:4617/india-v-australia-tes
+ ts-2027-men
 STATUS:CONFIRMED
 BEGIN:VALARM
 TRIGGER:PT0M
@@ -566,13 +761,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ca-40227-day-1@ical.ndrwstn.github.io
-DTSTAMP:20261205T185550Z
+DTSTAMP:20261205T193816Z
 DTSTART:20270219T040000Z
 DTEND:20270219T110000Z
 SUMMARY:India v. Australia — 4th Test — Day 1
 LOCATION:JSCA International Stadium Complex\, Ranchi
-DESCRIPTION:Series: India v Australia Tests 2027 - Men\nScheduled day estimate\; actual play may change due to weather\, light\, or match conditions.\nTimes use the board's scheduled match start where provided.\nOfficial board source: https://www.cricket.com.au/matches/series/CA:4617/india-v-australia-tests-2027-men
-URL:https://www.cricket.com.au/matches/series/CA:4617/india-v-australia-tests-2027-men
+DESCRIPTION:Series: India v Australia Tests 2027 - Men\nScheduled day estim
+ ate\; actual play may change due to weather\, light\, or match conditions.
+ \nTimes use the board's scheduled match start where provided.\nOfficial bo
+ ard source: https://www.cricket.com.au/matches/series/CA:4617/india-v-aust
+ ralia-tests-2027-men
+URL:https://www.cricket.com.au/matches/series/CA:4617/india-v-australia-tes
+ ts-2027-men
 STATUS:CONFIRMED
 BEGIN:VALARM
 TRIGGER:PT0M
@@ -582,13 +782,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ca-40227-day-2@ical.ndrwstn.github.io
-DTSTAMP:20261205T185550Z
+DTSTAMP:20261205T193816Z
 DTSTART:20270220T040000Z
 DTEND:20270220T110000Z
 SUMMARY:India v. Australia — 4th Test — Day 2
 LOCATION:JSCA International Stadium Complex\, Ranchi
-DESCRIPTION:Series: India v Australia Tests 2027 - Men\nScheduled day estimate\; actual play may change due to weather\, light\, or match conditions.\nTimes use the board's scheduled match start where provided.\nOfficial board source: https://www.cricket.com.au/matches/series/CA:4617/india-v-australia-tests-2027-men
-URL:https://www.cricket.com.au/matches/series/CA:4617/india-v-australia-tests-2027-men
+DESCRIPTION:Series: India v Australia Tests 2027 - Men\nScheduled day estim
+ ate\; actual play may change due to weather\, light\, or match conditions.
+ \nTimes use the board's scheduled match start where provided.\nOfficial bo
+ ard source: https://www.cricket.com.au/matches/series/CA:4617/india-v-aust
+ ralia-tests-2027-men
+URL:https://www.cricket.com.au/matches/series/CA:4617/india-v-australia-tes
+ ts-2027-men
 STATUS:CONFIRMED
 BEGIN:VALARM
 TRIGGER:PT0M
@@ -598,13 +803,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ca-40227-day-3@ical.ndrwstn.github.io
-DTSTAMP:20261205T185550Z
+DTSTAMP:20261205T193816Z
 DTSTART:20270221T040000Z
 DTEND:20270221T110000Z
 SUMMARY:India v. Australia — 4th Test — Day 3
 LOCATION:JSCA International Stadium Complex\, Ranchi
-DESCRIPTION:Series: India v Australia Tests 2027 - Men\nScheduled day estimate\; actual play may change due to weather\, light\, or match conditions.\nTimes use the board's scheduled match start where provided.\nOfficial board source: https://www.cricket.com.au/matches/series/CA:4617/india-v-australia-tests-2027-men
-URL:https://www.cricket.com.au/matches/series/CA:4617/india-v-australia-tests-2027-men
+DESCRIPTION:Series: India v Australia Tests 2027 - Men\nScheduled day estim
+ ate\; actual play may change due to weather\, light\, or match conditions.
+ \nTimes use the board's scheduled match start where provided.\nOfficial bo
+ ard source: https://www.cricket.com.au/matches/series/CA:4617/india-v-aust
+ ralia-tests-2027-men
+URL:https://www.cricket.com.au/matches/series/CA:4617/india-v-australia-tes
+ ts-2027-men
 STATUS:CONFIRMED
 BEGIN:VALARM
 TRIGGER:PT0M
@@ -614,13 +824,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ca-40227-day-4@ical.ndrwstn.github.io
-DTSTAMP:20261205T185550Z
+DTSTAMP:20261205T193816Z
 DTSTART:20270222T040000Z
 DTEND:20270222T110000Z
 SUMMARY:India v. Australia — 4th Test — Day 4
 LOCATION:JSCA International Stadium Complex\, Ranchi
-DESCRIPTION:Series: India v Australia Tests 2027 - Men\nScheduled day estimate\; actual play may change due to weather\, light\, or match conditions.\nTimes use the board's scheduled match start where provided.\nOfficial board source: https://www.cricket.com.au/matches/series/CA:4617/india-v-australia-tests-2027-men
-URL:https://www.cricket.com.au/matches/series/CA:4617/india-v-australia-tests-2027-men
+DESCRIPTION:Series: India v Australia Tests 2027 - Men\nScheduled day estim
+ ate\; actual play may change due to weather\, light\, or match conditions.
+ \nTimes use the board's scheduled match start where provided.\nOfficial bo
+ ard source: https://www.cricket.com.au/matches/series/CA:4617/india-v-aust
+ ralia-tests-2027-men
+URL:https://www.cricket.com.au/matches/series/CA:4617/india-v-australia-tes
+ ts-2027-men
 STATUS:CONFIRMED
 BEGIN:VALARM
 TRIGGER:PT0M
@@ -630,13 +845,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ca-40227-day-5@ical.ndrwstn.github.io
-DTSTAMP:20261205T185550Z
+DTSTAMP:20261205T193816Z
 DTSTART:20270223T040000Z
 DTEND:20270223T110000Z
 SUMMARY:India v. Australia — 4th Test — Day 5
 LOCATION:JSCA International Stadium Complex\, Ranchi
-DESCRIPTION:Series: India v Australia Tests 2027 - Men\nScheduled day estimate\; actual play may change due to weather\, light\, or match conditions.\nTimes use the board's scheduled match start where provided.\nOfficial board source: https://www.cricket.com.au/matches/series/CA:4617/india-v-australia-tests-2027-men
-URL:https://www.cricket.com.au/matches/series/CA:4617/india-v-australia-tests-2027-men
+DESCRIPTION:Series: India v Australia Tests 2027 - Men\nScheduled day estim
+ ate\; actual play may change due to weather\, light\, or match conditions.
+ \nTimes use the board's scheduled match start where provided.\nOfficial bo
+ ard source: https://www.cricket.com.au/matches/series/CA:4617/india-v-aust
+ ralia-tests-2027-men
+URL:https://www.cricket.com.au/matches/series/CA:4617/india-v-australia-tes
+ ts-2027-men
 STATUS:CONFIRMED
 BEGIN:VALARM
 TRIGGER:PT0M
@@ -646,13 +866,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ca-40228-day-1@ical.ndrwstn.github.io
-DTSTAMP:20261205T185550Z
+DTSTAMP:20261205T193816Z
 DTSTART:20270227T040000Z
 DTEND:20270227T110000Z
 SUMMARY:India v. Australia — 5th Test — Day 1
 LOCATION:Narendra Modi Stadium\, Ahmedabad
-DESCRIPTION:Series: India v Australia Tests 2027 - Men\nScheduled day estimate\; actual play may change due to weather\, light\, or match conditions.\nTimes use the board's scheduled match start where provided.\nOfficial board source: https://www.cricket.com.au/matches/series/CA:4617/india-v-australia-tests-2027-men
-URL:https://www.cricket.com.au/matches/series/CA:4617/india-v-australia-tests-2027-men
+DESCRIPTION:Series: India v Australia Tests 2027 - Men\nScheduled day estim
+ ate\; actual play may change due to weather\, light\, or match conditions.
+ \nTimes use the board's scheduled match start where provided.\nOfficial bo
+ ard source: https://www.cricket.com.au/matches/series/CA:4617/india-v-aust
+ ralia-tests-2027-men
+URL:https://www.cricket.com.au/matches/series/CA:4617/india-v-australia-tes
+ ts-2027-men
 STATUS:CONFIRMED
 BEGIN:VALARM
 TRIGGER:PT0M
@@ -662,13 +887,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ca-40228-day-2@ical.ndrwstn.github.io
-DTSTAMP:20261205T185550Z
+DTSTAMP:20261205T193816Z
 DTSTART:20270228T040000Z
 DTEND:20270228T110000Z
 SUMMARY:India v. Australia — 5th Test — Day 2
 LOCATION:Narendra Modi Stadium\, Ahmedabad
-DESCRIPTION:Series: India v Australia Tests 2027 - Men\nScheduled day estimate\; actual play may change due to weather\, light\, or match conditions.\nTimes use the board's scheduled match start where provided.\nOfficial board source: https://www.cricket.com.au/matches/series/CA:4617/india-v-australia-tests-2027-men
-URL:https://www.cricket.com.au/matches/series/CA:4617/india-v-australia-tests-2027-men
+DESCRIPTION:Series: India v Australia Tests 2027 - Men\nScheduled day estim
+ ate\; actual play may change due to weather\, light\, or match conditions.
+ \nTimes use the board's scheduled match start where provided.\nOfficial bo
+ ard source: https://www.cricket.com.au/matches/series/CA:4617/india-v-aust
+ ralia-tests-2027-men
+URL:https://www.cricket.com.au/matches/series/CA:4617/india-v-australia-tes
+ ts-2027-men
 STATUS:CONFIRMED
 BEGIN:VALARM
 TRIGGER:PT0M
@@ -678,13 +908,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ca-40228-day-3@ical.ndrwstn.github.io
-DTSTAMP:20261205T185550Z
+DTSTAMP:20261205T193816Z
 DTSTART:20270301T040000Z
 DTEND:20270301T110000Z
 SUMMARY:India v. Australia — 5th Test — Day 3
 LOCATION:Narendra Modi Stadium\, Ahmedabad
-DESCRIPTION:Series: India v Australia Tests 2027 - Men\nScheduled day estimate\; actual play may change due to weather\, light\, or match conditions.\nTimes use the board's scheduled match start where provided.\nOfficial board source: https://www.cricket.com.au/matches/series/CA:4617/india-v-australia-tests-2027-men
-URL:https://www.cricket.com.au/matches/series/CA:4617/india-v-australia-tests-2027-men
+DESCRIPTION:Series: India v Australia Tests 2027 - Men\nScheduled day estim
+ ate\; actual play may change due to weather\, light\, or match conditions.
+ \nTimes use the board's scheduled match start where provided.\nOfficial bo
+ ard source: https://www.cricket.com.au/matches/series/CA:4617/india-v-aust
+ ralia-tests-2027-men
+URL:https://www.cricket.com.au/matches/series/CA:4617/india-v-australia-tes
+ ts-2027-men
 STATUS:CONFIRMED
 BEGIN:VALARM
 TRIGGER:PT0M
@@ -694,13 +929,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ca-40228-day-4@ical.ndrwstn.github.io
-DTSTAMP:20261205T185550Z
+DTSTAMP:20261205T193816Z
 DTSTART:20270302T040000Z
 DTEND:20270302T110000Z
 SUMMARY:India v. Australia — 5th Test — Day 4
 LOCATION:Narendra Modi Stadium\, Ahmedabad
-DESCRIPTION:Series: India v Australia Tests 2027 - Men\nScheduled day estimate\; actual play may change due to weather\, light\, or match conditions.\nTimes use the board's scheduled match start where provided.\nOfficial board source: https://www.cricket.com.au/matches/series/CA:4617/india-v-australia-tests-2027-men
-URL:https://www.cricket.com.au/matches/series/CA:4617/india-v-australia-tests-2027-men
+DESCRIPTION:Series: India v Australia Tests 2027 - Men\nScheduled day estim
+ ate\; actual play may change due to weather\, light\, or match conditions.
+ \nTimes use the board's scheduled match start where provided.\nOfficial bo
+ ard source: https://www.cricket.com.au/matches/series/CA:4617/india-v-aust
+ ralia-tests-2027-men
+URL:https://www.cricket.com.au/matches/series/CA:4617/india-v-australia-tes
+ ts-2027-men
 STATUS:CONFIRMED
 BEGIN:VALARM
 TRIGGER:PT0M
@@ -710,13 +950,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ca-40228-day-5@ical.ndrwstn.github.io
-DTSTAMP:20261205T185550Z
+DTSTAMP:20261205T193816Z
 DTSTART:20270303T040000Z
 DTEND:20270303T110000Z
 SUMMARY:India v. Australia — 5th Test — Day 5
 LOCATION:Narendra Modi Stadium\, Ahmedabad
-DESCRIPTION:Series: India v Australia Tests 2027 - Men\nScheduled day estimate\; actual play may change due to weather\, light\, or match conditions.\nTimes use the board's scheduled match start where provided.\nOfficial board source: https://www.cricket.com.au/matches/series/CA:4617/india-v-australia-tests-2027-men
-URL:https://www.cricket.com.au/matches/series/CA:4617/india-v-australia-tests-2027-men
+DESCRIPTION:Series: India v Australia Tests 2027 - Men\nScheduled day estim
+ ate\; actual play may change due to weather\, light\, or match conditions.
+ \nTimes use the board's scheduled match start where provided.\nOfficial bo
+ ard source: https://www.cricket.com.au/matches/series/CA:4617/india-v-aust
+ ralia-tests-2027-men
+URL:https://www.cricket.com.au/matches/series/CA:4617/india-v-australia-tes
+ ts-2027-men
 STATUS:CONFIRMED
 BEGIN:VALARM
 TRIGGER:PT0M
@@ -725,13 +970,18 @@ DESCRIPTION:India v. Australia — 5th Test — Day 5
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:ecb-England-Bangladesh-2027-05-28T11%3A00%3A00.000Z-Only%20Rothesay%20Test%20match-day-1@ical.ndrwstn.github.io
-DTSTAMP:20261205T185550Z
+UID:ecb-England-Bangladesh-2027-05-28T11%3A00%3A00.000Z-Only%20Rothesay%20T
+ est%20match-day-1@ical.ndrwstn.github.io
+DTSTAMP:20261205T193816Z
 DTSTART:20270528T110000Z
 DTEND:20270528T180000Z
 SUMMARY:England v. Bangladesh — Only Rothesay Test — Day 1
-LOCATION:Lord's Cricket Ground\, St John's Wood Road\, London NW8 8QN\, United Kingdom
-DESCRIPTION:Series: England Men v Bangladesh\nScheduled day estimate\; actual play may change due to weather\, light\, or match conditions.\nTimes use the board's scheduled match start where provided.\nOfficial board source: https://www.ecb.co.uk/news/4539854
+LOCATION:Lord's Cricket Ground\, St John's Wood Road\, London NW8 8QN\, Uni
+ ted Kingdom
+DESCRIPTION:Series: England Men v Bangladesh\nScheduled day estimate\; actu
+ al play may change due to weather\, light\, or match conditions.\nTimes us
+ e the board's scheduled match start where provided.\nOfficial board source
+ : https://www.ecb.co.uk/news/4539854
 URL:https://www.ecb.co.uk/news/4539854
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -741,13 +991,18 @@ DESCRIPTION:England v. Bangladesh — Only Rothesay Test — Day 1
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:ecb-England-Bangladesh-2027-05-28T11%3A00%3A00.000Z-Only%20Rothesay%20Test%20match-day-2@ical.ndrwstn.github.io
-DTSTAMP:20261205T185550Z
+UID:ecb-England-Bangladesh-2027-05-28T11%3A00%3A00.000Z-Only%20Rothesay%20T
+ est%20match-day-2@ical.ndrwstn.github.io
+DTSTAMP:20261205T193816Z
 DTSTART:20270529T110000Z
 DTEND:20270529T180000Z
 SUMMARY:England v. Bangladesh — Only Rothesay Test — Day 2
-LOCATION:Lord's Cricket Ground\, St John's Wood Road\, London NW8 8QN\, United Kingdom
-DESCRIPTION:Series: England Men v Bangladesh\nScheduled day estimate\; actual play may change due to weather\, light\, or match conditions.\nTimes use the board's scheduled match start where provided.\nOfficial board source: https://www.ecb.co.uk/news/4539854
+LOCATION:Lord's Cricket Ground\, St John's Wood Road\, London NW8 8QN\, Uni
+ ted Kingdom
+DESCRIPTION:Series: England Men v Bangladesh\nScheduled day estimate\; actu
+ al play may change due to weather\, light\, or match conditions.\nTimes us
+ e the board's scheduled match start where provided.\nOfficial board source
+ : https://www.ecb.co.uk/news/4539854
 URL:https://www.ecb.co.uk/news/4539854
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -757,13 +1012,18 @@ DESCRIPTION:England v. Bangladesh — Only Rothesay Test — Day 2
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:ecb-England-Bangladesh-2027-05-28T11%3A00%3A00.000Z-Only%20Rothesay%20Test%20match-day-3@ical.ndrwstn.github.io
-DTSTAMP:20261205T185550Z
+UID:ecb-England-Bangladesh-2027-05-28T11%3A00%3A00.000Z-Only%20Rothesay%20T
+ est%20match-day-3@ical.ndrwstn.github.io
+DTSTAMP:20261205T193816Z
 DTSTART:20270530T110000Z
 DTEND:20270530T180000Z
 SUMMARY:England v. Bangladesh — Only Rothesay Test — Day 3
-LOCATION:Lord's Cricket Ground\, St John's Wood Road\, London NW8 8QN\, United Kingdom
-DESCRIPTION:Series: England Men v Bangladesh\nScheduled day estimate\; actual play may change due to weather\, light\, or match conditions.\nTimes use the board's scheduled match start where provided.\nOfficial board source: https://www.ecb.co.uk/news/4539854
+LOCATION:Lord's Cricket Ground\, St John's Wood Road\, London NW8 8QN\, Uni
+ ted Kingdom
+DESCRIPTION:Series: England Men v Bangladesh\nScheduled day estimate\; actu
+ al play may change due to weather\, light\, or match conditions.\nTimes us
+ e the board's scheduled match start where provided.\nOfficial board source
+ : https://www.ecb.co.uk/news/4539854
 URL:https://www.ecb.co.uk/news/4539854
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -773,13 +1033,18 @@ DESCRIPTION:England v. Bangladesh — Only Rothesay Test — Day 3
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:ecb-England-Bangladesh-2027-05-28T11%3A00%3A00.000Z-Only%20Rothesay%20Test%20match-day-4@ical.ndrwstn.github.io
-DTSTAMP:20261205T185550Z
+UID:ecb-England-Bangladesh-2027-05-28T11%3A00%3A00.000Z-Only%20Rothesay%20T
+ est%20match-day-4@ical.ndrwstn.github.io
+DTSTAMP:20261205T193816Z
 DTSTART:20270531T110000Z
 DTEND:20270531T180000Z
 SUMMARY:England v. Bangladesh — Only Rothesay Test — Day 4
-LOCATION:Lord's Cricket Ground\, St John's Wood Road\, London NW8 8QN\, United Kingdom
-DESCRIPTION:Series: England Men v Bangladesh\nScheduled day estimate\; actual play may change due to weather\, light\, or match conditions.\nTimes use the board's scheduled match start where provided.\nOfficial board source: https://www.ecb.co.uk/news/4539854
+LOCATION:Lord's Cricket Ground\, St John's Wood Road\, London NW8 8QN\, Uni
+ ted Kingdom
+DESCRIPTION:Series: England Men v Bangladesh\nScheduled day estimate\; actu
+ al play may change due to weather\, light\, or match conditions.\nTimes us
+ e the board's scheduled match start where provided.\nOfficial board source
+ : https://www.ecb.co.uk/news/4539854
 URL:https://www.ecb.co.uk/news/4539854
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -789,13 +1054,18 @@ DESCRIPTION:England v. Bangladesh — Only Rothesay Test — Day 4
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:ecb-England-Bangladesh-2027-05-28T11%3A00%3A00.000Z-Only%20Rothesay%20Test%20match-day-5@ical.ndrwstn.github.io
-DTSTAMP:20261205T185550Z
+UID:ecb-England-Bangladesh-2027-05-28T11%3A00%3A00.000Z-Only%20Rothesay%20T
+ est%20match-day-5@ical.ndrwstn.github.io
+DTSTAMP:20261205T193816Z
 DTSTART:20270601T110000Z
 DTEND:20270601T180000Z
 SUMMARY:England v. Bangladesh — Only Rothesay Test — Day 5
-LOCATION:Lord's Cricket Ground\, St John's Wood Road\, London NW8 8QN\, United Kingdom
-DESCRIPTION:Series: England Men v Bangladesh\nScheduled day estimate\; actual play may change due to weather\, light\, or match conditions.\nTimes use the board's scheduled match start where provided.\nOfficial board source: https://www.ecb.co.uk/news/4539854
+LOCATION:Lord's Cricket Ground\, St John's Wood Road\, London NW8 8QN\, Uni
+ ted Kingdom
+DESCRIPTION:Series: England Men v Bangladesh\nScheduled day estimate\; actu
+ al play may change due to weather\, light\, or match conditions.\nTimes us
+ e the board's scheduled match start where provided.\nOfficial board source
+ : https://www.ecb.co.uk/news/4539854
 URL:https://www.ecb.co.uk/news/4539854
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -805,13 +1075,18 @@ DESCRIPTION:England v. Bangladesh — Only Rothesay Test — Day 5
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:ecb-England-Australia-2027-06-18T11%3A00%3A00.000Z-1st%20Rothesay%20Ashes%20Test%20match-day-1@ical.ndrwstn.github.io
-DTSTAMP:20261205T185550Z
+UID:ecb-England-Australia-2027-06-18T11%3A00%3A00.000Z-1st%20Rothesay%20Ash
+ es%20Test%20match-day-1@ical.ndrwstn.github.io
+DTSTAMP:20261205T193816Z
 DTSTART:20270618T110000Z
 DTEND:20270618T180000Z
 SUMMARY:England v. Australia — 1st Rothesay Ashes Test — Day 1
-LOCATION:Trent Bridge Cricket Ground\, Bridgford Road\, West Bridgford\, Nottingham NG2 6AG\, United Kingdom
-DESCRIPTION:Series: England Men v Australia – Rothesay Men’s Ashes\nScheduled day estimate\; actual play may change due to weather\, light\, or match conditions.\nTimes use the board's scheduled match start where provided.\nOfficial board source: https://www.ecb.co.uk/news/4539854
+LOCATION:Trent Bridge Cricket Ground\, Bridgford Road\, West Bridgford\, No
+ ttingham NG2 6AG\, United Kingdom
+DESCRIPTION:Series: England Men v Australia – Rothesay Men’s Ashes\nSch
+ eduled day estimate\; actual play may change due to weather\, light\, or m
+ atch conditions.\nTimes use the board's scheduled match start where provid
+ ed.\nOfficial board source: https://www.ecb.co.uk/news/4539854
 URL:https://www.ecb.co.uk/news/4539854
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -821,13 +1096,18 @@ DESCRIPTION:England v. Australia — 1st Rothesay Ashes Test — Day 1
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:ecb-England-Australia-2027-06-18T11%3A00%3A00.000Z-1st%20Rothesay%20Ashes%20Test%20match-day-2@ical.ndrwstn.github.io
-DTSTAMP:20261205T185550Z
+UID:ecb-England-Australia-2027-06-18T11%3A00%3A00.000Z-1st%20Rothesay%20Ash
+ es%20Test%20match-day-2@ical.ndrwstn.github.io
+DTSTAMP:20261205T193816Z
 DTSTART:20270619T110000Z
 DTEND:20270619T180000Z
 SUMMARY:England v. Australia — 1st Rothesay Ashes Test — Day 2
-LOCATION:Trent Bridge Cricket Ground\, Bridgford Road\, West Bridgford\, Nottingham NG2 6AG\, United Kingdom
-DESCRIPTION:Series: England Men v Australia – Rothesay Men’s Ashes\nScheduled day estimate\; actual play may change due to weather\, light\, or match conditions.\nTimes use the board's scheduled match start where provided.\nOfficial board source: https://www.ecb.co.uk/news/4539854
+LOCATION:Trent Bridge Cricket Ground\, Bridgford Road\, West Bridgford\, No
+ ttingham NG2 6AG\, United Kingdom
+DESCRIPTION:Series: England Men v Australia – Rothesay Men’s Ashes\nSch
+ eduled day estimate\; actual play may change due to weather\, light\, or m
+ atch conditions.\nTimes use the board's scheduled match start where provid
+ ed.\nOfficial board source: https://www.ecb.co.uk/news/4539854
 URL:https://www.ecb.co.uk/news/4539854
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -837,13 +1117,18 @@ DESCRIPTION:England v. Australia — 1st Rothesay Ashes Test — Day 2
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:ecb-England-Australia-2027-06-18T11%3A00%3A00.000Z-1st%20Rothesay%20Ashes%20Test%20match-day-3@ical.ndrwstn.github.io
-DTSTAMP:20261205T185550Z
+UID:ecb-England-Australia-2027-06-18T11%3A00%3A00.000Z-1st%20Rothesay%20Ash
+ es%20Test%20match-day-3@ical.ndrwstn.github.io
+DTSTAMP:20261205T193816Z
 DTSTART:20270620T110000Z
 DTEND:20270620T180000Z
 SUMMARY:England v. Australia — 1st Rothesay Ashes Test — Day 3
-LOCATION:Trent Bridge Cricket Ground\, Bridgford Road\, West Bridgford\, Nottingham NG2 6AG\, United Kingdom
-DESCRIPTION:Series: England Men v Australia – Rothesay Men’s Ashes\nScheduled day estimate\; actual play may change due to weather\, light\, or match conditions.\nTimes use the board's scheduled match start where provided.\nOfficial board source: https://www.ecb.co.uk/news/4539854
+LOCATION:Trent Bridge Cricket Ground\, Bridgford Road\, West Bridgford\, No
+ ttingham NG2 6AG\, United Kingdom
+DESCRIPTION:Series: England Men v Australia – Rothesay Men’s Ashes\nSch
+ eduled day estimate\; actual play may change due to weather\, light\, or m
+ atch conditions.\nTimes use the board's scheduled match start where provid
+ ed.\nOfficial board source: https://www.ecb.co.uk/news/4539854
 URL:https://www.ecb.co.uk/news/4539854
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -853,13 +1138,18 @@ DESCRIPTION:England v. Australia — 1st Rothesay Ashes Test — Day 3
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:ecb-England-Australia-2027-06-18T11%3A00%3A00.000Z-1st%20Rothesay%20Ashes%20Test%20match-day-4@ical.ndrwstn.github.io
-DTSTAMP:20261205T185550Z
+UID:ecb-England-Australia-2027-06-18T11%3A00%3A00.000Z-1st%20Rothesay%20Ash
+ es%20Test%20match-day-4@ical.ndrwstn.github.io
+DTSTAMP:20261205T193816Z
 DTSTART:20270621T110000Z
 DTEND:20270621T180000Z
 SUMMARY:England v. Australia — 1st Rothesay Ashes Test — Day 4
-LOCATION:Trent Bridge Cricket Ground\, Bridgford Road\, West Bridgford\, Nottingham NG2 6AG\, United Kingdom
-DESCRIPTION:Series: England Men v Australia – Rothesay Men’s Ashes\nScheduled day estimate\; actual play may change due to weather\, light\, or match conditions.\nTimes use the board's scheduled match start where provided.\nOfficial board source: https://www.ecb.co.uk/news/4539854
+LOCATION:Trent Bridge Cricket Ground\, Bridgford Road\, West Bridgford\, No
+ ttingham NG2 6AG\, United Kingdom
+DESCRIPTION:Series: England Men v Australia – Rothesay Men’s Ashes\nSch
+ eduled day estimate\; actual play may change due to weather\, light\, or m
+ atch conditions.\nTimes use the board's scheduled match start where provid
+ ed.\nOfficial board source: https://www.ecb.co.uk/news/4539854
 URL:https://www.ecb.co.uk/news/4539854
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -869,13 +1159,18 @@ DESCRIPTION:England v. Australia — 1st Rothesay Ashes Test — Day 4
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:ecb-England-Australia-2027-06-18T11%3A00%3A00.000Z-1st%20Rothesay%20Ashes%20Test%20match-day-5@ical.ndrwstn.github.io
-DTSTAMP:20261205T185550Z
+UID:ecb-England-Australia-2027-06-18T11%3A00%3A00.000Z-1st%20Rothesay%20Ash
+ es%20Test%20match-day-5@ical.ndrwstn.github.io
+DTSTAMP:20261205T193816Z
 DTSTART:20270622T110000Z
 DTEND:20270622T180000Z
 SUMMARY:England v. Australia — 1st Rothesay Ashes Test — Day 5
-LOCATION:Trent Bridge Cricket Ground\, Bridgford Road\, West Bridgford\, Nottingham NG2 6AG\, United Kingdom
-DESCRIPTION:Series: England Men v Australia – Rothesay Men’s Ashes\nScheduled day estimate\; actual play may change due to weather\, light\, or match conditions.\nTimes use the board's scheduled match start where provided.\nOfficial board source: https://www.ecb.co.uk/news/4539854
+LOCATION:Trent Bridge Cricket Ground\, Bridgford Road\, West Bridgford\, No
+ ttingham NG2 6AG\, United Kingdom
+DESCRIPTION:Series: England Men v Australia – Rothesay Men’s Ashes\nSch
+ eduled day estimate\; actual play may change due to weather\, light\, or m
+ atch conditions.\nTimes use the board's scheduled match start where provid
+ ed.\nOfficial board source: https://www.ecb.co.uk/news/4539854
 URL:https://www.ecb.co.uk/news/4539854
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -885,77 +1180,110 @@ DESCRIPTION:England v. Australia — 1st Rothesay Ashes Test — Day 5
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:ecb-England-Australia-2027-06-24T11%3A00%3A00.000Z-1st%20Rothesay%20Ashes%20Test%20match-day-1@ical.ndrwstn.github.io
-DTSTAMP:20261205T185550Z
+UID:ecb-England-Australia-2027-06-24T11%3A00%3A00.000Z-1st%20Rothesay%20Ash
+ es%20Test%20match-day-1@ical.ndrwstn.github.io
+DTSTAMP:20261205T193816Z
 DTSTART:20270624T110000Z
 DTEND:20270624T180000Z
-SUMMARY:Women’s England v. Australia — 1st Rothesay Ashes Test — Day 1
-LOCATION:Headingley Cricket Ground\, St Michael's Lane\, Headingley\, Leeds LS6 3BR\, United Kingdom
-DESCRIPTION:Series: England Women v Australia – Metro Bank Women’s Ashes\nScheduled day estimate\; actual play may change due to weather\, light\, or match conditions.\nTimes use the board's scheduled match start where provided.\nOfficial board source: https://www.ecb.co.uk/news/4539854
+SUMMARY:Women’s England v. Australia — 1st Rothesay Ashes Test — Day 
+ 1
+LOCATION:Headingley Cricket Ground\, St Michael's Lane\, Headingley\, Leeds
+  LS6 3BR\, United Kingdom
+DESCRIPTION:Series: England Women v Australia – Metro Bank Women’s Ashe
+ s\nScheduled day estimate\; actual play may change due to weather\, light\
+ , or match conditions.\nTimes use the board's scheduled match start where 
+ provided.\nOfficial board source: https://www.ecb.co.uk/news/4539854
 URL:https://www.ecb.co.uk/news/4539854
 STATUS:CONFIRMED
 BEGIN:VALARM
 TRIGGER:PT0M
 ACTION:DISPLAY
-DESCRIPTION:Women’s England v. Australia — 1st Rothesay Ashes Test — Day 1
+DESCRIPTION:Women’s England v. Australia — 1st Rothesay Ashes Test — 
+ Day 1
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:ecb-England-Australia-2027-06-24T11%3A00%3A00.000Z-1st%20Rothesay%20Ashes%20Test%20match-day-2@ical.ndrwstn.github.io
-DTSTAMP:20261205T185550Z
+UID:ecb-England-Australia-2027-06-24T11%3A00%3A00.000Z-1st%20Rothesay%20Ash
+ es%20Test%20match-day-2@ical.ndrwstn.github.io
+DTSTAMP:20261205T193816Z
 DTSTART:20270625T110000Z
 DTEND:20270625T180000Z
-SUMMARY:Women’s England v. Australia — 1st Rothesay Ashes Test — Day 2
-LOCATION:Headingley Cricket Ground\, St Michael's Lane\, Headingley\, Leeds LS6 3BR\, United Kingdom
-DESCRIPTION:Series: England Women v Australia – Metro Bank Women’s Ashes\nScheduled day estimate\; actual play may change due to weather\, light\, or match conditions.\nTimes use the board's scheduled match start where provided.\nOfficial board source: https://www.ecb.co.uk/news/4539854
+SUMMARY:Women’s England v. Australia — 1st Rothesay Ashes Test — Day 
+ 2
+LOCATION:Headingley Cricket Ground\, St Michael's Lane\, Headingley\, Leeds
+  LS6 3BR\, United Kingdom
+DESCRIPTION:Series: England Women v Australia – Metro Bank Women’s Ashe
+ s\nScheduled day estimate\; actual play may change due to weather\, light\
+ , or match conditions.\nTimes use the board's scheduled match start where 
+ provided.\nOfficial board source: https://www.ecb.co.uk/news/4539854
 URL:https://www.ecb.co.uk/news/4539854
 STATUS:CONFIRMED
 BEGIN:VALARM
 TRIGGER:PT0M
 ACTION:DISPLAY
-DESCRIPTION:Women’s England v. Australia — 1st Rothesay Ashes Test — Day 2
+DESCRIPTION:Women’s England v. Australia — 1st Rothesay Ashes Test — 
+ Day 2
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:ecb-England-Australia-2027-06-24T11%3A00%3A00.000Z-1st%20Rothesay%20Ashes%20Test%20match-day-3@ical.ndrwstn.github.io
-DTSTAMP:20261205T185550Z
+UID:ecb-England-Australia-2027-06-24T11%3A00%3A00.000Z-1st%20Rothesay%20Ash
+ es%20Test%20match-day-3@ical.ndrwstn.github.io
+DTSTAMP:20261205T193816Z
 DTSTART:20270626T110000Z
 DTEND:20270626T180000Z
-SUMMARY:Women’s England v. Australia — 1st Rothesay Ashes Test — Day 3
-LOCATION:Headingley Cricket Ground\, St Michael's Lane\, Headingley\, Leeds LS6 3BR\, United Kingdom
-DESCRIPTION:Series: England Women v Australia – Metro Bank Women’s Ashes\nScheduled day estimate\; actual play may change due to weather\, light\, or match conditions.\nTimes use the board's scheduled match start where provided.\nOfficial board source: https://www.ecb.co.uk/news/4539854
+SUMMARY:Women’s England v. Australia — 1st Rothesay Ashes Test — Day 
+ 3
+LOCATION:Headingley Cricket Ground\, St Michael's Lane\, Headingley\, Leeds
+  LS6 3BR\, United Kingdom
+DESCRIPTION:Series: England Women v Australia – Metro Bank Women’s Ashe
+ s\nScheduled day estimate\; actual play may change due to weather\, light\
+ , or match conditions.\nTimes use the board's scheduled match start where 
+ provided.\nOfficial board source: https://www.ecb.co.uk/news/4539854
 URL:https://www.ecb.co.uk/news/4539854
 STATUS:CONFIRMED
 BEGIN:VALARM
 TRIGGER:PT0M
 ACTION:DISPLAY
-DESCRIPTION:Women’s England v. Australia — 1st Rothesay Ashes Test — Day 3
+DESCRIPTION:Women’s England v. Australia — 1st Rothesay Ashes Test — 
+ Day 3
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:ecb-England-Australia-2027-06-24T11%3A00%3A00.000Z-1st%20Rothesay%20Ashes%20Test%20match-day-4@ical.ndrwstn.github.io
-DTSTAMP:20261205T185550Z
+UID:ecb-England-Australia-2027-06-24T11%3A00%3A00.000Z-1st%20Rothesay%20Ash
+ es%20Test%20match-day-4@ical.ndrwstn.github.io
+DTSTAMP:20261205T193816Z
 DTSTART:20270627T110000Z
 DTEND:20270627T180000Z
-SUMMARY:Women’s England v. Australia — 1st Rothesay Ashes Test — Day 4
-LOCATION:Headingley Cricket Ground\, St Michael's Lane\, Headingley\, Leeds LS6 3BR\, United Kingdom
-DESCRIPTION:Series: England Women v Australia – Metro Bank Women’s Ashes\nScheduled day estimate\; actual play may change due to weather\, light\, or match conditions.\nTimes use the board's scheduled match start where provided.\nOfficial board source: https://www.ecb.co.uk/news/4539854
+SUMMARY:Women’s England v. Australia — 1st Rothesay Ashes Test — Day 
+ 4
+LOCATION:Headingley Cricket Ground\, St Michael's Lane\, Headingley\, Leeds
+  LS6 3BR\, United Kingdom
+DESCRIPTION:Series: England Women v Australia – Metro Bank Women’s Ashe
+ s\nScheduled day estimate\; actual play may change due to weather\, light\
+ , or match conditions.\nTimes use the board's scheduled match start where 
+ provided.\nOfficial board source: https://www.ecb.co.uk/news/4539854
 URL:https://www.ecb.co.uk/news/4539854
 STATUS:CONFIRMED
 BEGIN:VALARM
 TRIGGER:PT0M
 ACTION:DISPLAY
-DESCRIPTION:Women’s England v. Australia — 1st Rothesay Ashes Test — Day 4
+DESCRIPTION:Women’s England v. Australia — 1st Rothesay Ashes Test — 
+ Day 4
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:ecb-England-Australia-2027-06-30T11%3A00%3A00.000Z-2nd%20Rothesay%20Ashes%20Test-day-1@ical.ndrwstn.github.io
-DTSTAMP:20261205T185550Z
+UID:ecb-England-Australia-2027-06-30T11%3A00%3A00.000Z-2nd%20Rothesay%20Ash
+ es%20Test-day-1@ical.ndrwstn.github.io
+DTSTAMP:20261205T193816Z
 DTSTART:20270630T110000Z
 DTEND:20270630T180000Z
 SUMMARY:England v. Australia — 2nd Rothesay Ashes Test — Day 1
-LOCATION:Lord's Cricket Ground\, St John's Wood Road\, London NW8 8QN\, United Kingdom
-DESCRIPTION:Series: England Men v Australia – Rothesay Men’s Ashes\nScheduled day estimate\; actual play may change due to weather\, light\, or match conditions.\nTimes use the board's scheduled match start where provided.\nOfficial board source: https://www.ecb.co.uk/news/4539854
+LOCATION:Lord's Cricket Ground\, St John's Wood Road\, London NW8 8QN\, Uni
+ ted Kingdom
+DESCRIPTION:Series: England Men v Australia – Rothesay Men’s Ashes\nSch
+ eduled day estimate\; actual play may change due to weather\, light\, or m
+ atch conditions.\nTimes use the board's scheduled match start where provid
+ ed.\nOfficial board source: https://www.ecb.co.uk/news/4539854
 URL:https://www.ecb.co.uk/news/4539854
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -965,13 +1293,18 @@ DESCRIPTION:England v. Australia — 2nd Rothesay Ashes Test — Day 1
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:ecb-England-Australia-2027-06-30T11%3A00%3A00.000Z-2nd%20Rothesay%20Ashes%20Test-day-2@ical.ndrwstn.github.io
-DTSTAMP:20261205T185550Z
+UID:ecb-England-Australia-2027-06-30T11%3A00%3A00.000Z-2nd%20Rothesay%20Ash
+ es%20Test-day-2@ical.ndrwstn.github.io
+DTSTAMP:20261205T193816Z
 DTSTART:20270701T110000Z
 DTEND:20270701T180000Z
 SUMMARY:England v. Australia — 2nd Rothesay Ashes Test — Day 2
-LOCATION:Lord's Cricket Ground\, St John's Wood Road\, London NW8 8QN\, United Kingdom
-DESCRIPTION:Series: England Men v Australia – Rothesay Men’s Ashes\nScheduled day estimate\; actual play may change due to weather\, light\, or match conditions.\nTimes use the board's scheduled match start where provided.\nOfficial board source: https://www.ecb.co.uk/news/4539854
+LOCATION:Lord's Cricket Ground\, St John's Wood Road\, London NW8 8QN\, Uni
+ ted Kingdom
+DESCRIPTION:Series: England Men v Australia – Rothesay Men’s Ashes\nSch
+ eduled day estimate\; actual play may change due to weather\, light\, or m
+ atch conditions.\nTimes use the board's scheduled match start where provid
+ ed.\nOfficial board source: https://www.ecb.co.uk/news/4539854
 URL:https://www.ecb.co.uk/news/4539854
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -981,13 +1314,18 @@ DESCRIPTION:England v. Australia — 2nd Rothesay Ashes Test — Day 2
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:ecb-England-Australia-2027-06-30T11%3A00%3A00.000Z-2nd%20Rothesay%20Ashes%20Test-day-3@ical.ndrwstn.github.io
-DTSTAMP:20261205T185550Z
+UID:ecb-England-Australia-2027-06-30T11%3A00%3A00.000Z-2nd%20Rothesay%20Ash
+ es%20Test-day-3@ical.ndrwstn.github.io
+DTSTAMP:20261205T193816Z
 DTSTART:20270702T110000Z
 DTEND:20270702T180000Z
 SUMMARY:England v. Australia — 2nd Rothesay Ashes Test — Day 3
-LOCATION:Lord's Cricket Ground\, St John's Wood Road\, London NW8 8QN\, United Kingdom
-DESCRIPTION:Series: England Men v Australia – Rothesay Men’s Ashes\nScheduled day estimate\; actual play may change due to weather\, light\, or match conditions.\nTimes use the board's scheduled match start where provided.\nOfficial board source: https://www.ecb.co.uk/news/4539854
+LOCATION:Lord's Cricket Ground\, St John's Wood Road\, London NW8 8QN\, Uni
+ ted Kingdom
+DESCRIPTION:Series: England Men v Australia – Rothesay Men’s Ashes\nSch
+ eduled day estimate\; actual play may change due to weather\, light\, or m
+ atch conditions.\nTimes use the board's scheduled match start where provid
+ ed.\nOfficial board source: https://www.ecb.co.uk/news/4539854
 URL:https://www.ecb.co.uk/news/4539854
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -997,13 +1335,18 @@ DESCRIPTION:England v. Australia — 2nd Rothesay Ashes Test — Day 3
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:ecb-England-Australia-2027-06-30T11%3A00%3A00.000Z-2nd%20Rothesay%20Ashes%20Test-day-4@ical.ndrwstn.github.io
-DTSTAMP:20261205T185550Z
+UID:ecb-England-Australia-2027-06-30T11%3A00%3A00.000Z-2nd%20Rothesay%20Ash
+ es%20Test-day-4@ical.ndrwstn.github.io
+DTSTAMP:20261205T193816Z
 DTSTART:20270703T110000Z
 DTEND:20270703T180000Z
 SUMMARY:England v. Australia — 2nd Rothesay Ashes Test — Day 4
-LOCATION:Lord's Cricket Ground\, St John's Wood Road\, London NW8 8QN\, United Kingdom
-DESCRIPTION:Series: England Men v Australia – Rothesay Men’s Ashes\nScheduled day estimate\; actual play may change due to weather\, light\, or match conditions.\nTimes use the board's scheduled match start where provided.\nOfficial board source: https://www.ecb.co.uk/news/4539854
+LOCATION:Lord's Cricket Ground\, St John's Wood Road\, London NW8 8QN\, Uni
+ ted Kingdom
+DESCRIPTION:Series: England Men v Australia – Rothesay Men’s Ashes\nSch
+ eduled day estimate\; actual play may change due to weather\, light\, or m
+ atch conditions.\nTimes use the board's scheduled match start where provid
+ ed.\nOfficial board source: https://www.ecb.co.uk/news/4539854
 URL:https://www.ecb.co.uk/news/4539854
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -1013,13 +1356,18 @@ DESCRIPTION:England v. Australia — 2nd Rothesay Ashes Test — Day 4
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:ecb-England-Australia-2027-06-30T11%3A00%3A00.000Z-2nd%20Rothesay%20Ashes%20Test-day-5@ical.ndrwstn.github.io
-DTSTAMP:20261205T185550Z
+UID:ecb-England-Australia-2027-06-30T11%3A00%3A00.000Z-2nd%20Rothesay%20Ash
+ es%20Test-day-5@ical.ndrwstn.github.io
+DTSTAMP:20261205T193816Z
 DTSTART:20270704T110000Z
 DTEND:20270704T180000Z
 SUMMARY:England v. Australia — 2nd Rothesay Ashes Test — Day 5
-LOCATION:Lord's Cricket Ground\, St John's Wood Road\, London NW8 8QN\, United Kingdom
-DESCRIPTION:Series: England Men v Australia – Rothesay Men’s Ashes\nScheduled day estimate\; actual play may change due to weather\, light\, or match conditions.\nTimes use the board's scheduled match start where provided.\nOfficial board source: https://www.ecb.co.uk/news/4539854
+LOCATION:Lord's Cricket Ground\, St John's Wood Road\, London NW8 8QN\, Uni
+ ted Kingdom
+DESCRIPTION:Series: England Men v Australia – Rothesay Men’s Ashes\nSch
+ eduled day estimate\; actual play may change due to weather\, light\, or m
+ atch conditions.\nTimes use the board's scheduled match start where provid
+ ed.\nOfficial board source: https://www.ecb.co.uk/news/4539854
 URL:https://www.ecb.co.uk/news/4539854
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -1029,13 +1377,18 @@ DESCRIPTION:England v. Australia — 2nd Rothesay Ashes Test — Day 5
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:ecb-England-Australia-2027-07-08T11%3A00%3A00.000Z-3rd%20Rothesay%20Ashes%20Test-day-1@ical.ndrwstn.github.io
-DTSTAMP:20261205T185550Z
+UID:ecb-England-Australia-2027-07-08T11%3A00%3A00.000Z-3rd%20Rothesay%20Ash
+ es%20Test-day-1@ical.ndrwstn.github.io
+DTSTAMP:20261205T193816Z
 DTSTART:20270708T110000Z
 DTEND:20270708T180000Z
 SUMMARY:England v. Australia — 3rd Rothesay Ashes Test — Day 1
-LOCATION:Edgbaston Stadium\, Edgbaston Road\, Birmingham B5 7QU\, United Kingdom
-DESCRIPTION:Series: England Men v Australia – Rothesay Men’s Ashes\nScheduled day estimate\; actual play may change due to weather\, light\, or match conditions.\nTimes use the board's scheduled match start where provided.\nOfficial board source: https://www.ecb.co.uk/news/4539854
+LOCATION:Edgbaston Stadium\, Edgbaston Road\, Birmingham B5 7QU\, United Ki
+ ngdom
+DESCRIPTION:Series: England Men v Australia – Rothesay Men’s Ashes\nSch
+ eduled day estimate\; actual play may change due to weather\, light\, or m
+ atch conditions.\nTimes use the board's scheduled match start where provid
+ ed.\nOfficial board source: https://www.ecb.co.uk/news/4539854
 URL:https://www.ecb.co.uk/news/4539854
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -1045,13 +1398,18 @@ DESCRIPTION:England v. Australia — 3rd Rothesay Ashes Test — Day 1
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:ecb-England-Australia-2027-07-08T11%3A00%3A00.000Z-3rd%20Rothesay%20Ashes%20Test-day-2@ical.ndrwstn.github.io
-DTSTAMP:20261205T185550Z
+UID:ecb-England-Australia-2027-07-08T11%3A00%3A00.000Z-3rd%20Rothesay%20Ash
+ es%20Test-day-2@ical.ndrwstn.github.io
+DTSTAMP:20261205T193816Z
 DTSTART:20270709T110000Z
 DTEND:20270709T180000Z
 SUMMARY:England v. Australia — 3rd Rothesay Ashes Test — Day 2
-LOCATION:Edgbaston Stadium\, Edgbaston Road\, Birmingham B5 7QU\, United Kingdom
-DESCRIPTION:Series: England Men v Australia – Rothesay Men’s Ashes\nScheduled day estimate\; actual play may change due to weather\, light\, or match conditions.\nTimes use the board's scheduled match start where provided.\nOfficial board source: https://www.ecb.co.uk/news/4539854
+LOCATION:Edgbaston Stadium\, Edgbaston Road\, Birmingham B5 7QU\, United Ki
+ ngdom
+DESCRIPTION:Series: England Men v Australia – Rothesay Men’s Ashes\nSch
+ eduled day estimate\; actual play may change due to weather\, light\, or m
+ atch conditions.\nTimes use the board's scheduled match start where provid
+ ed.\nOfficial board source: https://www.ecb.co.uk/news/4539854
 URL:https://www.ecb.co.uk/news/4539854
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -1061,13 +1419,18 @@ DESCRIPTION:England v. Australia — 3rd Rothesay Ashes Test — Day 2
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:ecb-England-Australia-2027-07-08T11%3A00%3A00.000Z-3rd%20Rothesay%20Ashes%20Test-day-3@ical.ndrwstn.github.io
-DTSTAMP:20261205T185550Z
+UID:ecb-England-Australia-2027-07-08T11%3A00%3A00.000Z-3rd%20Rothesay%20Ash
+ es%20Test-day-3@ical.ndrwstn.github.io
+DTSTAMP:20261205T193816Z
 DTSTART:20270710T110000Z
 DTEND:20270710T180000Z
 SUMMARY:England v. Australia — 3rd Rothesay Ashes Test — Day 3
-LOCATION:Edgbaston Stadium\, Edgbaston Road\, Birmingham B5 7QU\, United Kingdom
-DESCRIPTION:Series: England Men v Australia – Rothesay Men’s Ashes\nScheduled day estimate\; actual play may change due to weather\, light\, or match conditions.\nTimes use the board's scheduled match start where provided.\nOfficial board source: https://www.ecb.co.uk/news/4539854
+LOCATION:Edgbaston Stadium\, Edgbaston Road\, Birmingham B5 7QU\, United Ki
+ ngdom
+DESCRIPTION:Series: England Men v Australia – Rothesay Men’s Ashes\nSch
+ eduled day estimate\; actual play may change due to weather\, light\, or m
+ atch conditions.\nTimes use the board's scheduled match start where provid
+ ed.\nOfficial board source: https://www.ecb.co.uk/news/4539854
 URL:https://www.ecb.co.uk/news/4539854
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -1077,13 +1440,18 @@ DESCRIPTION:England v. Australia — 3rd Rothesay Ashes Test — Day 3
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:ecb-England-Australia-2027-07-08T11%3A00%3A00.000Z-3rd%20Rothesay%20Ashes%20Test-day-4@ical.ndrwstn.github.io
-DTSTAMP:20261205T185550Z
+UID:ecb-England-Australia-2027-07-08T11%3A00%3A00.000Z-3rd%20Rothesay%20Ash
+ es%20Test-day-4@ical.ndrwstn.github.io
+DTSTAMP:20261205T193816Z
 DTSTART:20270711T110000Z
 DTEND:20270711T180000Z
 SUMMARY:England v. Australia — 3rd Rothesay Ashes Test — Day 4
-LOCATION:Edgbaston Stadium\, Edgbaston Road\, Birmingham B5 7QU\, United Kingdom
-DESCRIPTION:Series: England Men v Australia – Rothesay Men’s Ashes\nScheduled day estimate\; actual play may change due to weather\, light\, or match conditions.\nTimes use the board's scheduled match start where provided.\nOfficial board source: https://www.ecb.co.uk/news/4539854
+LOCATION:Edgbaston Stadium\, Edgbaston Road\, Birmingham B5 7QU\, United Ki
+ ngdom
+DESCRIPTION:Series: England Men v Australia – Rothesay Men’s Ashes\nSch
+ eduled day estimate\; actual play may change due to weather\, light\, or m
+ atch conditions.\nTimes use the board's scheduled match start where provid
+ ed.\nOfficial board source: https://www.ecb.co.uk/news/4539854
 URL:https://www.ecb.co.uk/news/4539854
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -1093,13 +1461,18 @@ DESCRIPTION:England v. Australia — 3rd Rothesay Ashes Test — Day 4
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:ecb-England-Australia-2027-07-08T11%3A00%3A00.000Z-3rd%20Rothesay%20Ashes%20Test-day-5@ical.ndrwstn.github.io
-DTSTAMP:20261205T185550Z
+UID:ecb-England-Australia-2027-07-08T11%3A00%3A00.000Z-3rd%20Rothesay%20Ash
+ es%20Test-day-5@ical.ndrwstn.github.io
+DTSTAMP:20261205T193816Z
 DTSTART:20270712T110000Z
 DTEND:20270712T180000Z
 SUMMARY:England v. Australia — 3rd Rothesay Ashes Test — Day 5
-LOCATION:Edgbaston Stadium\, Edgbaston Road\, Birmingham B5 7QU\, United Kingdom
-DESCRIPTION:Series: England Men v Australia – Rothesay Men’s Ashes\nScheduled day estimate\; actual play may change due to weather\, light\, or match conditions.\nTimes use the board's scheduled match start where provided.\nOfficial board source: https://www.ecb.co.uk/news/4539854
+LOCATION:Edgbaston Stadium\, Edgbaston Road\, Birmingham B5 7QU\, United Ki
+ ngdom
+DESCRIPTION:Series: England Men v Australia – Rothesay Men’s Ashes\nSch
+ eduled day estimate\; actual play may change due to weather\, light\, or m
+ atch conditions.\nTimes use the board's scheduled match start where provid
+ ed.\nOfficial board source: https://www.ecb.co.uk/news/4539854
 URL:https://www.ecb.co.uk/news/4539854
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -1109,13 +1482,18 @@ DESCRIPTION:England v. Australia — 3rd Rothesay Ashes Test — Day 5
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:ecb-England-Australia-2027-07-21T11%3A00%3A00.000Z-4th%20Rothesay%20Ashes%20Test-day-1@ical.ndrwstn.github.io
-DTSTAMP:20261205T185550Z
+UID:ecb-England-Australia-2027-07-21T11%3A00%3A00.000Z-4th%20Rothesay%20Ash
+ es%20Test-day-1@ical.ndrwstn.github.io
+DTSTAMP:20261205T193816Z
 DTSTART:20270721T110000Z
 DTEND:20270721T180000Z
 SUMMARY:England v. Australia — 4th Rothesay Ashes Test — Day 1
-LOCATION:Utilita Bowl\, Botley Road\, West End\, Southampton SO30 3XH\, United Kingdom
-DESCRIPTION:Series: England Men v Australia – Rothesay Men’s Ashes\nScheduled day estimate\; actual play may change due to weather\, light\, or match conditions.\nTimes use the board's scheduled match start where provided.\nOfficial board source: https://www.ecb.co.uk/news/4539854
+LOCATION:Utilita Bowl\, Botley Road\, West End\, Southampton SO30 3XH\, Uni
+ ted Kingdom
+DESCRIPTION:Series: England Men v Australia – Rothesay Men’s Ashes\nSch
+ eduled day estimate\; actual play may change due to weather\, light\, or m
+ atch conditions.\nTimes use the board's scheduled match start where provid
+ ed.\nOfficial board source: https://www.ecb.co.uk/news/4539854
 URL:https://www.ecb.co.uk/news/4539854
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -1125,13 +1503,18 @@ DESCRIPTION:England v. Australia — 4th Rothesay Ashes Test — Day 1
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:ecb-England-Australia-2027-07-21T11%3A00%3A00.000Z-4th%20Rothesay%20Ashes%20Test-day-2@ical.ndrwstn.github.io
-DTSTAMP:20261205T185550Z
+UID:ecb-England-Australia-2027-07-21T11%3A00%3A00.000Z-4th%20Rothesay%20Ash
+ es%20Test-day-2@ical.ndrwstn.github.io
+DTSTAMP:20261205T193816Z
 DTSTART:20270722T110000Z
 DTEND:20270722T180000Z
 SUMMARY:England v. Australia — 4th Rothesay Ashes Test — Day 2
-LOCATION:Utilita Bowl\, Botley Road\, West End\, Southampton SO30 3XH\, United Kingdom
-DESCRIPTION:Series: England Men v Australia – Rothesay Men’s Ashes\nScheduled day estimate\; actual play may change due to weather\, light\, or match conditions.\nTimes use the board's scheduled match start where provided.\nOfficial board source: https://www.ecb.co.uk/news/4539854
+LOCATION:Utilita Bowl\, Botley Road\, West End\, Southampton SO30 3XH\, Uni
+ ted Kingdom
+DESCRIPTION:Series: England Men v Australia – Rothesay Men’s Ashes\nSch
+ eduled day estimate\; actual play may change due to weather\, light\, or m
+ atch conditions.\nTimes use the board's scheduled match start where provid
+ ed.\nOfficial board source: https://www.ecb.co.uk/news/4539854
 URL:https://www.ecb.co.uk/news/4539854
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -1141,13 +1524,18 @@ DESCRIPTION:England v. Australia — 4th Rothesay Ashes Test — Day 2
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:ecb-England-Australia-2027-07-21T11%3A00%3A00.000Z-4th%20Rothesay%20Ashes%20Test-day-3@ical.ndrwstn.github.io
-DTSTAMP:20261205T185550Z
+UID:ecb-England-Australia-2027-07-21T11%3A00%3A00.000Z-4th%20Rothesay%20Ash
+ es%20Test-day-3@ical.ndrwstn.github.io
+DTSTAMP:20261205T193816Z
 DTSTART:20270723T110000Z
 DTEND:20270723T180000Z
 SUMMARY:England v. Australia — 4th Rothesay Ashes Test — Day 3
-LOCATION:Utilita Bowl\, Botley Road\, West End\, Southampton SO30 3XH\, United Kingdom
-DESCRIPTION:Series: England Men v Australia – Rothesay Men’s Ashes\nScheduled day estimate\; actual play may change due to weather\, light\, or match conditions.\nTimes use the board's scheduled match start where provided.\nOfficial board source: https://www.ecb.co.uk/news/4539854
+LOCATION:Utilita Bowl\, Botley Road\, West End\, Southampton SO30 3XH\, Uni
+ ted Kingdom
+DESCRIPTION:Series: England Men v Australia – Rothesay Men’s Ashes\nSch
+ eduled day estimate\; actual play may change due to weather\, light\, or m
+ atch conditions.\nTimes use the board's scheduled match start where provid
+ ed.\nOfficial board source: https://www.ecb.co.uk/news/4539854
 URL:https://www.ecb.co.uk/news/4539854
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -1157,13 +1545,18 @@ DESCRIPTION:England v. Australia — 4th Rothesay Ashes Test — Day 3
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:ecb-England-Australia-2027-07-21T11%3A00%3A00.000Z-4th%20Rothesay%20Ashes%20Test-day-4@ical.ndrwstn.github.io
-DTSTAMP:20261205T185550Z
+UID:ecb-England-Australia-2027-07-21T11%3A00%3A00.000Z-4th%20Rothesay%20Ash
+ es%20Test-day-4@ical.ndrwstn.github.io
+DTSTAMP:20261205T193816Z
 DTSTART:20270724T110000Z
 DTEND:20270724T180000Z
 SUMMARY:England v. Australia — 4th Rothesay Ashes Test — Day 4
-LOCATION:Utilita Bowl\, Botley Road\, West End\, Southampton SO30 3XH\, United Kingdom
-DESCRIPTION:Series: England Men v Australia – Rothesay Men’s Ashes\nScheduled day estimate\; actual play may change due to weather\, light\, or match conditions.\nTimes use the board's scheduled match start where provided.\nOfficial board source: https://www.ecb.co.uk/news/4539854
+LOCATION:Utilita Bowl\, Botley Road\, West End\, Southampton SO30 3XH\, Uni
+ ted Kingdom
+DESCRIPTION:Series: England Men v Australia – Rothesay Men’s Ashes\nSch
+ eduled day estimate\; actual play may change due to weather\, light\, or m
+ atch conditions.\nTimes use the board's scheduled match start where provid
+ ed.\nOfficial board source: https://www.ecb.co.uk/news/4539854
 URL:https://www.ecb.co.uk/news/4539854
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -1173,13 +1566,18 @@ DESCRIPTION:England v. Australia — 4th Rothesay Ashes Test — Day 4
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:ecb-England-Australia-2027-07-21T11%3A00%3A00.000Z-4th%20Rothesay%20Ashes%20Test-day-5@ical.ndrwstn.github.io
-DTSTAMP:20261205T185550Z
+UID:ecb-England-Australia-2027-07-21T11%3A00%3A00.000Z-4th%20Rothesay%20Ash
+ es%20Test-day-5@ical.ndrwstn.github.io
+DTSTAMP:20261205T193816Z
 DTSTART:20270725T110000Z
 DTEND:20270725T180000Z
 SUMMARY:England v. Australia — 4th Rothesay Ashes Test — Day 5
-LOCATION:Utilita Bowl\, Botley Road\, West End\, Southampton SO30 3XH\, United Kingdom
-DESCRIPTION:Series: England Men v Australia – Rothesay Men’s Ashes\nScheduled day estimate\; actual play may change due to weather\, light\, or match conditions.\nTimes use the board's scheduled match start where provided.\nOfficial board source: https://www.ecb.co.uk/news/4539854
+LOCATION:Utilita Bowl\, Botley Road\, West End\, Southampton SO30 3XH\, Uni
+ ted Kingdom
+DESCRIPTION:Series: England Men v Australia – Rothesay Men’s Ashes\nSch
+ eduled day estimate\; actual play may change due to weather\, light\, or m
+ atch conditions.\nTimes use the board's scheduled match start where provid
+ ed.\nOfficial board source: https://www.ecb.co.uk/news/4539854
 URL:https://www.ecb.co.uk/news/4539854
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -1189,13 +1587,17 @@ DESCRIPTION:England v. Australia — 4th Rothesay Ashes Test — Day 5
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:ecb-England-Australia-2027-07-29T11%3A00%3A00.000Z-5th%20Rothesay%20Ashes%20Test-day-1@ical.ndrwstn.github.io
-DTSTAMP:20261205T185550Z
+UID:ecb-England-Australia-2027-07-29T11%3A00%3A00.000Z-5th%20Rothesay%20Ash
+ es%20Test-day-1@ical.ndrwstn.github.io
+DTSTAMP:20261205T193816Z
 DTSTART:20270729T110000Z
 DTEND:20270729T180000Z
 SUMMARY:England v. Australia — 5th Rothesay Ashes Test — Day 1
 LOCATION:The Kia Oval\, Kennington Oval\, London SE11 5SS\, United Kingdom
-DESCRIPTION:Series: England Men v Australia – Rothesay Men’s Ashes\nScheduled day estimate\; actual play may change due to weather\, light\, or match conditions.\nTimes use the board's scheduled match start where provided.\nOfficial board source: https://www.ecb.co.uk/news/4539854
+DESCRIPTION:Series: England Men v Australia – Rothesay Men’s Ashes\nSch
+ eduled day estimate\; actual play may change due to weather\, light\, or m
+ atch conditions.\nTimes use the board's scheduled match start where provid
+ ed.\nOfficial board source: https://www.ecb.co.uk/news/4539854
 URL:https://www.ecb.co.uk/news/4539854
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -1205,13 +1607,17 @@ DESCRIPTION:England v. Australia — 5th Rothesay Ashes Test — Day 1
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:ecb-England-Australia-2027-07-29T11%3A00%3A00.000Z-5th%20Rothesay%20Ashes%20Test-day-2@ical.ndrwstn.github.io
-DTSTAMP:20261205T185550Z
+UID:ecb-England-Australia-2027-07-29T11%3A00%3A00.000Z-5th%20Rothesay%20Ash
+ es%20Test-day-2@ical.ndrwstn.github.io
+DTSTAMP:20261205T193816Z
 DTSTART:20270730T110000Z
 DTEND:20270730T180000Z
 SUMMARY:England v. Australia — 5th Rothesay Ashes Test — Day 2
 LOCATION:The Kia Oval\, Kennington Oval\, London SE11 5SS\, United Kingdom
-DESCRIPTION:Series: England Men v Australia – Rothesay Men’s Ashes\nScheduled day estimate\; actual play may change due to weather\, light\, or match conditions.\nTimes use the board's scheduled match start where provided.\nOfficial board source: https://www.ecb.co.uk/news/4539854
+DESCRIPTION:Series: England Men v Australia – Rothesay Men’s Ashes\nSch
+ eduled day estimate\; actual play may change due to weather\, light\, or m
+ atch conditions.\nTimes use the board's scheduled match start where provid
+ ed.\nOfficial board source: https://www.ecb.co.uk/news/4539854
 URL:https://www.ecb.co.uk/news/4539854
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -1221,13 +1627,17 @@ DESCRIPTION:England v. Australia — 5th Rothesay Ashes Test — Day 2
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:ecb-England-Australia-2027-07-29T11%3A00%3A00.000Z-5th%20Rothesay%20Ashes%20Test-day-3@ical.ndrwstn.github.io
-DTSTAMP:20261205T185550Z
+UID:ecb-England-Australia-2027-07-29T11%3A00%3A00.000Z-5th%20Rothesay%20Ash
+ es%20Test-day-3@ical.ndrwstn.github.io
+DTSTAMP:20261205T193816Z
 DTSTART:20270731T110000Z
 DTEND:20270731T180000Z
 SUMMARY:England v. Australia — 5th Rothesay Ashes Test — Day 3
 LOCATION:The Kia Oval\, Kennington Oval\, London SE11 5SS\, United Kingdom
-DESCRIPTION:Series: England Men v Australia – Rothesay Men’s Ashes\nScheduled day estimate\; actual play may change due to weather\, light\, or match conditions.\nTimes use the board's scheduled match start where provided.\nOfficial board source: https://www.ecb.co.uk/news/4539854
+DESCRIPTION:Series: England Men v Australia – Rothesay Men’s Ashes\nSch
+ eduled day estimate\; actual play may change due to weather\, light\, or m
+ atch conditions.\nTimes use the board's scheduled match start where provid
+ ed.\nOfficial board source: https://www.ecb.co.uk/news/4539854
 URL:https://www.ecb.co.uk/news/4539854
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -1237,13 +1647,17 @@ DESCRIPTION:England v. Australia — 5th Rothesay Ashes Test — Day 3
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:ecb-England-Australia-2027-07-29T11%3A00%3A00.000Z-5th%20Rothesay%20Ashes%20Test-day-4@ical.ndrwstn.github.io
-DTSTAMP:20261205T185550Z
+UID:ecb-England-Australia-2027-07-29T11%3A00%3A00.000Z-5th%20Rothesay%20Ash
+ es%20Test-day-4@ical.ndrwstn.github.io
+DTSTAMP:20261205T193816Z
 DTSTART:20270801T110000Z
 DTEND:20270801T180000Z
 SUMMARY:England v. Australia — 5th Rothesay Ashes Test — Day 4
 LOCATION:The Kia Oval\, Kennington Oval\, London SE11 5SS\, United Kingdom
-DESCRIPTION:Series: England Men v Australia – Rothesay Men’s Ashes\nScheduled day estimate\; actual play may change due to weather\, light\, or match conditions.\nTimes use the board's scheduled match start where provided.\nOfficial board source: https://www.ecb.co.uk/news/4539854
+DESCRIPTION:Series: England Men v Australia – Rothesay Men’s Ashes\nSch
+ eduled day estimate\; actual play may change due to weather\, light\, or m
+ atch conditions.\nTimes use the board's scheduled match start where provid
+ ed.\nOfficial board source: https://www.ecb.co.uk/news/4539854
 URL:https://www.ecb.co.uk/news/4539854
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -1253,13 +1667,17 @@ DESCRIPTION:England v. Australia — 5th Rothesay Ashes Test — Day 4
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:ecb-England-Australia-2027-07-29T11%3A00%3A00.000Z-5th%20Rothesay%20Ashes%20Test-day-5@ical.ndrwstn.github.io
-DTSTAMP:20261205T185550Z
+UID:ecb-England-Australia-2027-07-29T11%3A00%3A00.000Z-5th%20Rothesay%20Ash
+ es%20Test-day-5@ical.ndrwstn.github.io
+DTSTAMP:20261205T193816Z
 DTSTART:20270802T110000Z
 DTEND:20270802T180000Z
 SUMMARY:England v. Australia — 5th Rothesay Ashes Test — Day 5
 LOCATION:The Kia Oval\, Kennington Oval\, London SE11 5SS\, United Kingdom
-DESCRIPTION:Series: England Men v Australia – Rothesay Men’s Ashes\nScheduled day estimate\; actual play may change due to weather\, light\, or match conditions.\nTimes use the board's scheduled match start where provided.\nOfficial board source: https://www.ecb.co.uk/news/4539854
+DESCRIPTION:Series: England Men v Australia – Rothesay Men’s Ashes\nSch
+ eduled day estimate\; actual play may change due to weather\, light\, or m
+ atch conditions.\nTimes use the board's scheduled match start where provid
+ ed.\nOfficial board source: https://www.ecb.co.uk/news/4539854
 URL:https://www.ecb.co.uk/news/4539854
 STATUS:CONFIRMED
 BEGIN:VALARM
