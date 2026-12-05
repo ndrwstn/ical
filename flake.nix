@@ -17,7 +17,7 @@
     {
       devShells = forAllSystems (pkgs: {
         default = pkgs.mkShell {
-          packages = [ pkgs.nodejs_22 ];
+          packages = [ pkgs.nodejs_24 ];
           shellHook = ''
             echo "ical dev shell — node $(node --version), npm $(npm --version)"
           '';
