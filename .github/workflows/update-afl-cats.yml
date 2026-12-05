@@ -5,7 +5,11 @@ on:
     branches: [master]
     paths:
       - "src/afl-cats.mjs"
+      - "src/config.mjs"
+      - "src/ics.mjs"
+      - "src/http.mjs"
       - "scripts/generate-afl-cats.mjs"
+      - "scripts/commit-feed.sh"
       - "package.json"
       - ".github/workflows/update-afl-cats.yml"
   schedule:
@@ -13,13 +17,13 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
   pages: write
   id-token: write
 
 concurrency:
   group: pages
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   generate-and-deploy-afl-cats:
@@ -33,14 +37,10 @@ jobs:
         uses: actions/setup-node@v7
         with:
           node-version: 24
-      - name: Preserve published calendars
-        run: |
-          mkdir -p public
-          curl --fail --location --retry 3 https://ndrwstn.github.io/ical/ufc.ics -o public/ufc.ics
-          curl --fail --location --retry 3 https://ndrwstn.github.io/ical/icc-test-cricket.ics -o public/icc-test-cricket.ics
-          curl --fail --location --retry 3 https://ndrwstn.github.io/ical/aflw-cats.ics -o public/aflw-cats.ics
       - name: Generate AFL Cats feed
         run: npm run generate:afl-cats
+      - name: Commit the AFL Cats feed
+        run: scripts/commit-feed.sh public/afl-cats.ics "Update AFL Cats calendar"
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v5
         with:

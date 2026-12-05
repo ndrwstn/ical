@@ -5,8 +5,15 @@ on:
     branches: [master]
     paths:
       - "src/icc-test-cricket.mjs"
+      - "src/config.mjs"
+      - "src/ics.mjs"
+      - "src/http.mjs"
       - "scripts/generate-icc-test-cricket.mjs"
+      - "scripts/commit-feed.sh"
+      - "package.json"
       - ".github/workflows/update-icc-test-cricket.yml"
+  schedule:
+    - cron: "7 4 * * 1"
   workflow_dispatch:
 
 permissions:
@@ -30,21 +37,10 @@ jobs:
         uses: actions/setup-node@v7
         with:
           node-version: 24
-      - name: Preserve published calendars
-        run: |
-          mkdir -p public
-          curl --fail --location --retry 3 https://ndrwstn.github.io/ical/ufc.ics -o public/ufc.ics
-          curl --fail --location --retry 3 https://ndrwstn.github.io/ical/aflw-cats.ics -o public/aflw-cats.ics || true
-          curl --fail --location --retry 3 https://ndrwstn.github.io/ical/afl-cats.ics -o public/afl-cats.ics || true
       - name: Generate ICC Test Cricket calendar from official boards
         run: npm run generate:icc-test-cricket
-      - name: Save the ICC Test Cricket calendar
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add public/icc-test-cricket.ics
-          git diff --cached --quiet || git commit -m "Update ICC Test Cricket calendar"
-          git push
+      - name: Commit the ICC Test Cricket calendar
+        run: scripts/commit-feed.sh public/icc-test-cricket.ics "Update ICC Test Cricket calendar"
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v5
         with:

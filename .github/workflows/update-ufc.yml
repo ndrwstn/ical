@@ -5,20 +5,26 @@ on:
     branches: [master]
     paths:
       - "src/ufc.mjs"
+      - "src/ics.mjs"
+      - "src/http.mjs"
+      - "src/nominatim.mjs"
       - "scripts/generate.mjs"
+      - "scripts/commit-feed.sh"
+      - "package.json"
       - ".github/workflows/update-ufc.yml"
   schedule:
     - cron: "17 */4 * * *"
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
   pages: write
   id-token: write
 
+# Serialize Pages deployments instead of cancelling in-flight runs.
 concurrency:
   group: pages
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   generate-and-deploy-ufc:
@@ -32,14 +38,10 @@ jobs:
         uses: actions/setup-node@v7
         with:
           node-version: 24
-      - name: Preserve published calendars
-        run: |
-          mkdir -p public
-          curl --fail --location --retry 3 https://ndrwstn.github.io/ical/icc-test-cricket.ics -o public/icc-test-cricket.ics || true
-          curl --fail --location --retry 3 https://ndrwstn.github.io/ical/aflw-cats.ics -o public/aflw-cats.ics || true
-          curl --fail --location --retry 3 https://ndrwstn.github.io/ical/afl-cats.ics -o public/afl-cats.ics || true
       - name: Generate UFC feed
         run: npm run generate:ufc
+      - name: Commit the UFC feed
+        run: scripts/commit-feed.sh public/ufc.ics "Update UFC calendar"
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v5
         with:
