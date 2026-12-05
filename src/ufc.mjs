@@ -1,10 +1,10 @@
+import { calendarLines, eventLines, formatUtc, serialize } from "./ics.mjs";
+
 const UFC_EVENTS_URL = "https://www.ufc.com/events";
 
 function stripHtml(value = "") {
   return value.replace(/&amp;/g, "&").replace(/&quot;/g, '"').replace(/&#0?39;|&#x27;/gi, "'").replace(/<[^>]*>/g, " ").replace(/\s+/g, " ").trim();
 }
-function ics(value = "") { return String(value).replace(/\\/g, "\\\\").replace(/;/g, "\\;").replace(/,/g, "\\,").replace(/\r?\n/g, "\\n"); }
-function utc(value) { return value.toISOString().replace(/[-:]/g, "").replace(/\.\d{3}/, ""); }
 function officialEventUrl(value) {
   for (const candidate of [value.url, value.eventUrl, value["@id"], value.id]) {
     if (typeof candidate === "string" && candidate.toLowerCase().includes("/event/ufc-")) return candidate;
@@ -110,9 +110,25 @@ async function buildCalendar() {
   const events = parseEvents(await response.text());
   if (!events.length) throw new Error("No upcoming UFC events could be read from the official listing.");
   const notesByUrl = new Map(await Promise.all([...new Set(events.map((event) => event.url))].map(async (url) => [url, await fetchFightNotes(url)])));
-  const stamp = utc(new Date());
-  const entries = events.map((event) => { const end = event.endDate || new Date(event.date.getTime() + event.durationHours * 60 * 60 * 1000); const details = notesByUrl.get(event.url) || { notes: {} }; const notes = details.notes?.[event.stage] || "Fight card details are not yet posted."; const description = `${notes}\n\nVenue local time: ${details.localTime || "TBD"}\nEvent details: ${event.url}`; const title = details.title ? `${details.title}${event.stage === "Main Card" ? "" : ` — ${event.stage}`}` : event.name; return ["BEGIN:VEVENT", `UID:${encodeURIComponent(event.url + event.name)}@ufc-events-calendar`, `DTSTAMP:${stamp}`, `DTSTART:${utc(event.date)}`, `DTEND:${utc(end)}`, `SUMMARY:${ics(title)}`, `LOCATION:${ics(details.address || details.venue || "TBD")}`, `DESCRIPTION:${ics(description)}`, `URL:${event.url}`, "STATUS:CONFIRMED", "BEGIN:VALARM", "TRIGGER:PT0M", "ACTION:DISPLAY", `DESCRIPTION:${ics(title)}`, "END:VALARM", "END:VEVENT"].join("\r\n"); });
-  return ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//UFC Event Calendar//EN", "CALSCALE:GREGORIAN", "METHOD:PUBLISH", "X-WR-CALNAME:UFC Events", ...entries, "END:VCALENDAR", ""].join("\r\n");
+  const stamp = formatUtc(new Date());
+  const entries = events.map((event) => {
+    const end = event.endDate || new Date(event.date.getTime() + event.durationHours * 60 * 60 * 1000);
+    const details = notesByUrl.get(event.url) || { notes: {} };
+    const notes = details.notes?.[event.stage] || "Fight card details are not yet posted.";
+    const description = `${notes}\n\nVenue local time: ${details.localTime || "TBD"}\nEvent details: ${event.url}`;
+    const title = details.title ? `${details.title}${event.stage === "Main Card" ? "" : ` — ${event.stage}`}` : event.name;
+    return eventLines({
+      uid: `${encodeURIComponent(event.url + event.name)}@ufc-events-calendar`,
+      stamp,
+      start: event.date,
+      end,
+      summary: title,
+      location: details.address || details.venue || "TBD",
+      description,
+      url: event.url,
+    });
+  });
+  return serialize(calendarLines({ prodid: "-//UFC Event Calendar//EN", name: "UFC Events", events: entries }));
 }
 
 export { buildCalendar };

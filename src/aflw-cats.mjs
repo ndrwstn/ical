@@ -1,3 +1,5 @@
+import { calendarLines, eventLines, formatUtc, serialize } from "./ics.mjs";
+
 const FIXTURE_URL = "https://www.geelongcats.com.au/news/2027542/geelongs-blockbuster-2026-aflw-fixture-announced";
 
 const VENUES = new Map([
@@ -49,20 +51,29 @@ function parseFixtures(html) {
   }
   return fixtures;
 }
-function esc(value = "") { return String(value).replace(/\\/g, "\\\\").replace(/;/g, "\\;").replace(/,/g, "\\,").replace(/\r?\n/g, "\\n"); }
-function stamp(date) { return date.toISOString().replace(/[-:]/g, "").replace(/\.\d{3}/, ""); }
-function event({ uid, start, end, title, location, description, status = "CONFIRMED" }) {
-  return ["BEGIN:VEVENT", `UID:${uid}@ical.ndrwstn.github.io`, `DTSTAMP:${stamp(new Date())}`, `DTSTART:${stamp(start)}`, `DTEND:${stamp(end)}`, `SUMMARY:${esc(title)}`, `LOCATION:${esc(location)}`, `DESCRIPTION:${esc(description)}`, `URL:${FIXTURE_URL}`, `STATUS:${status}`, "BEGIN:VALARM", "TRIGGER:PT0M", "ACTION:DISPLAY", `DESCRIPTION:${esc(title)}`, "END:VALARM", "END:VEVENT"].join("\r\n");
+function event({ uid, stamp, start, end, title, location, description, status = "CONFIRMED" }) {
+  return eventLines({
+    uid: `${uid}@ical.ndrwstn.github.io`,
+    stamp,
+    start,
+    end,
+    summary: title,
+    location,
+    description,
+    url: FIXTURE_URL,
+    status,
+  });
 }
 export async function buildAflwCatsCalendar() {
   const fixtures = parseFixtures(await fetchHtml(FIXTURE_URL));
   if (fixtures.length < 10) throw new Error(`Official Geelong AFLW fixture yielded only ${fixtures.length} matches; refusing to publish an incomplete calendar.`);
+  const stamp = formatUtc(new Date());
   const entries = fixtures.map((fixture) => event({
-    uid: `aflw-cats-2026-r${fixture.round}`, start: fixture.start, end: new Date(fixture.start.getTime() + 3 * 60 * 60 * 1000),
+    uid: `aflw-cats-2026-r${fixture.round}`, stamp, start: fixture.start, end: new Date(fixture.start.getTime() + 3 * 60 * 60 * 1000),
     title: `AFLW: ${fixture.home} v. ${fixture.away} — Round ${fixture.round}`, location: fixture.address,
     description: [`Official fixture: ${fixture.home} v. ${fixture.away}`, `Venue: ${fixture.venue}`, `Local time zone: ${fixture.zone}`, `Source: ${FIXTURE_URL}`].join("\n"),
   }));
   const finalsStart = utcFromZoned(2026, 11, 7, 12, 0, "Australia/Melbourne");
-  entries.push(event({ uid: "aflw-cats-2026-finals-tba", start: finalsStart, end: new Date(finalsStart.getTime() + 60 * 60 * 1000), title: "AFLW Grand Final — TBA", location: "TBA", description: "Placeholder only; it is not a confirmed match.", status: "TENTATIVE" }));
-  return ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//ndrwstn//AFLW Cats//EN", "CALSCALE:GREGORIAN", "METHOD:PUBLISH", "X-WR-CALNAME:AFLW Cats", ...entries, "END:VCALENDAR", ""].join("\r\n");
+  entries.push(event({ uid: "aflw-cats-2026-finals-tba", stamp, start: finalsStart, end: new Date(finalsStart.getTime() + 60 * 60 * 1000), title: "AFLW Grand Final — TBA", location: "TBA", description: "Placeholder only; it is not a confirmed match.", status: "TENTATIVE" }));
+  return serialize(calendarLines({ prodid: "-//ndrwstn//AFLW Cats//EN", name: "AFLW Cats", events: entries }));
 }

@@ -1,3 +1,5 @@
+import { calendarLines, eventLines, formatUtc, serialize } from "./ics.mjs";
+
 const TRACKED_TEAMS = new Set(["Australia", "England", "India", "New Zealand", "South Africa"]);
 const INTERNATIONAL_TEAMS = new Set([
   "Afghanistan", "Australia", "Bangladesh", "England", "India", "Ireland",
@@ -168,16 +170,8 @@ function dedupe(fixtures) {
   ])).values()].sort((a, b) => new Date(a.start) - new Date(b.start));
 }
 
-function escapeIcs(value = "") {
-  return String(value).replace(/\\/g, "\\\\").replace(/;/g, "\\;").replace(/,/g, "\\,").replace(/\r?\n/g, "\\n");
-}
-
-function utc(date) {
-  return date.toISOString().replace(/[-:]/g, "").replace(/\.\d{3}/, "");
-}
-
 function buildCalendar(fixtures) {
-  const stamp = utc(new Date());
+  const stamp = formatUtc(new Date());
   const events = [];
   for (const fixture of fixtures) {
     const start = new Date(fixture.start);
@@ -191,31 +185,19 @@ function buildCalendar(fixtures) {
         "Times use the board's scheduled match start where provided.",
         `Official board source: ${fixture.sourceUrl}`,
       ].filter(Boolean).join("\n");
-      events.push([
-        "BEGIN:VEVENT",
-        `UID:${fixture.id}-day-${day}@ical.ndrwstn.github.io`,
-        `DTSTAMP:${stamp}`,
-        `DTSTART:${utc(dayStart)}`,
-        `DTEND:${utc(dayEnd)}`,
-        `SUMMARY:${escapeIcs(title)}`,
-        `LOCATION:${escapeIcs(fixture.venue || "TBD")}`,
-        `DESCRIPTION:${escapeIcs(description)}`,
-        `URL:${fixture.sourceUrl}`,
-        "STATUS:CONFIRMED",
-        "BEGIN:VALARM",
-        "TRIGGER:PT0M",
-        "ACTION:DISPLAY",
-        `DESCRIPTION:${escapeIcs(title)}`,
-        "END:VALARM",
-        "END:VEVENT",
-      ].join("\r\n"));
+      events.push(eventLines({
+        uid: `${fixture.id}-day-${day}@ical.ndrwstn.github.io`,
+        stamp,
+        start: dayStart,
+        end: dayEnd,
+        summary: title,
+        location: fixture.venue || "TBD",
+        description,
+        url: fixture.sourceUrl,
+      }));
     }
   }
-  return [
-    "BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//ndrwstn//ICC Test Cricket//EN",
-    "CALSCALE:GREGORIAN", "METHOD:PUBLISH", "X-WR-CALNAME:ICC Test Cricket",
-    ...events, "END:VCALENDAR", "",
-  ].join("\r\n");
+  return serialize(calendarLines({ prodid: "-//ndrwstn//ICC Test Cricket//EN", name: "ICC Test Cricket", events }));
 }
 
 export async function buildIccTestCricketCalendar() {

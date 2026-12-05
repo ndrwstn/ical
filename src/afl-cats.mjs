@@ -1,3 +1,5 @@
+import { calendarLines, eventLines, formatUtc, serialize } from "./ics.mjs";
+
 const API = "https://api.squiggle.com.au/?q=";
 const YEAR = 2026;
 const VENUES = new Map([
@@ -26,8 +28,6 @@ const VENUES = new Map([
   ["Blundstone Arena", "Blundstone Arena, 15 Derwent Street, Bellerive TAS 7018, Australia"],
 ]);
 
-function escapeIcs(value = "") { return String(value).replace(/\\/g, "\\\\").replace(/;/g, "\\;").replace(/,/g, "\\,").replace(/\r?\n/g, "\\n"); }
-function stamp(date) { return date.toISOString().replace(/[-:]/g, "").replace(/\.\d{3}/, ""); }
 async function get(query) {
   const response = await fetch(API + query, { headers: { "user-agent": "ndrwstn-ical/1.0 (https://github.com/ndrwstn/ical)" } });
   if (!response.ok) throw new Error(`${query} returned ${response.status}`);
@@ -38,8 +38,18 @@ function roundLabel(game) {
   const finals = { 2: "Elimination Final", 3: "Qualifying Final", 4: "Semi-Final", 5: "Preliminary Final", 6: "Grand Final", 7: "Wildcard Final" };
   return finals[Number(game.is_final)] || `Round ${game.round}`;
 }
-function event({ uid, start, end, title, location, description, status = "CONFIRMED" }) {
-  return ["BEGIN:VEVENT", `UID:${uid}@ical.ndrwstn.github.io`, `DTSTAMP:${stamp(new Date())}`, `DTSTART:${stamp(start)}`, `DTEND:${stamp(end)}`, `SUMMARY:${escapeIcs(title)}`, `LOCATION:${escapeIcs(location)}`, `DESCRIPTION:${escapeIcs(description)}`, `URL:${API}games;year=${YEAR}`, `STATUS:${status}`, "BEGIN:VALARM", "TRIGGER:PT0M", "ACTION:DISPLAY", `DESCRIPTION:${escapeIcs(title)}`, "END:VALARM", "END:VEVENT"].join("\r\n");
+function event({ uid, stamp, start, end, title, location, description, status = "CONFIRMED" }) {
+  return eventLines({
+    uid: `${uid}@ical.ndrwstn.github.io`,
+    stamp,
+    start,
+    end,
+    summary: title,
+    location,
+    description,
+    url: `${API}games;year=${YEAR}`,
+    status,
+  });
 }
 export async function buildAflCatsCalendar() {
   const [teamsPayload, gamesPayload] = await Promise.all([get(`teams;year=${YEAR}`), get(`games;year=${YEAR}`)]);
@@ -50,19 +60,20 @@ export async function buildAflCatsCalendar() {
     .filter((game) => game.date && game.hteam && game.ateam)
     .sort((a, b) => matchDate(a) - matchDate(b));
   if (games.length < 20) throw new Error(`Squiggle returned only ${games.length} Geelong games; refusing to publish an incomplete calendar.`);
+  const stamp = formatUtc(new Date());
   const entries = games.map((game) => {
     const home = game.hteam;
     const away = game.ateam;
     const title = `AFL: ${home} v. ${away} — ${roundLabel(game)}`;
     const venue = VENUES.get(game.venue) || game.venue || "TBD";
     const start = matchDate(game);
-    return event({ uid: `afl-cats-${game.id}`, start, end: new Date(start.getTime() + 3 * 60 * 60 * 1000), title, location: venue, description: [`Fixture: ${home} v. ${away}`, `Venue: ${game.venue || "TBD"}`, `Source: ${API}games;year=${YEAR}`].join("\n") });
+    return event({ uid: `afl-cats-${game.id}`, stamp, start, end: new Date(start.getTime() + 3 * 60 * 60 * 1000), title, location: venue, description: [`Fixture: ${home} v. ${away}`, `Venue: ${game.venue || "TBD"}`, `Source: ${API}games;year=${YEAR}`].join("\n") });
   });
   const geelongFinalLoss = games.some((game) => Number(game.is_final) > 1 && Number(game.complete) === 100 && Number(game.winnerteamid) && Number(game.winnerteamid) !== geelongId);
   const grandFinalExists = games.some((game) => Number(game.is_grand_final) === 1);
   if (!geelongFinalLoss && !grandFinalExists) {
     const placeholderStart = new Date(Date.UTC(YEAR, 8, 26, 4, 30));
-    entries.push(event({ uid: `afl-cats-${YEAR}-grand-final-tba`, start: placeholderStart, end: new Date(placeholderStart.getTime() + 60 * 60 * 1000), title: "AFL Geelong Grand Final — TBA", location: "TBA", description: "Placeholder only; it is not a confirmed match.", status: "TENTATIVE" }));
+    entries.push(event({ uid: `afl-cats-${YEAR}-grand-final-tba`, stamp, start: placeholderStart, end: new Date(placeholderStart.getTime() + 60 * 60 * 1000), title: "AFL Geelong Grand Final — TBA", location: "TBA", description: "Placeholder only; it is not a confirmed match.", status: "TENTATIVE" }));
   }
-  return ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//ndrwstn//AFL Cats//EN", "CALSCALE:GREGORIAN", "METHOD:PUBLISH", "X-WR-CALNAME:AFL Cats", ...entries, "END:VCALENDAR", ""].join("\r\n");
+  return serialize(calendarLines({ prodid: "-//ndrwstn//AFL Cats//EN", name: "AFL Cats", events: entries }));
 }
