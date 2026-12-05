@@ -1,3 +1,4 @@
+import { fetchJson } from "./http.mjs";
 import { calendarLines, eventLines, formatUtc, serialize } from "./ics.mjs";
 
 const API = "https://api.squiggle.com.au/?q=";
@@ -29,9 +30,7 @@ const VENUES = new Map([
 ]);
 
 async function get(query) {
-  const response = await fetch(API + query, { headers: { "user-agent": "ndrwstn-ical/1.0 (https://github.com/ndrwstn/ical)" } });
-  if (!response.ok) throw new Error(`${query} returned ${response.status}`);
-  return response.json();
+  return fetchJson(API + query, { headers: { "user-agent": "ndrwstn-ical/1.0 (https://github.com/ndrwstn/ical)" } });
 }
 function matchDate(game) { return new Date(`${game.date.replace(" ", "T")}${game.tz || "Z"}`); }
 function roundLabel(game) {

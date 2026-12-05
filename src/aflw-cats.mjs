@@ -1,3 +1,4 @@
+import { fetchText } from "./http.mjs";
 import { calendarLines, eventLines, formatUtc, serialize } from "./ics.mjs";
 
 const FIXTURE_URL = "https://www.geelongcats.com.au/news/2027542/geelongs-blockbuster-2026-aflw-fixture-announced";
@@ -17,9 +18,7 @@ function decodeHtml(value = "") {
     .replace(/&amp;/gi, "&").replace(/&nbsp;/gi, " ").replace(/\s+/g, " ").trim();
 }
 async function fetchHtml(url) {
-  const response = await fetch(url, { headers: { "user-agent": "ndrwstn-ical/1.0 (+https://github.com/ndrwstn/ical)" } });
-  if (!response.ok) throw new Error(`${url} returned ${response.status}`);
-  return response.text();
+  return fetchText(url, { headers: { "user-agent": "ndrwstn-ical/1.0 (+https://github.com/ndrwstn/ical)" } });
 }
 function utcFromZoned(year, month, day, hour, minute, timeZone) {
   const wanted = Date.UTC(year, month - 1, day, hour, minute);

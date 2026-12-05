@@ -1,4 +1,6 @@
 import { calendarLines, eventLines, formatUtc, serialize } from "./ics.mjs";
+import { fetchText } from "./http.mjs";
+import { lookupAddress } from "./nominatim.mjs";
 
 const UFC_EVENTS_URL = "https://www.ufc.com/events";
 
@@ -87,27 +89,15 @@ function fightNotesByStage(source) {
   const knownHeadliners = red && blue && !/^\?+$/.test(red) && !/^\?+$/.test(blue);
   return { title: knownHeadliners ? `${prefix}: ${red} v. ${blue}` : prefix, venue, localTime, notes: { "Main Card": fightNotes(main), Prelims: fightNotes(prelims), "Early Prelims": fightNotes(earlyPrelims) } };
 }
-async function fullAddress(venue) {
-  if (!venue) return "";
-  try {
-    const response = await fetch(`https://nominatim.openstreetmap.org/search?format=jsonv2&limit=1&q=${encodeURIComponent(venue)}`, { headers: { "user-agent": "UFC Event Calendar (personal calendar feed)" }, cf: { cacheTtl: 86400, cacheEverything: true } });
-    const result = await response.json();
-    return result?.[0]?.display_name || venue;
-  } catch { return venue; }
-}
 async function fetchFightNotes(url) {
   try {
-    const response = await fetch(url, { headers: { "user-agent": "UFC Event Calendar (personal calendar feed)", accept: "text/html" }, cf: { cacheTtl: 3600, cacheEverything: true } });
-    if (!response.ok) return { notes: {} };
-    const details = fightNotesByStage(await response.text());
-    details.address = await fullAddress(details.venue);
+    const details = fightNotesByStage(await fetchText(url, { headers: { "user-agent": "UFC Event Calendar (personal calendar feed)", accept: "text/html" } }));
+    details.address = await lookupAddress(details.venue);
     return details;
   } catch { return { notes: {} }; }
 }
 async function buildCalendar() {
-  const response = await fetch(UFC_EVENTS_URL, { headers: { "user-agent": "UFC Event Calendar (personal calendar feed)", accept: "text/html" }, cf: { cacheTtl: 3600, cacheEverything: true } });
-  if (!response.ok) throw new Error(`UFC returned ${response.status}`);
-  const events = parseEvents(await response.text());
+  const events = parseEvents(await fetchText(UFC_EVENTS_URL, { headers: { "user-agent": "UFC Event Calendar (personal calendar feed)", accept: "text/html" } }));
   if (!events.length) throw new Error("No upcoming UFC events could be read from the official listing.");
   const notesByUrl = new Map(await Promise.all([...new Set(events.map((event) => event.url))].map(async (url) => [url, await fetchFightNotes(url)])));
   const stamp = formatUtc(new Date());
