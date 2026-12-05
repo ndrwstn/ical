@@ -89,17 +89,22 @@ function fightNotesByStage(source) {
   const knownHeadliners = red && blue && !/^\?+$/.test(red) && !/^\?+$/.test(blue);
   return { title: knownHeadliners ? `${prefix}: ${red} v. ${blue}` : prefix, venue, localTime, notes: { "Main Card": fightNotes(main), Prelims: fightNotes(prelims), "Early Prelims": fightNotes(earlyPrelims) } };
 }
-async function fetchFightNotes(url) {
+async function fetchFightNotes(url, venueCache) {
   try {
     const details = fightNotesByStage(await fetchText(url, { headers: { "user-agent": "UFC Event Calendar (personal calendar feed)", accept: "text/html" } }));
-    details.address = await lookupAddress(details.venue);
+    if (details.venue && venueCache.has(details.venue)) {
+      details.address = venueCache.get(details.venue);
+    } else {
+      details.address = await lookupAddress(details.venue);
+      if (details.venue && details.address) venueCache.set(details.venue, details.address);
+    }
     return details;
   } catch { return { notes: {} }; }
 }
-async function buildCalendar() {
+async function buildCalendar({ venueCache = new Map() } = {}) {
   const events = parseEvents(await fetchText(UFC_EVENTS_URL, { headers: { "user-agent": "UFC Event Calendar (personal calendar feed)", accept: "text/html" } }));
   if (!events.length) throw new Error("No upcoming UFC events could be read from the official listing.");
-  const notesByUrl = new Map(await Promise.all([...new Set(events.map((event) => event.url))].map(async (url) => [url, await fetchFightNotes(url)])));
+  const notesByUrl = new Map(await Promise.all([...new Set(events.map((event) => event.url))].map(async (url) => [url, await fetchFightNotes(url, venueCache)])));
   const stamp = formatUtc(new Date());
   const entries = events.map((event) => {
     const end = event.endDate || new Date(event.date.getTime() + event.durationHours * 60 * 60 * 1000);

@@ -8,8 +8,10 @@ on:
       - "src/ics.mjs"
       - "src/http.mjs"
       - "src/nominatim.mjs"
+      - "src/venue-cache.mjs"
       - "scripts/generate.mjs"
       - "scripts/commit-feed.sh"
+      - "data/venue-addresses.json"
       - "package.json"
       - ".github/workflows/update-ufc.yml"
   schedule:
@@ -41,7 +43,7 @@ jobs:
       - name: Generate UFC feed
         run: npm run generate:ufc
       - name: Commit the UFC feed
-        run: scripts/commit-feed.sh public/ufc.ics "Update UFC calendar"
+        run: scripts/commit-feed.sh public/ufc.ics "Update UFC calendar" data/venue-addresses.json
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v5
         with:
