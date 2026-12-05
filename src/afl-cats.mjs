@@ -1,8 +1,8 @@
+import { SEASON } from "./config.mjs";
 import { fetchJson } from "./http.mjs";
 import { calendarLines, eventLines, formatUtc, serialize } from "./ics.mjs";
 
 const API = "https://api.squiggle.com.au/?q=";
-const YEAR = 2026;
 const VENUES = new Map([
   ["GMHBA Stadium", "GMHBA Stadium, 370 Moorabool Street, South Geelong VIC 3220, Australia"],
   ["Kardinia Park", "GMHBA Stadium, 370 Moorabool Street, South Geelong VIC 3220, Australia"],
@@ -37,7 +37,7 @@ function roundLabel(game) {
   const finals = { 2: "Elimination Final", 3: "Qualifying Final", 4: "Semi-Final", 5: "Preliminary Final", 6: "Grand Final", 7: "Wildcard Final" };
   return finals[Number(game.is_final)] || `Round ${game.round}`;
 }
-function event({ uid, stamp, start, end, title, location, description, status = "CONFIRMED" }) {
+function event({ uid, season, stamp, start, end, title, location, description, status = "CONFIRMED" }) {
   return eventLines({
     uid: `${uid}@ical.ndrwstn.github.io`,
     stamp,
@@ -46,12 +46,12 @@ function event({ uid, stamp, start, end, title, location, description, status = 
     summary: title,
     location,
     description,
-    url: `${API}games;year=${YEAR}`,
+    url: `${API}games;year=${season}`,
     status,
   });
 }
-export async function buildAflCatsCalendar() {
-  const [teamsPayload, gamesPayload] = await Promise.all([get(`teams;year=${YEAR}`), get(`games;year=${YEAR}`)]);
+export async function buildAflCatsCalendar({ season = SEASON, now = new Date() } = {}) {
+  const [teamsPayload, gamesPayload] = await Promise.all([get(`teams;year=${season}`), get(`games;year=${season}`)]);
   const teams = new Map((teamsPayload.teams || []).map((team) => [Number(team.id), team.name]));
   const geelongId = [...teams.entries()].find(([, name]) => /^(Geelong|Geelong Cats)$/i.test(name))?.[0];
   if (!geelongId) throw new Error("Geelong was absent from Squiggle's current teams data.");
@@ -59,20 +59,23 @@ export async function buildAflCatsCalendar() {
     .filter((game) => game.date && game.hteam && game.ateam)
     .sort((a, b) => matchDate(a) - matchDate(b));
   if (games.length < 20) throw new Error(`Squiggle returned only ${games.length} Geelong games; refusing to publish an incomplete calendar.`);
-  const stamp = formatUtc(new Date());
-  const entries = games.map((game) => {
+  const stamp = formatUtc(now);
+  const cutoff = now.getTime() - 24 * 60 * 60 * 1000;
+  const entries = games.filter((game) => matchDate(game).getTime() >= cutoff).map((game) => {
     const home = game.hteam;
     const away = game.ateam;
     const title = `AFL: ${home} v. ${away} — ${roundLabel(game)}`;
     const venue = VENUES.get(game.venue) || game.venue || "TBD";
     const start = matchDate(game);
-    return event({ uid: `afl-cats-${game.id}`, stamp, start, end: new Date(start.getTime() + 3 * 60 * 60 * 1000), title, location: venue, description: [`Fixture: ${home} v. ${away}`, `Venue: ${game.venue || "TBD"}`, `Source: ${API}games;year=${YEAR}`].join("\n") });
+    return event({ uid: `afl-cats-${game.id}`, season, stamp, start, end: new Date(start.getTime() + 3 * 60 * 60 * 1000), title, location: venue, description: [`Fixture: ${home} v. ${away}`, `Venue: ${game.venue || "TBD"}`, `Source: ${API}games;year=${season}`].join("\n") });
   });
   const geelongFinalLoss = games.some((game) => Number(game.is_final) > 1 && Number(game.complete) === 100 && Number(game.winnerteamid) && Number(game.winnerteamid) !== geelongId);
   const grandFinalExists = games.some((game) => Number(game.is_grand_final) === 1);
   if (!geelongFinalLoss && !grandFinalExists) {
-    const placeholderStart = new Date(Date.UTC(YEAR, 8, 26, 4, 30));
-    entries.push(event({ uid: `afl-cats-${YEAR}-grand-final-tba`, stamp, start: placeholderStart, end: new Date(placeholderStart.getTime() + 60 * 60 * 1000), title: "AFL Geelong Grand Final — TBA", location: "TBA", description: "Placeholder only; it is not a confirmed match.", status: "TENTATIVE" }));
+    const placeholderStart = new Date(Date.UTC(season, 8, 26, 4, 30));
+    if (placeholderStart.getTime() >= cutoff) {
+      entries.push(event({ uid: `afl-cats-${season}-grand-final-tba`, season, stamp, start: placeholderStart, end: new Date(placeholderStart.getTime() + 60 * 60 * 1000), title: "AFL Geelong Grand Final — TBA", location: "TBA", description: "Placeholder only; it is not a confirmed match.", status: "TENTATIVE" }));
+    }
   }
   return serialize(calendarLines({ prodid: "-//ndrwstn//AFL Cats//EN", name: "AFL Cats", events: entries }));
 }

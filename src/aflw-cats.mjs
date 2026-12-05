@@ -1,3 +1,4 @@
+import { SEASON } from "./config.mjs";
 import { fetchText } from "./http.mjs";
 import { calendarLines, eventLines, formatUtc, serialize } from "./ics.mjs";
 
@@ -31,24 +32,34 @@ function utcFromZoned(year, month, day, hour, minute, timeZone) {
   }
   return new Date(guess);
 }
-function parseFixtures(html) {
+function parseFixtures(html, season) {
   const text = decodeHtml(html);
-  const table = text.match(/Geelong's 2026 AFLW Fixture([\s\S]*?)(?:Today's Must Read|$)/i)?.[1] || "";
+  const table = text.match(new RegExp(`Geelong's ${season} AFLW Fixture([\\s\\S]*?)(?:Today's Must Read|$)`, "i"))?.[1] || "";
+  if (!table) {
+    throw new Error(`The Geelong AFLW fixture page has no ${season} fixture table; update FIXTURE_URL for the new season.`);
+  }
   const months = "January|February|March|April|May|June|July|August|September|October|November|December";
-  const row = new RegExp(`(\\d+)\\s*\\|?\\s*(Geelong(?: Cats)?|North Melbourne|St Kilda|Gold Coast|Essendon|Adelaide|Collingwood|Hawthorn|Richmond|GWS Giants|West Coast|Fremantle|Western Bulldogs)\\s+v\\.?(?:\\s+)(Geelong(?: Cats)?|North Melbourne|St Kilda|Gold Coast|Essendon|Adelaide|Collingwood|Hawthorn|Richmond|GWS Giants|West Coast|Fremantle|Western Bulldogs)\\s*\\|?\\s*([^|]+?)\\s*\\|?\\s*(?:[A-Za-z]+\\s+)?(\\d{1,2})\\s+(${months}),?\\s*(\\d{1,2})\\.(\\d{2})(am|pm)`, "gi");
+  const row = new RegExp(`(\\d+)\\s*\\|?\\s*(Geelong(?: Cats)?|North Melbourne|St Kilda|Gold Coast|Essendon|Adelaide|Collingwood|Hawthorn|Richmond|GWS Giants|West Coast|Fremantle|Western Bulldogs)\\s+v\\.?(?:\\s+)(Geelong(?: Cats)?|North Melbourne|St Kilda|Gold Coast|Essendon|Adelaide|Collingwood|Hawthorn|Richmond|GWS Giants|West Coast|Fremantle|Western Bulldogs)\\s*\\|?\\s*([^|\\d]+?)\\s*\\|?\\s*(?:[A-Za-z]+\\s+)?(\\d{1,2})\\s+(${months}),?\\s*(\\d{1,2})\\.(\\d{2})(am|pm)`, "gi");
   const fixtures = [];
+  const unknownVenues = new Set();
+  const expectedRounds = new Set(
+    [...table.matchAll(/(?:^|\s)(\d{1,2})\s+(?:[A-Z][A-Za-z]+(?:\s+[A-Z][A-Za-z]+)?)\s+v\.?/g)].map((match) => Number(match[1])),
+  );
   for (const match of table.matchAll(row)) {
     const [, round, home, away, venueRaw, day, monthName, hourText, minuteText, meridiem] = match;
     const venue = venueRaw.replace(/\s+/g, " ").trim();
     const meta = VENUES.get(venue);
-    if (!meta) continue;
+    if (!meta) {
+      unknownVenues.add(venue);
+      continue;
+    }
     let hour = Number(hourText);
     if (meridiem.toLowerCase() === "pm" && hour !== 12) hour += 12;
     if (meridiem.toLowerCase() === "am" && hour === 12) hour = 0;
-    const month = new Date(`${monthName} 1, 2026`).getUTCMonth() + 1;
-    fixtures.push({ round: Number(round), home: home.replace(/ Cats$/, ""), away: away.replace(/ Cats$/, ""), venue, ...meta, start: utcFromZoned(2026, month, Number(day), hour, Number(minuteText), meta.zone) });
+    const month = new Date(`${monthName} 1, ${season}`).getUTCMonth() + 1;
+    fixtures.push({ round: Number(round), home: home.replace(/ Cats$/, ""), away: away.replace(/ Cats$/, ""), venue, ...meta, start: utcFromZoned(season, month, Number(day), hour, Number(minuteText), meta.zone) });
   }
-  return fixtures;
+  return { fixtures, unknownVenues: [...unknownVenues], missingRounds: [...expectedRounds].filter((round) => !fixtures.some((fixture) => fixture.round === round)).sort((a, b) => a - b) };
 }
 function event({ uid, stamp, start, end, title, location, description, status = "CONFIRMED" }) {
   return eventLines({
@@ -63,16 +74,25 @@ function event({ uid, stamp, start, end, title, location, description, status = 
     status,
   });
 }
-export async function buildAflwCatsCalendar() {
-  const fixtures = parseFixtures(await fetchHtml(FIXTURE_URL));
+export async function buildAflwCatsCalendar({ season = SEASON, now = new Date() } = {}) {
+  const { fixtures, unknownVenues, missingRounds } = parseFixtures(await fetchHtml(FIXTURE_URL), season);
+  if (unknownVenues.length) {
+    console.warn(`AFLW fixture venues missing from the address list (matches skipped): ${unknownVenues.join(", ")}`);
+  }
+  if (missingRounds.length) {
+    console.warn(`AFLW rounds without a scheduled venue/time yet (skipped): ${missingRounds.join(", ")}`);
+  }
   if (fixtures.length < 10) throw new Error(`Official Geelong AFLW fixture yielded only ${fixtures.length} matches; refusing to publish an incomplete calendar.`);
-  const stamp = formatUtc(new Date());
-  const entries = fixtures.map((fixture) => event({
-    uid: `aflw-cats-2026-r${fixture.round}`, stamp, start: fixture.start, end: new Date(fixture.start.getTime() + 3 * 60 * 60 * 1000),
+  const stamp = formatUtc(now);
+  const cutoff = now.getTime() - 24 * 60 * 60 * 1000;
+  const entries = fixtures.filter((fixture) => fixture.start.getTime() >= cutoff).map((fixture) => event({
+    uid: `aflw-cats-${season}-r${fixture.round}`, stamp, start: fixture.start, end: new Date(fixture.start.getTime() + 3 * 60 * 60 * 1000),
     title: `AFLW: ${fixture.home} v. ${fixture.away} — Round ${fixture.round}`, location: fixture.address,
     description: [`Official fixture: ${fixture.home} v. ${fixture.away}`, `Venue: ${fixture.venue}`, `Local time zone: ${fixture.zone}`, `Source: ${FIXTURE_URL}`].join("\n"),
   }));
-  const finalsStart = utcFromZoned(2026, 11, 7, 12, 0, "Australia/Melbourne");
-  entries.push(event({ uid: "aflw-cats-2026-finals-tba", stamp, start: finalsStart, end: new Date(finalsStart.getTime() + 60 * 60 * 1000), title: "AFLW Grand Final — TBA", location: "TBA", description: "Placeholder only; it is not a confirmed match.", status: "TENTATIVE" }));
+  const finalsStart = utcFromZoned(season, 11, 7, 12, 0, "Australia/Melbourne");
+  if (finalsStart.getTime() >= cutoff) {
+    entries.push(event({ uid: `aflw-cats-${season}-finals-tba`, stamp, start: finalsStart, end: new Date(finalsStart.getTime() + 60 * 60 * 1000), title: "AFLW Grand Final — TBA", location: "TBA", description: "Placeholder only; it is not a confirmed match.", status: "TENTATIVE" }));
+  }
   return serialize(calendarLines({ prodid: "-//ndrwstn//AFLW Cats//EN", name: "AFLW Cats", events: entries }));
 }

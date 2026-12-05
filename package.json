@@ -10,6 +10,6 @@
     "generate:afl-cats": "node scripts/generate-afl-cats.mjs"
   },
   "engines": {
-    "node": ">=20"
+    "node": ">=24"
   }
 }

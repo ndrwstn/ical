@@ -1,3 +1,4 @@
+import { ECB_FIXTURE_URL, ECB_FIXTURE_YEAR } from "./config.mjs";
 import { fetchText } from "./http.mjs";
 import { calendarLines, eventLines, formatUtc, serialize } from "./ics.mjs";
 
@@ -8,7 +9,6 @@ const INTERNATIONAL_TEAMS = new Set([
 ]);
 
 const CA_HOME = "https://www.cricket.com.au/";
-const ECB_2027 = "https://www.ecb.co.uk/news/4539854";
 
 const VENUE_ADDRESSES = new Map([
   ["Kingsmead, Durban", "Kingsmead Cricket Ground, 2 Kingsmead Way, Stamford Hill, Durban 4001, South Africa"],
@@ -114,7 +114,7 @@ function ecbDate(text) {
   const re = new RegExp(`(?:Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday)?\\s*(\\d{1,2})(?:\\s*[–-]\\s*\\d{1,2})?\\s+(${months})(?:\\s*[–-]\\s*\\d{1,2}\\s+${months})?`, "i");
   const match = text.match(re);
   if (!match) return null;
-  const year = 2027;
+  const year = ECB_FIXTURE_YEAR;
   const date = new Date(`${match[2]} ${match[1]}, ${year} 11:00:00 UTC`);
   return Number.isNaN(date.getTime()) ? null : date.toISOString();
 }
@@ -155,7 +155,7 @@ function ecbFixtures(html) {
         start,
         days: currentSection.women ? 4 : 5,
         venue,
-        sourceUrl: ECB_2027,
+        sourceUrl: ECB_FIXTURE_URL,
       });
     }
   }
@@ -169,8 +169,8 @@ function dedupe(fixtures) {
   ])).values()].sort((a, b) => new Date(a.start) - new Date(b.start));
 }
 
-function buildCalendar(fixtures) {
-  const stamp = formatUtc(new Date());
+function buildCalendar(fixtures, now = new Date()) {
+  const stamp = formatUtc(now);
   const events = [];
   for (const fixture of fixtures) {
     const start = new Date(fixture.start);
@@ -199,15 +199,16 @@ function buildCalendar(fixtures) {
   return serialize(calendarLines({ prodid: "-//ndrwstn//ICC Test Cricket//EN", name: "ICC Test Cricket", events }));
 }
 
-export async function buildIccTestCricketCalendar() {
-  const [caHome, ecbHtml] = await Promise.all([fetchHtml(CA_HOME), fetchHtml(ECB_2027)]);
+export async function buildIccTestCricketCalendar({ now = new Date() } = {}) {  const [caHome, ecbHtml] = await Promise.all([fetchHtml(CA_HOME), fetchHtml(ECB_FIXTURE_URL)]);
   const caUrls = caSeriesUrls(caHome);
   if (!caUrls.length) throw new Error("Cricket Australia no longer exposed Test series links on its public schedule page.");
   const caPages = await Promise.all(caUrls.map(async (url) => ({ url, html: await fetchHtml(url) })));
   const ca = caPages.flatMap(({ url, html }) => caFixtures(caFixtureData(html), url));
   const ecb = ecbFixtures(ecbHtml);
-  const fixtures = dedupe([...ca, ...ecb]).filter((fixture) => new Date(fixture.start).getTime() >= Date.now() - 24 * 60 * 60 * 1000);
+  const fixtures = dedupe([...ca, ...ecb]).filter((fixture) => new Date(fixture.start).getTime() >= now.getTime() - 24 * 60 * 60 * 1000);
   console.log(`Official board discovery: Cricket Australia ${ca.length} Tests; ECB ${ecb.length} Tests; ${fixtures.length} selected.`);
   if (!fixtures.length) throw new Error("Official board sources produced no upcoming eligible Tests; refusing to overwrite the existing calendar.");
-  return { calendar: buildCalendar(fixtures), fixtures };
+  return { calendar: buildCalendar(fixtures, now), fixtures };
 }
+
+export { caFixtures, dedupe, ecbDate, ecbFixtures };
