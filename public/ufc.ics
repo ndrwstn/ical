@@ -7,7 +7,7 @@ X-WR-CALNAME:UFC Events
 BEGIN:VEVENT
 UID:https%3A%2F%2Fwww.ufc.com%2Fevent%2Fufc-335Oliveira%20vs%20Lopes%20%E2%
  80%94%20Early%20Prelims@ufc-events-calendar
-DTSTAMP:20261209T202308Z
+DTSTAMP:20261211T202319Z
 DTSTART:20261212T220000Z
 DTEND:20261213T000000Z
 SUMMARY:UFC 335: Oliveira v. Lopes — Early Prelims
@@ -29,16 +29,16 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https%3A%2F%2Fwww.ufc.com%2Fevent%2Fufc-335Oliveira%20vs%20Lopes%20%E2%
  80%94%20Prelims@ufc-events-calendar
-DTSTAMP:20261209T202308Z
+DTSTAMP:20261211T202319Z
 DTSTART:20261213T000000Z
 DTEND:20261213T020000Z
 SUMMARY:UFC 335: Oliveira v. Lopes — Prelims
 LOCATION:T-Mobile Arena\, 3780\, South Las Vegas Boulevard\, Las Vegas\, Cl
  ark County\, Nevada\, 89109\, United States
 DESCRIPTION:- (BW) Kyler Phillips v. Ethyn Ewing\n- (LW) Chase Hooper v. Ch
- ris Padilla\n- (BW) Chris Gutierrez v. Cody Haddon\n- (LHW) Quentin Pasley
-  v. Junior Tafa\n\nVenue local time: Sat\, Dec 12 / 9:00 PM EST\nEvent det
- ails: https://www.ufc.com/event/ufc-335
+ ris Padilla\n- (BW) Chris Gutierrez v. Cody Haddon\n- (CW) Quentin Pasley 
+ v. Junior Tafa\n\nVenue local time: Sat\, Dec 12 / 9:00 PM EST\nEvent deta
+ ils: https://www.ufc.com/event/ufc-335
 URL:https://www.ufc.com/event/ufc-335
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -50,17 +50,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https%3A%2F%2Fwww.ufc.com%2Fevent%2Fufc-335Oliveira%20vs%20Lopes%20%E2%
  80%94%20Main%20Card@ufc-events-calendar
-DTSTAMP:20261209T202308Z
+DTSTAMP:20261211T202319Z
 DTSTART:20261213T020000Z
 DTEND:20261213T060000Z
 SUMMARY:UFC 335: Oliveira v. Lopes
 LOCATION:T-Mobile Arena\, 3780\, South Las Vegas Boulevard\, Las Vegas\, Cl
  ark County\, Nevada\, 89109\, United States
-DESCRIPTION:- (LW) Charles Oliveira v. Diego Lopes\n- (HW) Alex Pereira v. 
- Sergei Pavlovich (#3)\n- (FLW) Brandon Moreno (#8) v. Charles Johnson (#14
- )\n- (CW) King Green v. Jared Gordon\n- (LHW) Damian Pinas v. Chris Ewert\
- n\nVenue local time: Sat\, Dec 12 / 9:00 PM EST\nEvent details: https://ww
- w.ufc.com/event/ufc-335
+DESCRIPTION:- (LW) Charles Oliveira (#3) v. Diego Lopes\n- (HW) Alex Pereir
+ a v. Sergei Pavlovich (#3)\n- (FLW) Brandon Moreno (#8) v. Charles Johnson
+  (#14)\n- (CW) King Green v. Jared Gordon\n- (LHW) Damian Pinas v. Chris E
+ wert\n\nVenue local time: Sat\, Dec 12 / 9:00 PM EST\nEvent details: https
+ ://www.ufc.com/event/ufc-335
 URL:https://www.ufc.com/event/ufc-335
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -72,7 +72,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https%3A%2F%2Fwww.ufc.com%2Fevent%2Fufc-fight-night-january-16-2027Rodr
  iguez%20vs%20Garcia%20%E2%80%94%20Prelims@ufc-events-calendar
-DTSTAMP:20261209T202308Z
+DTSTAMP:20261211T202319Z
 DTSTART:20270116T220000Z
 DTEND:20270117T010000Z
 SUMMARY:UFC FN: Rodriguez v. Garcia — Prelims
@@ -93,7 +93,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https%3A%2F%2Fwww.ufc.com%2Fevent%2Fufc-fight-night-january-16-2027Rodr
  iguez%20vs%20Garcia%20%E2%80%94%20Main%20Card@ufc-events-calendar
-DTSTAMP:20261209T202308Z
+DTSTAMP:20261211T202319Z
 DTSTART:20270117T010000Z
 DTEND:20270117T050000Z
 SUMMARY:UFC FN: Rodriguez v. Garcia
@@ -121,7 +121,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https%3A%2F%2Fwww.ufc.com%2Fevent%2Fufc-fight-night-january-23-2027Brad
  y%20vs%20Bonfim%20%E2%80%94%20Prelims@ufc-events-calendar
-DTSTAMP:20261209T202308Z
+DTSTAMP:20261211T202319Z
 DTSTART:20270123T220000Z
 DTEND:20270124T010000Z
 SUMMARY:UFC FN: Brady v. Bonfim — Prelims
@@ -140,7 +140,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https%3A%2F%2Fwww.ufc.com%2Fevent%2Fufc-fight-night-january-23-2027Brad
  y%20vs%20Bonfim%20%E2%80%94%20Main%20Card@ufc-events-calendar
-DTSTAMP:20261209T202308Z
+DTSTAMP:20261211T202319Z
 DTSTART:20270124T010000Z
 DTEND:20270124T050000Z
 SUMMARY:UFC FN: Brady v. Bonfim
@@ -164,7 +164,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https%3A%2F%2Fwww.ufc.com%2Fevent%2Fufc-336Van%20vs%20Kape%20%E2%80%94%
  20Early%20Prelims@ufc-events-calendar
-DTSTAMP:20261209T202308Z
+DTSTAMP:20261211T202319Z
 DTSTART:20270130T220000Z
 DTEND:20270131T000000Z
 SUMMARY:UFC 336: Van v. Kape — Early Prelims
@@ -184,7 +184,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https%3A%2F%2Fwww.ufc.com%2Fevent%2Fufc-336Van%20vs%20Kape%20%E2%80%94%
  20Prelims@ufc-events-calendar
-DTSTAMP:20261209T202308Z
+DTSTAMP:20261211T202319Z
 DTSTART:20270131T000000Z
 DTEND:20270131T020000Z
 SUMMARY:UFC 336: Van v. Kape — Prelims
@@ -204,7 +204,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https%3A%2F%2Fwww.ufc.com%2Fevent%2Fufc-336Van%20vs%20Kape%20%E2%80%94%
  20Main%20Card@ufc-events-calendar
-DTSTAMP:20261209T202308Z
+DTSTAMP:20261211T202319Z
 DTSTART:20270131T020000Z
 DTEND:20270131T060000Z
 SUMMARY:UFC 336: Van v. Kape
@@ -230,7 +230,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https%3A%2F%2Fwww.ufc.com%2Fevent%2Fufc-fight-night-february-06-2027Sal
  killd%20vs%20Saint%20Denis%20%E2%80%94%20Prelims@ufc-events-calendar
-DTSTAMP:20261209T202308Z
+DTSTAMP:20261211T202319Z
 DTSTART:20270206T220000Z
 DTEND:20270207T010000Z
 SUMMARY:UFC FN: Salkilld v. Saint Denis — Prelims
@@ -250,7 +250,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https%3A%2F%2Fwww.ufc.com%2Fevent%2Fufc-fight-night-february-06-2027Sal
  killd%20vs%20Saint%20Denis%20%E2%80%94%20Main%20Card@ufc-events-calendar
-DTSTAMP:20261209T202308Z
+DTSTAMP:20261211T202319Z
 DTSTART:20270207T010000Z
 DTEND:20270207T050000Z
 SUMMARY:UFC FN: Salkilld v. Saint Denis
@@ -272,7 +272,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https%3A%2F%2Fwww.ufc.com%2Fevent%2Fufc-fight-night-february-13-2027Pyf
  er%20vs%20Nickal%20%E2%80%94%20Prelims@ufc-events-calendar
-DTSTAMP:20261209T202308Z
+DTSTAMP:20261211T202319Z
 DTSTART:20270213T220000Z
 DTEND:20270214T010000Z
 SUMMARY:UFC FN: Pyfer v. Nickal — Prelims
@@ -292,7 +292,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https%3A%2F%2Fwww.ufc.com%2Fevent%2Fufc-fight-night-february-13-2027Pyf
  er%20vs%20Nickal%20%E2%80%94%20Main%20Card@ufc-events-calendar
-DTSTAMP:20261209T202308Z
+DTSTAMP:20261211T202319Z
 DTSTART:20270214T010000Z
 DTEND:20270214T050000Z
 SUMMARY:UFC FN: Pyfer v. Nickal
@@ -315,7 +315,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https%3A%2F%2Fwww.ufc.com%2Fevent%2Fufc-337TBD%20vs%20TBD%20%E2%80%94%2
  0Prelims@ufc-events-calendar
-DTSTAMP:20261209T202308Z
+DTSTAMP:20261211T202319Z
 DTSTART:20270220T200000Z
 DTEND:20270220T220000Z
 SUMMARY:UFC 337: TBD v. TBD — Prelims
@@ -334,7 +334,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https%3A%2F%2Fwww.ufc.com%2Fevent%2Fufc-337TBD%20vs%20TBD%20%E2%80%94%2
  0Main%20Card@ufc-events-calendar
-DTSTAMP:20261209T202308Z
+DTSTAMP:20261211T202319Z
 DTSTART:20270220T220000Z
 DTEND:20270221T020000Z
 SUMMARY:UFC 337: TBD v. TBD
@@ -353,7 +353,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https%3A%2F%2Fwww.ufc.com%2Fevent%2Fufc-fight-night-february-27-2027TBD
  %20vs%20TBD%20%E2%80%94%20Prelims@ufc-events-calendar
-DTSTAMP:20261209T202308Z
+DTSTAMP:20261211T202319Z
 DTSTART:20270227T220000Z
 DTEND:20270228T010000Z
 SUMMARY:UFC FN: TBD v. TBD — Prelims
@@ -372,7 +372,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https%3A%2F%2Fwww.ufc.com%2Fevent%2Fufc-fight-night-february-27-2027TBD
  %20vs%20TBD%20%E2%80%94%20Main%20Card@ufc-events-calendar
-DTSTAMP:20261209T202308Z
+DTSTAMP:20261211T202319Z
 DTSTART:20270228T010000Z
 DTEND:20270228T050000Z
 SUMMARY:UFC FN: TBD v. TBD
