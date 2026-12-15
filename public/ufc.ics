@@ -7,16 +7,19 @@ X-WR-CALNAME:UFC Events
 BEGIN:VEVENT
 UID:https%3A%2F%2Fwww.ufc.com%2Fevent%2Fufc-fight-night-january-16-2027Rodr
  iguez%20vs%20Garcia%20%E2%80%94%20Prelims@ufc-events-calendar
-DTSTAMP:20261214T123216Z
+DTSTAMP:20261215T004621Z
 DTSTART:20270116T220000Z
 DTEND:20270117T010000Z
 SUMMARY:UFC FN: Rodriguez v. Garcia — Prelims
 LOCATION:American Airlines Center\, 2500\, Victory Avenue\, Harwood Distric
  t\, Design District\, Dallas\, Dallas County\, Texas\, 75219\, United Stat
  es
-DESCRIPTION:Fight card details are not yet posted.\n\nVenue local time: Sat
- \, Jan 16 / 8:00 PM EST\nEvent details: https://www.ufc.com/event/ufc-figh
- t-night-january-16-2027
+DESCRIPTION:- (HW) Ryan Spann v. Louie Sutherland\n- (HW) Kennedy Nzechukwu
+  v. Elisha Ellison\n- (MW) Gilbert Urbina v. Robert Valentin\n- (FLW) Alde
+ n Coria v. Michael Aljarouj\n- (BW) John Garza v. Toshiomi Kazama\n- (HW) 
+ Steven Asplund v. Gokhan Saricam\n- (W/SW) Sam Hughes v. Karolina Kowalkie
+ wicz\n\nVenue local time: Sat\, Jan 16 / 8:00 PM EST\nEvent details: https
+ ://www.ufc.com/event/ufc-fight-night-january-16-2027
 URL:https://www.ufc.com/event/ufc-fight-night-january-16-2027
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -28,7 +31,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https%3A%2F%2Fwww.ufc.com%2Fevent%2Fufc-fight-night-january-16-2027Rodr
  iguez%20vs%20Garcia%20%E2%80%94%20Main%20Card@ufc-events-calendar
-DTSTAMP:20261214T123216Z
+DTSTAMP:20261215T004621Z
 DTSTART:20270117T010000Z
 DTEND:20270117T050000Z
 SUMMARY:UFC FN: Rodriguez v. Garcia
@@ -37,14 +40,10 @@ LOCATION:American Airlines Center\, 2500\, Victory Avenue\, Harwood Distric
  es
 DESCRIPTION:- (FW) Yair Rodriguez (#8) v. Steve Garcia (#10)\n- (WW) Daniel
   Rodriguez (#15) v. Roberto Soldić\n- (WW) Geoff Neal v. Chris Curtis\n- 
- (WW) Chidi Njokuani v. Ignacio Bahamondes\n- (HW) Ryan Spann v. Louie Suth
- erland\n- (HW) Kennedy Nzechukwu v. Elisha Ellison\n- (MW) Gilbert Urbina 
- v. Robert Valentin\n- (FLW) Alden Coria v. Michael Aljarouj\n- (LW) Diego 
- Ferreira v. MarQuel Mederos\n- (LW) Magomed Zaynukov v. Piero Guaylupo\n- 
- (BW) John Garza v. Toshiomi Kazama\n- (HW) Steven Asplund v. Gokhan Sarica
- m\n- (W/SW) Sam Hughes v. Karolina Kowalkiewicz\n\nVenue local time: Sat\,
-  Jan 16 / 8:00 PM EST\nEvent details: https://www.ufc.com/event/ufc-fight-
- night-january-16-2027
+ (WW) Chidi Njokuani v. Ignacio Bahamondes\n- (LW) Diego Ferreira v. MarQue
+ l Mederos\n- (LW) Magomed Zaynukov v. Piero Guaylupo\n\nVenue local time: 
+ Sat\, Jan 16 / 8:00 PM EST\nEvent details: https://www.ufc.com/event/ufc-f
+ ight-night-january-16-2027
 URL:https://www.ufc.com/event/ufc-fight-night-january-16-2027
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -56,7 +55,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https%3A%2F%2Fwww.ufc.com%2Fevent%2Fufc-fight-night-january-23-2027Brad
  y%20vs%20Bonfim%20%E2%80%94%20Prelims@ufc-events-calendar
-DTSTAMP:20261214T123216Z
+DTSTAMP:20261215T004621Z
 DTSTART:20270123T220000Z
 DTEND:20270124T010000Z
 SUMMARY:UFC FN: Brady v. Bonfim — Prelims
@@ -75,7 +74,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https%3A%2F%2Fwww.ufc.com%2Fevent%2Fufc-fight-night-january-23-2027Brad
  y%20vs%20Bonfim%20%E2%80%94%20Main%20Card@ufc-events-calendar
-DTSTAMP:20261214T123216Z
+DTSTAMP:20261215T004621Z
 DTSTART:20270124T010000Z
 DTEND:20270124T050000Z
 SUMMARY:UFC FN: Brady v. Bonfim
@@ -99,7 +98,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https%3A%2F%2Fwww.ufc.com%2Fevent%2Fufc-336Van%20vs%20Kape%20%E2%80%94%
  20Early%20Prelims@ufc-events-calendar
-DTSTAMP:20261214T123216Z
+DTSTAMP:20261215T004621Z
 DTSTART:20270130T210000Z
 DTEND:20270130T230000Z
 SUMMARY:UFC 336: Van v. Kape — Early Prelims
@@ -119,7 +118,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https%3A%2F%2Fwww.ufc.com%2Fevent%2Fufc-336Van%20vs%20Kape%20%E2%80%94%
  20Prelims@ufc-events-calendar
-DTSTAMP:20261214T123216Z
+DTSTAMP:20261215T004621Z
 DTSTART:20270130T230000Z
 DTEND:20270131T010000Z
 SUMMARY:UFC 336: Van v. Kape — Prelims
@@ -139,7 +138,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https%3A%2F%2Fwww.ufc.com%2Fevent%2Fufc-336Van%20vs%20Kape%20%E2%80%94%
  20Main%20Card@ufc-events-calendar
-DTSTAMP:20261214T123216Z
+DTSTAMP:20261215T004621Z
 DTSTART:20270131T010000Z
 DTEND:20270131T050000Z
 SUMMARY:UFC 336: Van v. Kape
@@ -149,10 +148,11 @@ LOCATION:Scotiabank Arena\, 40\, Bay Street\, South Core\, Downtown\, St La
 DESCRIPTION:- (FLYWEIGHT TITLE) Joshua Van v. Manel Kape (#1)\n- (WELTERWEI
  GHT INTERIM TITLE) Carlos Prates (#2) v. Michael Morales (#3)\n- (LW) Lanc
  e Gibson Jr. v. Michael Johnson\n- (HW) Tanner Boser v. José Montanha\n- 
- (HW) Gable Steveson v. Terrance Chatman\n- (BW) Serhiy Sidey v. Louis Lee 
- Scott\n- (WW) Cam Nelson v. Sean Clancy Jr.\n- (MW) Julien Leblanc v. Vlas
- to Čepo\n\nVenue local time: Sat\, Jan 30 / 8:00 PM EST\nEvent details: h
- ttps://www.ufc.com/event/ufc-336
+ (MW) Marc-Andre Barriault v. Tresean Gore\n- (HW) Gable Steveson v. Terran
+ ce Chatman\n- (BW) Serhiy Sidey v. Louis Lee Scott\n- (WW) Cam Nelson v. S
+ ean Clancy Jr.\n- (MW) Julien Leblanc v. Vlasto Čepo\n\nVenue local time:
+  Sat\, Jan 30 / 8:00 PM EST\nEvent details: https://www.ufc.com/event/ufc-
+ 336
 URL:https://www.ufc.com/event/ufc-336
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -164,7 +164,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https%3A%2F%2Fwww.ufc.com%2Fevent%2Fufc-fight-night-february-06-2027Sal
  killd%20vs%20Saint%20Denis%20%E2%80%94%20Prelims@ufc-events-calendar
-DTSTAMP:20261214T123216Z
+DTSTAMP:20261215T004621Z
 DTSTART:20270206T220000Z
 DTEND:20270207T010000Z
 SUMMARY:UFC FN: Salkilld v. Saint Denis — Prelims
@@ -184,7 +184,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https%3A%2F%2Fwww.ufc.com%2Fevent%2Fufc-fight-night-february-06-2027Sal
  killd%20vs%20Saint%20Denis%20%E2%80%94%20Main%20Card@ufc-events-calendar
-DTSTAMP:20261214T123216Z
+DTSTAMP:20261215T004621Z
 DTSTART:20270207T010000Z
 DTEND:20270207T050000Z
 SUMMARY:UFC FN: Salkilld v. Saint Denis
@@ -206,7 +206,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https%3A%2F%2Fwww.ufc.com%2Fevent%2Fufc-fight-night-february-13-2027Pyf
  er%20vs%20Nickal%20%E2%80%94%20Prelims@ufc-events-calendar
-DTSTAMP:20261214T123216Z
+DTSTAMP:20261215T004621Z
 DTSTART:20270213T220000Z
 DTEND:20270214T010000Z
 SUMMARY:UFC FN: Pyfer v. Nickal — Prelims
@@ -226,7 +226,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https%3A%2F%2Fwww.ufc.com%2Fevent%2Fufc-fight-night-february-13-2027Pyf
  er%20vs%20Nickal%20%E2%80%94%20Main%20Card@ufc-events-calendar
-DTSTAMP:20261214T123216Z
+DTSTAMP:20261215T004621Z
 DTSTART:20270214T010000Z
 DTEND:20270214T050000Z
 SUMMARY:UFC FN: Pyfer v. Nickal
@@ -249,7 +249,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https%3A%2F%2Fwww.ufc.com%2Fevent%2Fufc-337Strickland%20vs%20Imavov%20%
  E2%80%94%20Prelims@ufc-events-calendar
-DTSTAMP:20261214T123216Z
+DTSTAMP:20261215T004621Z
 DTSTART:20270220T230000Z
 DTEND:20270221T010000Z
 SUMMARY:UFC 337: Strickland v. Imavov — Prelims
@@ -268,7 +268,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https%3A%2F%2Fwww.ufc.com%2Fevent%2Fufc-337Strickland%20vs%20Imavov%20%
  E2%80%94%20Main%20Card@ufc-events-calendar
-DTSTAMP:20261214T123216Z
+DTSTAMP:20261215T004621Z
 DTSTART:20270221T010000Z
 DTEND:20270221T050000Z
 SUMMARY:UFC 337: Strickland v. Imavov
@@ -288,7 +288,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https%3A%2F%2Fwww.ufc.com%2Fevent%2Fufc-fight-night-february-27-2027TBD
  %20vs%20TBD%20%E2%80%94%20Prelims@ufc-events-calendar
-DTSTAMP:20261214T123216Z
+DTSTAMP:20261215T004621Z
 DTSTART:20270227T220000Z
 DTEND:20270228T010000Z
 SUMMARY:UFC FN: TBD v. TBD — Prelims
@@ -307,7 +307,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https%3A%2F%2Fwww.ufc.com%2Fevent%2Fufc-fight-night-february-27-2027TBD
  %20vs%20TBD%20%E2%80%94%20Main%20Card@ufc-events-calendar
-DTSTAMP:20261214T123216Z
+DTSTAMP:20261215T004621Z
 DTSTART:20270228T010000Z
 DTEND:20270228T050000Z
 SUMMARY:UFC FN: TBD v. TBD
@@ -326,7 +326,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https%3A%2F%2Fwww.ufc.com%2Fevent%2Fufc-fight-night-march-06-2027TBD%20
  vs%20TBD%20%E2%80%94%20Prelims@ufc-events-calendar
-DTSTAMP:20261214T123216Z
+DTSTAMP:20261215T004621Z
 DTSTART:20270306T220000Z
 DTEND:20270307T010000Z
 SUMMARY:UFC FN: TBD v. TBD — Prelims
@@ -345,7 +345,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https%3A%2F%2Fwww.ufc.com%2Fevent%2Fufc-fight-night-march-06-2027TBD%20
  vs%20TBD%20%E2%80%94%20Main%20Card@ufc-events-calendar
-DTSTAMP:20261214T123216Z
+DTSTAMP:20261215T004621Z
 DTSTART:20270307T010000Z
 DTEND:20270307T050000Z
 SUMMARY:UFC FN: TBD v. TBD
