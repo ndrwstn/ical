@@ -7,7 +7,7 @@ X-WR-CALNAME:UFC Events
 BEGIN:VEVENT
 UID:https%3A%2F%2Fwww.ufc.com%2Fevent%2Fufc-fight-night-january-16-2027Rodr
  iguez%20vs%20Garcia%20%E2%80%94%20Prelims@ufc-events-calendar
-DTSTAMP:20261216T042125Z
+DTSTAMP:20261216T202008Z
 DTSTART:20270116T220000Z
 DTEND:20270117T010000Z
 SUMMARY:UFC FN: Rodriguez v. Garcia — Prelims
@@ -31,7 +31,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https%3A%2F%2Fwww.ufc.com%2Fevent%2Fufc-fight-night-january-16-2027Rodr
  iguez%20vs%20Garcia%20%E2%80%94%20Main%20Card@ufc-events-calendar
-DTSTAMP:20261216T042125Z
+DTSTAMP:20261216T202008Z
 DTSTART:20270117T010000Z
 DTEND:20270117T050000Z
 SUMMARY:UFC FN: Rodriguez v. Garcia
@@ -55,7 +55,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https%3A%2F%2Fwww.ufc.com%2Fevent%2Fufc-fight-night-january-23-2027Brad
  y%20vs%20Bonfim%20%E2%80%94%20Prelims@ufc-events-calendar
-DTSTAMP:20261216T042125Z
+DTSTAMP:20261216T202008Z
 DTSTART:20270123T220000Z
 DTEND:20270124T010000Z
 SUMMARY:UFC FN: Brady v. Bonfim — Prelims
@@ -74,7 +74,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https%3A%2F%2Fwww.ufc.com%2Fevent%2Fufc-fight-night-january-23-2027Brad
  y%20vs%20Bonfim%20%E2%80%94%20Main%20Card@ufc-events-calendar
-DTSTAMP:20261216T042125Z
+DTSTAMP:20261216T202008Z
 DTSTART:20270124T010000Z
 DTEND:20270124T050000Z
 SUMMARY:UFC FN: Brady v. Bonfim
@@ -82,11 +82,12 @@ LOCATION:Meta APEX\, Las Vegas United States
 DESCRIPTION:- (WW) Sean Brady (#6) v. Gabriel Bonfim (#5)\n- (FW) Pat Sabat
  ini (#13) v. Vinicius Oliveira\n- (WW) Neil Magny v. Daniil Donchenko\n- (
  MW) Azamat Bekoev v. Eric McConico\n- (FW) Yadier del Valle v. Ezra Elliot
- \n- (MW) Trent Miller v. Nick Klein\n- (FW) Ramon Taveras v. Roman Puga\n-
-  (FW) Jamall Emmers v. Ramiro Jimenez\n- (W/SW) Anna Melisano v. Marina Sp
- asić\n- (WW) Ty Miller v. Christopher Alvidrez\n- (W/BW) Smilla Sundell v
- . Melissa Mullins\n\nVenue local time: Sat\, Jan 23 / 8:00 PM EST\nEvent d
- etails: https://www.ufc.com/event/ufc-fight-night-january-23-2027
+ \n- (LHW) Damian Piwowarczyk v. Felipe Franco\n- (MW) Trent Miller v. Nick
+  Klein\n- (FW) Ramon Taveras v. Roman Puga\n- (FW) Jamall Emmers v. Ramiro
+  Jimenez\n- (W/SW) Anna Melisano v. Marina Spasić\n- (WW) Ty Miller v. Ch
+ ristopher Alvidrez\n- (W/BW) Smilla Sundell v. Melissa Mullins\n\nVenue lo
+ cal time: Sat\, Jan 23 / 8:00 PM EST\nEvent details: https://www.ufc.com/e
+ vent/ufc-fight-night-january-23-2027
 URL:https://www.ufc.com/event/ufc-fight-night-january-23-2027
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -98,7 +99,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https%3A%2F%2Fwww.ufc.com%2Fevent%2Fufc-336Van%20vs%20Kape%20%E2%80%94%
  20Early%20Prelims@ufc-events-calendar
-DTSTAMP:20261216T042125Z
+DTSTAMP:20261216T202008Z
 DTSTART:20270130T210000Z
 DTEND:20270130T230000Z
 SUMMARY:UFC 336: Van v. Kape — Early Prelims
@@ -118,7 +119,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https%3A%2F%2Fwww.ufc.com%2Fevent%2Fufc-336Van%20vs%20Kape%20%E2%80%94%
  20Prelims@ufc-events-calendar
-DTSTAMP:20261216T042125Z
+DTSTAMP:20261216T202008Z
 DTSTART:20270130T230000Z
 DTEND:20270131T010000Z
 SUMMARY:UFC 336: Van v. Kape — Prelims
@@ -138,7 +139,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https%3A%2F%2Fwww.ufc.com%2Fevent%2Fufc-336Van%20vs%20Kape%20%E2%80%94%
  20Main%20Card@ufc-events-calendar
-DTSTAMP:20261216T042125Z
+DTSTAMP:20261216T202008Z
 DTSTART:20270131T010000Z
 DTEND:20270131T050000Z
 SUMMARY:UFC 336: Van v. Kape
@@ -146,13 +147,12 @@ LOCATION:Scotiabank Arena\, 40\, Bay Street\, South Core\, Downtown\, St La
  wrence-East Bayfront-The Islands\, Spadina—Fort York\, Toronto\, Ontario
  \, M5J 0E7\, Canada
 DESCRIPTION:- (FLYWEIGHT TITLE) Joshua Van v. Manel Kape (#1)\n- (WELTERWEI
- GHT INTERIM TITLE) Carlos Prates (#2) v. Michael Morales (#3)\n- (HW) Gabl
- e Steveson v. Terrance Chatman\n- (LW) Lance Gibson Jr. v. Michael Johnson
- \n- (MW) Marc-Andre Barriault v. Tresean Gore\n- (BW) Serhiy Sidey v. Loui
- s Lee Scott\n- (HW) Tanner Boser v. José Montanha\n- (WW) Cam Nelson v. S
- ean Clancy Jr.\n- (MW) Julien Leblanc v. Vlasto Čepo\n\nVenue local time:
-  Sat\, Jan 30 / 8:00 PM EST\nEvent details: https://www.ufc.com/event/ufc-
- 336
+ GHT INTERIM TITLE) Carlos Prates (#2) v. Michael Morales (#3)\n- (LW) Lanc
+ e Gibson Jr. v. Michael Johnson\n- (MW) Marc-Andre Barriault v. Tresean Go
+ re\n- (BW) Serhiy Sidey v. Louis Lee Scott\n- (HW) Tanner Boser v. José M
+ ontanha\n- (WW) Cam Nelson v. Sean Clancy Jr.\n- (MW) Julien Leblanc v. Vl
+ asto Čepo\n\nVenue local time: Sat\, Jan 30 / 8:00 PM EST\nEvent details:
+  https://www.ufc.com/event/ufc-336
 URL:https://www.ufc.com/event/ufc-336
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -164,7 +164,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https%3A%2F%2Fwww.ufc.com%2Fevent%2Fufc-fight-night-february-06-2027Sal
  killd%20vs%20Saint%20Denis%20%E2%80%94%20Prelims@ufc-events-calendar
-DTSTAMP:20261216T042125Z
+DTSTAMP:20261216T202008Z
 DTSTART:20270206T220000Z
 DTEND:20270207T010000Z
 SUMMARY:UFC FN: Salkilld v. Saint Denis — Prelims
@@ -184,17 +184,19 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https%3A%2F%2Fwww.ufc.com%2Fevent%2Fufc-fight-night-february-06-2027Sal
  killd%20vs%20Saint%20Denis%20%E2%80%94%20Main%20Card@ufc-events-calendar
-DTSTAMP:20261216T042125Z
+DTSTAMP:20261216T202008Z
 DTSTART:20270207T010000Z
 DTEND:20270207T050000Z
 SUMMARY:UFC FN: Salkilld v. Saint Denis
 LOCATION:Afterpay Arena\, Olympic Plaza\, Sydney Olympic Park\, Sydney\, Ne
  w South Wales\, 2127\, Australia
-DESCRIPTION:- (LW) Quillan Salkilld (#7) v. Benoît Saint Denis (#6)\n- (LH
- W) Bogdan Guskov (#8) v. Robert Whittaker (#10)\n- (WW) Jonathan Micallef 
- v. Sam Patterson\n- (FW) Marwan Rahiki v. JooSang Yoo\n- (FW) Kaan Ofli v.
-  Joanderson Brito\n\nVenue local time: Sat\, Feb 6 / 8:00 PM EST\nEvent de
- tails: https://www.ufc.com/event/ufc-fight-night-february-06-2027
+DESCRIPTION:- (LW) Quillan Salkilld (#8) v. Benoît Saint Denis (#7)\n- (LH
+ W) Bogdan Guskov (#8) v. Robert Whittaker (#10)\n- (LHW) Modestas Bukauska
+ s v. Jimmy Crute\n- (W/BW) Nina Milošević v. Josiane Nunes\n- (MW) Ben J
+ ohnston v. Preston La Grange\n- (WW) Jonathan Micallef v. Sam Patterson\n-
+  (FW) Marwan Rahiki v. JooSang Yoo\n- (FW) Kaan Ofli v. Joanderson Brito\n
+ \nVenue local time: Sat\, Feb 6 / 8:00 PM EST\nEvent details: https://www.
+ ufc.com/event/ufc-fight-night-february-06-2027
 URL:https://www.ufc.com/event/ufc-fight-night-february-06-2027
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -206,7 +208,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https%3A%2F%2Fwww.ufc.com%2Fevent%2Fufc-fight-night-february-13-2027Pyf
  er%20vs%20Nickal%20%E2%80%94%20Prelims@ufc-events-calendar
-DTSTAMP:20261216T042125Z
+DTSTAMP:20261216T202008Z
 DTSTART:20270213T220000Z
 DTEND:20270214T010000Z
 SUMMARY:UFC FN: Pyfer v. Nickal — Prelims
@@ -226,7 +228,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https%3A%2F%2Fwww.ufc.com%2Fevent%2Fufc-fight-night-february-13-2027Pyf
  er%20vs%20Nickal%20%E2%80%94%20Main%20Card@ufc-events-calendar
-DTSTAMP:20261216T042125Z
+DTSTAMP:20261216T202008Z
 DTSTART:20270214T010000Z
 DTEND:20270214T050000Z
 SUMMARY:UFC FN: Pyfer v. Nickal
@@ -235,10 +237,10 @@ LOCATION:Rocket Arena\, 1\, East 6th Street\, Downtown Cleveland\, Clevelan
 DESCRIPTION:- (MW) Joe Pyfer (#6) v. Bo Nickal (#14)\n- (BW) Cody Garbrandt
   v. Carlos Vera\n- (W/FLW) Manon Fiorot (#3) v. Wang Cong (#8)\n- (HW) Jov
  an Leka v. Thomas Petersen\n- (FW) Taner Trembley v. Manolo Zecchini\n- (F
- LW) Mitch Raposo v. Alex Perez\n- (FW) Sean King III v. Ollie Schmid\n- (M
- W) Cezary Oleksiejczuk v. Ryan Loder\n\nVenue local time: Sat\, Feb 13 / 8
- :00 PM EST\nEvent details: https://www.ufc.com/event/ufc-fight-night-febru
- ary-13-2027
+ LW) Mitch Raposo v. Alex Perez (#15)\n- (FW) Sean King III v. Ollie Schmid
+ \n- (MW) Cezary Oleksiejczuk v. Ryan Loder\n\nVenue local time: Sat\, Feb 
+ 13 / 8:00 PM EST\nEvent details: https://www.ufc.com/event/ufc-fight-night
+ -february-13-2027
 URL:https://www.ufc.com/event/ufc-fight-night-february-13-2027
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -248,12 +250,12 @@ DESCRIPTION:UFC FN: Pyfer v. Nickal
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:https%3A%2F%2Fwww.ufc.com%2Fevent%2Fufc-337Strickland%20vs%20Imavov%20%
- E2%80%94%20Prelims@ufc-events-calendar
-DTSTAMP:20261216T042125Z
+UID:https%3A%2F%2Fwww.ufc.com%2Fevent%2Fufc-337Strickland%20vs%20Imavov%202
+ %20%E2%80%94%20Prelims@ufc-events-calendar
+DTSTAMP:20261216T202008Z
 DTSTART:20270220T230000Z
 DTEND:20270221T010000Z
-SUMMARY:UFC 337: Strickland v. Imavov — Prelims
+SUMMARY:UFC 337: Strickland v. Imavov 2 — Prelims
 LOCATION:Kia Center\, 400\, West Church Street\, Holden Heights\, Orlando\,
   Orange County\, Florida\, 32801\, United States
 DESCRIPTION:Fight card details are not yet posted.\n\nVenue local time: Sat
@@ -263,34 +265,38 @@ STATUS:CONFIRMED
 BEGIN:VALARM
 TRIGGER:PT0M
 ACTION:DISPLAY
-DESCRIPTION:UFC 337: Strickland v. Imavov — Prelims
+DESCRIPTION:UFC 337: Strickland v. Imavov 2 — Prelims
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:https%3A%2F%2Fwww.ufc.com%2Fevent%2Fufc-337Strickland%20vs%20Imavov%20%
- E2%80%94%20Main%20Card@ufc-events-calendar
-DTSTAMP:20261216T042125Z
+UID:https%3A%2F%2Fwww.ufc.com%2Fevent%2Fufc-337Strickland%20vs%20Imavov%202
+ %20%E2%80%94%20Main%20Card@ufc-events-calendar
+DTSTAMP:20261216T202008Z
 DTSTART:20270221T010000Z
 DTEND:20270221T050000Z
-SUMMARY:UFC 337: Strickland v. Imavov
+SUMMARY:UFC 337: Strickland v. Imavov 2
 LOCATION:Kia Center\, 400\, West Church Street\, Holden Heights\, Orlando\,
   Orange County\, Florida\, 32801\, United States
 DESCRIPTION:- (MIDDLEWEIGHT TITLE) Sean Strickland v. Nassourdine Imavov (#
- 3)\n- (WW) Jorge Masvidal v. Mike Perry\n- (BW) Charles Jourdain v. Rob Fo
- nt\n\nVenue local time: Sat\, Feb 20 / 8:00 PM EST\nEvent details: https:/
- /www.ufc.com/event/ufc-337
+ 3)\n- (WW) Jorge Masvidal v. Mike Perry\n- (MW) Caio Borralho (#5) v. Greg
+ ory Rodrigues (#7)\n- (HW) Anthony Wint v. Allen Frye Jr.\n- (BW) Charles 
+ Jourdain v. Rob Font\n- (W/FLW) Maycee Barber (#7) v. Carli Judice\n- (MW)
+  Ryan Gandra v. Brunno Ferreira\n- (W/SW) Jéssica Andrade (#11) v. Tina B
+ lack\n- (MW) Luis Hernandez v. Mickey Gall\n- (LW) Billy Quarantillo v. Ad
+ am Livingston\n- (LW) Mike Davis v. Richie Miranda\n\nVenue local time: Sa
+ t\, Feb 20 / 8:00 PM EST\nEvent details: https://www.ufc.com/event/ufc-337
 URL:https://www.ufc.com/event/ufc-337
 STATUS:CONFIRMED
 BEGIN:VALARM
 TRIGGER:PT0M
 ACTION:DISPLAY
-DESCRIPTION:UFC 337: Strickland v. Imavov
+DESCRIPTION:UFC 337: Strickland v. Imavov 2
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:https%3A%2F%2Fwww.ufc.com%2Fevent%2Fufc-fight-night-february-27-2027TBD
  %20vs%20TBD%20%E2%80%94%20Prelims@ufc-events-calendar
-DTSTAMP:20261216T042125Z
+DTSTAMP:20261216T202008Z
 DTSTART:20270227T220000Z
 DTEND:20270228T010000Z
 SUMMARY:UFC FN: TBD v. TBD — Prelims
@@ -309,7 +315,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https%3A%2F%2Fwww.ufc.com%2Fevent%2Fufc-fight-night-february-27-2027TBD
  %20vs%20TBD%20%E2%80%94%20Main%20Card@ufc-events-calendar
-DTSTAMP:20261216T042125Z
+DTSTAMP:20261216T202008Z
 DTSTART:20270228T010000Z
 DTEND:20270228T050000Z
 SUMMARY:UFC FN: TBD v. TBD
@@ -328,7 +334,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https%3A%2F%2Fwww.ufc.com%2Fevent%2Fufc-fight-night-march-06-2027TBD%20
  vs%20TBD%20%E2%80%94%20Prelims@ufc-events-calendar
-DTSTAMP:20261216T042125Z
+DTSTAMP:20261216T202008Z
 DTSTART:20270306T220000Z
 DTEND:20270307T010000Z
 SUMMARY:UFC FN: TBD v. TBD — Prelims
@@ -347,7 +353,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https%3A%2F%2Fwww.ufc.com%2Fevent%2Fufc-fight-night-march-06-2027TBD%20
  vs%20TBD%20%E2%80%94%20Main%20Card@ufc-events-calendar
-DTSTAMP:20261216T042125Z
+DTSTAMP:20261216T202008Z
 DTSTART:20270307T010000Z
 DTEND:20270307T050000Z
 SUMMARY:UFC FN: TBD v. TBD
