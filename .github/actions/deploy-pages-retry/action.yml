@@ -1,0 +1,45 @@
+name: Deploy Pages with retry
+description: Deploy the uploaded GitHub Pages artifact, retrying transient metadata errors.
+
+inputs:
+  artifact_name:
+    description: Name of the uploaded Pages artifact
+    required: false
+    default: github-pages
+  timeout:
+    description: Deployment timeout in milliseconds
+    required: false
+    default: "600000"
+
+runs:
+  using: composite
+  steps:
+    - name: Deploy to GitHub Pages (attempt 1)
+      id: first
+      uses: actions/deploy-pages@v5
+      continue-on-error: true
+      with:
+        artifact_name: ${{ inputs.artifact_name }}
+        timeout: ${{ inputs.timeout }}
+    - name: Wait before retrying Pages deployment
+      if: steps.first.outcome == 'failure'
+      shell: bash
+      run: sleep 15
+    - name: Deploy to GitHub Pages (attempt 2)
+      id: second
+      if: steps.first.outcome == 'failure'
+      uses: actions/deploy-pages@v5
+      continue-on-error: true
+      with:
+        artifact_name: ${{ inputs.artifact_name }}
+        timeout: ${{ inputs.timeout }}
+    - name: Wait before final Pages deployment attempt
+      if: steps.first.outcome == 'failure' && steps.second.outcome == 'failure'
+      shell: bash
+      run: sleep 30
+    - name: Deploy to GitHub Pages (attempt 3)
+      if: steps.first.outcome == 'failure' && steps.second.outcome == 'failure'
+      uses: actions/deploy-pages@v5
+      with:
+        artifact_name: ${{ inputs.artifact_name }}
+        timeout: ${{ inputs.timeout }}

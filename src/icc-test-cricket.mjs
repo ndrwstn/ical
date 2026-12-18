@@ -1,5 +1,4 @@
-import { ECB_FIXTURE_URL, ECB_FIXTURE_YEAR } from "./config.mjs";
-import { fetchText } from "./http.mjs";
+import { fetchJson, fetchText } from "./http.mjs";
 import { calendarLines, eventLines, formatUtc, serialize } from "./ics.mjs";
 
 const TRACKED_TEAMS = new Set(["Australia", "England", "India", "New Zealand", "South Africa"]);
@@ -9,6 +8,10 @@ const INTERNATIONAL_TEAMS = new Set([
 ]);
 
 const CA_HOME = "https://www.cricket.com.au/";
+const ECB_FIXTURES_API = "https://cdp.platform.pulselive.com/fixtures";
+const ECB_MEN_FIXTURES_URL = "https://www.ecb.co.uk/england/men/fixtures";
+const ECB_WOMEN_FIXTURES_URL = "https://www.ecb.co.uk/england/women/fixtures";
+const USER_AGENT = "ndrwstn-ical/1.0 (+https://github.com/ndrwstn/ical)";
 
 const VENUE_ADDRESSES = new Map([
   ["Kingsmead, Durban", "Kingsmead Cricket Ground, 2 Kingsmead Way, Stamford Hill, Durban 4001, South Africa"],
@@ -26,6 +29,22 @@ const VENUE_ADDRESSES = new Map([
   ["Kia Oval, London", "The Kia Oval, Kennington Oval, London SE11 5SS, United Kingdom"],
 ]);
 
+// Pulselive venue IDs are more stable than sponsor-dependent venue names.
+const ECB_VENUE_ADDRESSES = new Map([
+  [8, "Melbourne Cricket Ground, Brunton Avenue, Richmond VIC 3002, Australia"],
+  [15, "Edgbaston Stadium, Edgbaston Road, Birmingham B5 7QU, United Kingdom"],
+  [17, "The Kia Oval, Kennington Oval, London SE11 5SS, United Kingdom"],
+  [18, "Lord's Cricket Ground, St John's Wood Road, London NW8 8QN, United Kingdom"],
+  [19, "Utilita Bowl, Botley Road, West End, Southampton SO30 3XH, United Kingdom"],
+  [20, "Headingley Cricket Ground, St Michael's Lane, Headingley, Leeds LS6 3BR, United Kingdom"],
+  [22, "Trent Bridge Cricket Ground, Bridgford Road, West Bridgford, Nottingham NG2 6AG, United Kingdom"],
+  [35, "SuperSport Park, 1 South Street, Centurion 0046, South Africa"],
+  [38, "The Wanderers Stadium, Corlett Drive, Illovo, Johannesburg 2196, South Africa"],
+  [39, "Newlands Cricket Ground, 146 Campground Road, Newlands, Cape Town 7780, South Africa"],
+  [67, "Shere Bangla National Stadium, Mirpur, Dhaka 1216, Bangladesh"],
+  [224, "Sylhet International Cricket Stadium, Sylhet 3100, Bangladesh"],
+]);
+
 function decodeUnicodeEscapes(value = "") {
   // Some board fixture payloads double-escape Unicode (for example, \\u2019).
   // Decode it before using venue names as map keys or calendar text.
@@ -40,17 +59,10 @@ function venueAddress(venue = "") {
   return VENUE_ADDRESSES.get(cleanVenue) || cleanVenue;
 }
 
-function decodeHtml(value = "") {
-  return String(value)
-    .replace(/<br\s*\/?>/gi, "\n")
-    .replace(/<[^>]+>/g, " ")
-    .replace(/&nbsp;/gi, " ")
-    .replace(/&amp;/gi, "&")
-    .replace(/&#x2013;|&ndash;/gi, "–")
-    .replace(/&#x2019;|&rsquo;/gi, "’")
-    .replace(/&quot;/gi, '"')
-    .replace(/\s+/g, " ")
-    .trim();
+function ecbVenueAddress(venue = {}) {
+  const address = ECB_VENUE_ADDRESSES.get(Number(venue.id));
+  if (address) return address;
+  return [venue.fullName || venue.shortName, venue.city, venue.country].filter(Boolean).join(", ") || "TBD";
 }
 
 function cleanTeam(value = "") {
@@ -68,7 +80,7 @@ function eligible(teams) {
 }
 
 async function fetchHtml(url) {
-  return fetchText(url, { headers: { "user-agent": "ndrwstn-ical/1.0 (+https://github.com/ndrwstn/ical)" } });
+  return fetchText(url, { headers: { "user-agent": USER_AGENT } });
 }
 
 function caFixtureData(html) {
@@ -109,55 +121,69 @@ function caFixtures(fixtures, sourceUrl) {
     .filter((fixture) => eligible(fixture.teams));
 }
 
-function ecbDate(text) {
-  const months = "January|February|March|April|May|June|July|August|September|October|November|December";
-  const re = new RegExp(`(?:Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday)?\\s*(\\d{1,2})(?:\\s*[–-]\\s*\\d{1,2})?\\s+(${months})(?:\\s*[–-]\\s*\\d{1,2}\\s+${months})?`, "i");
-  const match = text.match(re);
-  if (!match) return null;
-  const year = ECB_FIXTURE_YEAR;
-  const date = new Date(`${match[2]} ${match[1]}, ${year} 11:00:00 UTC`);
-  return Number.isNaN(date.getTime()) ? null : date.toISOString();
+function isoDate(date) {
+  return date.toISOString().slice(0, 10);
 }
 
-function ecbTeams(title) {
-  const match = title.match(/(England)(?:\s+(Men|Women))?\s+v\.?\s+(Australia|Bangladesh|India|New Zealand|South Africa)(?:\s+(Men|Women))?/i);
-  if (!match) return null;
-  return { teams: ["England", cleanTeam(match[3])], women: /women/i.test(`${match[2] || ""} ${match[4] || ""}`) };
+async function fetchEcbFixtureRecords(now) {
+  const start = new Date(now.getTime() - 2 * 24 * 60 * 60 * 1000);
+  const end = new Date(now.getTime());
+  end.setUTCMonth(end.getUTCMonth() + 18);
+  const params = new URLSearchParams({
+    startDate: isoDate(start),
+    endDate: isoDate(end),
+    pageSize: "1000",
+    sort: "asc",
+  });
+  const records = [];
+  let page = 0;
+  let numPages = 1;
+  do {
+    params.set("page", String(page));
+    const payload = await fetchJson(`${ECB_FIXTURES_API}?${params}`, {
+      headers: {
+        "user-agent": USER_AGENT,
+        accept: "application/json",
+        account: "ecb",
+      },
+    });
+    records.push(...(payload?.content || []));
+    const pages = Number(payload?.pageInfo?.numPages);
+    numPages = Number.isFinite(pages) && pages > 0 ? pages : 1;
+    page += 1;
+  } while (page < numPages);
+  return records;
 }
 
-function ecbFixtures(html) {
+function ecbFixtures(records) {
   const fixtures = [];
-  let currentSection = null;
-  for (const paragraph of html.matchAll(/<p[^>]*>([\s\S]*?)<\/p>/gi)) {
-    const raw = paragraph[1];
-    const strong = raw.match(/<strong>([\s\S]*?)<\/strong>/i);
-    if (strong) {
-      const heading = decodeHtml(strong[1]);
-      const teams = ecbTeams(heading);
-      currentSection = teams && eligible(teams.teams) ? { ...teams, heading } : null;
-    }
-    if (!currentSection) continue;
-    for (const fragment of raw.split(/<br\s*\/?>/i)) {
-      const text = decodeHtml(fragment);
-      if (!/\btest\b/i.test(text)) continue;
-      const start = ecbDate(text);
-      if (!start) continue;
-      const testMatch = text.match(/(?:only|\d+(?:st|nd|rd|th))[^:]{0,50}\btest(?:\s+match)?/i);
-      if (!testMatch) continue;
-      const test = testMatch[0];
-      const venue = venueAddress(text.match(/\btest(?:\s+match)?\s*[–-]\s*([^,]+(?:,\s*[^,]+)?)/i)?.[1]?.replace(/,\s*\d{3,4}\s*$/, "") || "TBD");
-      fixtures.push({
-        id: `ecb-${encodeURIComponent(`${currentSection.teams.join("-")}-${start}-${test}`)}`,
-        teams: currentSection.teams,
-        women: currentSection.women,
-        label: test.replace(/\s+match$/i, ""),
-        series: currentSection.heading,
-        start,
-        days: currentSection.women ? 4 : 5,
-        venue,
-        sourceUrl: ECB_FIXTURE_URL,
-      });
-    }
+  for (const record of records) {
+    const entry = record?.scheduleEntry;
+    if (!entry || entry.matchType !== "TEST") continue;
+    const teamA = entry.team1?.team;
+    const teamB = entry.team2?.team;
+    if (!teamA || !teamB) continue;
+    const teams = [teamA.fullName, teamB.fullName].map((team) => cleanTeam(team || ""));
+    if (!eligible(teams)) continue;
+    const start = new Date(entry.matchDate);
+    if (!entry.matchDate || Number.isNaN(start.getTime())) continue;
+    const women = String(teamA.type).toUpperCase() === "WOMEN" ||
+      String(teamB.type).toUpperCase() === "WOMEN" ||
+      isWomen(`${teamA.fullName} ${teamB.fullName}`);
+    const label = (entry.description || "Test").replace(/\s+match$/i, "");
+    const sourceUrl = women ? ECB_WOMEN_FIXTURES_URL : ECB_MEN_FIXTURES_URL;
+    const matchId = entry.matchId?.id ?? record.id ?? `${teams.join("-")}-${start.toISOString()}`;
+    fixtures.push({
+      id: `ecb-${matchId}`,
+      teams,
+      women,
+      label,
+      series: record.tournamentLabel || record.tournamentId?.name || "",
+      start: start.toISOString(),
+      days: women ? 4 : 5,
+      venue: ecbVenueAddress(entry.venue),
+      sourceUrl,
+    });
   }
   return fixtures;
 }
@@ -199,16 +225,17 @@ function buildCalendar(fixtures, now = new Date()) {
   return serialize(calendarLines({ prodid: "-//ndrwstn//ICC Test Cricket//EN", name: "ICC Test Cricket", events }));
 }
 
-export async function buildIccTestCricketCalendar({ now = new Date() } = {}) {  const [caHome, ecbHtml] = await Promise.all([fetchHtml(CA_HOME), fetchHtml(ECB_FIXTURE_URL)]);
+export async function buildIccTestCricketCalendar({ now = new Date() } = {}) {
+  const [caHome, ecbRecords] = await Promise.all([fetchHtml(CA_HOME), fetchEcbFixtureRecords(now)]);
   const caUrls = caSeriesUrls(caHome);
   if (!caUrls.length) throw new Error("Cricket Australia no longer exposed Test series links on its public schedule page.");
   const caPages = await Promise.all(caUrls.map(async (url) => ({ url, html: await fetchHtml(url) })));
   const ca = caPages.flatMap(({ url, html }) => caFixtures(caFixtureData(html), url));
-  const ecb = ecbFixtures(ecbHtml);
+  const ecb = ecbFixtures(ecbRecords);
   const fixtures = dedupe([...ca, ...ecb]).filter((fixture) => new Date(fixture.start).getTime() >= now.getTime() - 24 * 60 * 60 * 1000);
   console.log(`Official board discovery: Cricket Australia ${ca.length} Tests; ECB ${ecb.length} Tests; ${fixtures.length} selected.`);
   if (!fixtures.length) throw new Error("Official board sources produced no upcoming eligible Tests; refusing to overwrite the existing calendar.");
   return { calendar: buildCalendar(fixtures, now), fixtures };
 }
 
-export { caFixtures, dedupe, ecbDate, ecbFixtures };
+export { caFixtures, dedupe, ecbFixtures };

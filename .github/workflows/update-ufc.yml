@@ -15,7 +15,8 @@ on:
       - "package.json"
       - ".github/workflows/update-ufc.yml"
   schedule:
-    - cron: "17 */4 * * *"
+    # Daily around 08:00 US Eastern (13:17 UTC = 08:17 EST, or 09:17 EDT in summer).
+    - cron: "17 13 * * *"
   workflow_dispatch:
 
 permissions:
@@ -49,4 +50,4 @@ jobs:
         with:
           path: public
       - name: Deploy to GitHub Pages
-        uses: actions/deploy-pages@v5
+        uses: ./.github/actions/deploy-pages-retry

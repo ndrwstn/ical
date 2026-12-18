@@ -26,7 +26,29 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  gate:
+    runs-on: ubuntu-latest
+    outputs:
+      run: ${{ steps.check.outputs.run }}
+    steps:
+      - name: Check AFLW season window
+        id: check
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+        run: |
+          if [ "$EVENT_NAME" = "workflow_dispatch" ]; then
+            echo "run=true" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          month="$(TZ=Australia/Melbourne date +%-m)"
+          if [ "$month" -ge 8 ] && [ "$month" -le 12 ]; then
+            echo "run=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "run=false" >> "$GITHUB_OUTPUT"
+          fi
   generate-and-deploy-aflw-cats:
+    needs: gate
+    if: needs.gate.outputs.run == 'true'
     runs-on: ubuntu-latest
     steps:
       - name: Check out master
@@ -46,4 +68,4 @@ jobs:
         with:
           path: public
       - name: Deploy to GitHub Pages
-        uses: actions/deploy-pages@v5
+        uses: ./.github/actions/deploy-pages-retry

@@ -3,12 +3,12 @@
 Personal iCalendar feeds, generated from public sources and published with
 GitHub Pages.
 
-| Feed             | URL                                                 | Source                                                           | Refresh       |
-| ---------------- | --------------------------------------------------- | ---------------------------------------------------------------- | ------------- |
-| UFC              | https://ndrwstn.github.io/ical/ufc.ics              | [ufc.com/events](https://www.ufc.com/events) and each event page | every 4 hours |
-| ICC Test Cricket | https://ndrwstn.github.io/ical/icc-test-cricket.ics | Cricket Australia and ECB schedules                              | weekly        |
-| AFLW Cats        | https://ndrwstn.github.io/ical/aflw-cats.ics        | Geelong AFLW fixture announcement                                | weekly        |
-| AFL Cats         | https://ndrwstn.github.io/ical/afl-cats.ics         | [Squiggle API](https://api.squiggle.com.au/)                     | weekly        |
+| Feed             | URL                                                 | Source                                                           | Refresh |
+| ---------------- | --------------------------------------------------- | ---------------------------------------------------------------- | ------- |
+| UFC              | https://ndrwstn.github.io/ical/ufc.ics              | [ufc.com/events](https://www.ufc.com/events) and each event page | daily   |
+| ICC Test Cricket | https://ndrwstn.github.io/ical/icc-test-cricket.ics | Cricket Australia and ECB schedules                              | weekly  |
+| AFLW Cats        | https://ndrwstn.github.io/ical/aflw-cats.ics        | AFL fixture API                                                  | weekly  |
+| AFL Cats         | https://ndrwstn.github.io/ical/afl-cats.ics         | [Squiggle API](https://api.squiggle.com.au/)                     | weekly  |
 
 The landing page is https://ndrwstn.github.io/ical/.
 
@@ -36,13 +36,16 @@ regenerate the committed feed.
   current year in `Australia/Melbourne`.
 - AFL/AFLW feeds are empty outside their season rather than carrying a stale
   season or an expired placeholder.
-- The ECB fixture article is season-specific: update `ECB_FIXTURE_YEAR` and
-  `ECB_FIXTURE_URL` in `src/config.mjs` when new fixtures are published.
-- The AFLW fixture article is season-specific as well; the parser fails loudly
-  if the configured season is not present in the article.
+- Scheduled AFL/AFLW updates are gated to their seasons in
+  `Australia/Melbourne`: AFL runs March–October, AFLW runs August–December.
+  Manual `workflow_dispatch` runs bypass the gate.
+- AFLW fixtures come from the AFL API for `SEASON`, and ECB Tests come from
+  ECB's public Pulselive fixture feed over a rolling 18-month window; neither
+  needs a yearly config update.
 
 ## Deployment
 
 Each workflow regenerates one feed, commits it with `scripts/commit-feed.sh`
-(skipping timestamp-only changes), and deploys `public/` to GitHub Pages. The
-workflows share a `pages` concurrency group so deployments are serialized.
+(skipping timestamp-only changes), and deploys `public/` to GitHub Pages via a
+shared action that retries transient Pages artifact errors. The workflows share
+a `pages` concurrency group so deployments are serialized.

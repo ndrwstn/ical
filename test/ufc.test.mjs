@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 
-import { buildCalendar } from "../src/ufc.mjs";
+import { buildCalendar, cleanEventName } from "../src/ufc.mjs";
 
 function response(body) {
   return {
@@ -60,4 +60,9 @@ test("UFC calendar resolves and caches unknown venues", async (t) => {
   assert.match(calendar, /LOCATION:Test Arena\\, Resolved Road/);
   assert.equal(calls.nominatim, 1);
   assert.equal(venueCache.get("Test Arena"), "Test Arena, Resolved Road");
+});
+
+test("UFC event names drop venue sponsor prefixes", () => {
+  assert.equal(cleanEventName("Crypto.com UFC 331: Topuria v. Gaethje"), "UFC 331: Topuria v. Gaethje");
+  assert.equal(cleanEventName("UFC Fight Night: Test"), "UFC Fight Night: Test");
 });

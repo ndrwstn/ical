@@ -17,7 +17,7 @@ function cleanEventName(value = "") {
   const name = stripHtml(value);
   // UFC sometimes prefixes numbered cards with a venue sponsor (for example,
   // "Crypto.com UFC 331"). Keep the official UFC designation, not the sponsor.
-  return name.match(/\\bUFC\\s+\\d+\\b[\\s\\S]*/i)?.[0] || name;
+  return name.match(/\bUFC\s+\d+\b[\s\S]*/i)?.[0] || name;
 }
 function walk(value, events) {
   if (Array.isArray(value)) return value.forEach((item) => walk(item, events));
@@ -126,4 +126,4 @@ async function buildCalendar({ venueCache = new Map() } = {}) {
   return serialize(calendarLines({ prodid: "-//UFC Event Calendar//EN", name: "UFC Events", events: entries }));
 }
 
-export { buildCalendar };
+export { buildCalendar, cleanEventName };
