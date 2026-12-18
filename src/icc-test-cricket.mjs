@@ -13,6 +13,10 @@ const ECB_MEN_FIXTURES_URL = "https://www.ecb.co.uk/england/men/fixtures";
 const ECB_WOMEN_FIXTURES_URL = "https://www.ecb.co.uk/england/women/fixtures";
 const USER_AGENT = "ndrwstn-ical/1.0 (+https://github.com/ndrwstn/ical)";
 
+const DAY_MS = 24 * 60 * 60 * 1000;
+const RECENT_WINDOW_MS = DAY_MS;
+const RESULT_RETENTION_MS = 2 * DAY_MS;
+
 const VENUE_ADDRESSES = new Map([
   ["Kingsmead, Durban", "Kingsmead Cricket Ground, 2 Kingsmead Way, Stamford Hill, Durban 4001, South Africa"],
   ["St George's Park, Gqeberha", "St George's Park Cricket Ground, Park Drive, Gqeberha 6001, South Africa"],
@@ -79,6 +83,56 @@ function eligible(teams) {
     normalized.some((team) => TRACKED_TEAMS.has(team));
 }
 
+function formatScore(runs, wickets, declared = false) {
+  const value = runs ?? 0;
+  const lost = Number(wickets) || 0;
+  const allOut = lost >= 10;
+  if (declared) return allOut ? `${value}d` : `${value}/${lost}d`;
+  return allOut ? `${value}` : `${value}/${lost}`;
+}
+
+function localDatePart(value) {
+  if (typeof value === "string") {
+    const match = value.match(/^(\d{4}-\d{2}-\d{2})T/);
+    if (match) return match[1];
+  }
+  const date = new Date(value);
+  return Number.isNaN(date.getTime()) ? null : date.toISOString().slice(0, 10);
+}
+
+function zonedDatePart(value, timeZone) {
+  const date = new Date(value);
+  if (Number.isNaN(date.getTime())) return localDatePart(value);
+  try {
+    const parts = new Intl.DateTimeFormat("en-CA", {
+      timeZone,
+      year: "numeric",
+      month: "2-digit",
+      day: "2-digit",
+    }).formatToParts(date).reduce((out, part) => ({ ...out, [part.type]: part.value }), {});
+    return `${parts.year}-${parts.month}-${parts.day}`;
+  } catch {
+    return localDatePart(value);
+  }
+}
+
+function nextDateString(dateString) {
+  const time = Date.parse(`${dateString}T00:00:00Z`);
+  if (Number.isNaN(time)) return dateString;
+  return new Date(time + DAY_MS).toISOString().slice(0, 10);
+}
+
+function caTimeZone(venue = {}) {
+  const text = `${venue.name || ""} ${venue.location || ""}`.toLowerCase();
+  if (/adelaide/.test(text)) return "Australia/Adelaide";
+  if (/perth/.test(text)) return "Australia/Perth";
+  if (/brisbane|gold coast|carrara/.test(text)) return "Australia/Brisbane";
+  if (/darwin/.test(text)) return "Australia/Darwin";
+  if (/hobart|bellerive/.test(text)) return "Australia/Hobart";
+  if (/sydney/.test(text)) return "Australia/Sydney";
+  return "Australia/Melbourne";
+}
+
 async function fetchHtml(url) {
   return fetchText(url, { headers: { "user-agent": USER_AGENT } });
 }
@@ -101,11 +155,33 @@ function caSeriesUrls(homepage) {
   return [...urls];
 }
 
+function caScores(fixture, rawTeams) {
+  const teamNames = new Map();
+  if (fixture.homeTeam?.id !== undefined) teamNames.set(fixture.homeTeam.id, cleanTeam(fixture.homeTeam.name || ""));
+  if (fixture.awayTeam?.id !== undefined) teamNames.set(fixture.awayTeam.id, cleanTeam(fixture.awayTeam.name || ""));
+  const byTeam = new Map();
+  for (const inning of fixture.innings || []) {
+    const team = teamNames.get(inning.battingTeamId);
+    if (!team || inning.runsScored === undefined) continue;
+    if (!byTeam.has(team)) byTeam.set(team, []);
+    byTeam.get(team).push({
+      order: Number(inning.inningNumber) || 0,
+      text: formatScore(inning.runsScored, inning.numberOfWicketsFallen, inning.isDeclared),
+    });
+  }
+  return rawTeams.map(cleanTeam).map((team) => {
+    const innings = (byTeam.get(team) || []).sort((left, right) => left.order - right.order);
+    return innings.length ? `${team} ${innings.map((inning) => inning.text).join(" & ")}` : null;
+  }).filter(Boolean);
+}
+
 function caFixtures(fixtures, sourceUrl) {
   return fixtures
-    .filter((fixture) => fixture?.gameType === "Test" && !fixture.isCompleted)
+    .filter((fixture) => fixture?.gameType === "Test")
     .map((fixture) => {
       const teams = [fixture.homeTeam?.name, fixture.awayTeam?.name].filter(Boolean);
+      const completed = Boolean(fixture.isCompleted);
+      const zone = caTimeZone(fixture.venue);
       return {
         id: `ca-${fixture.id}`,
         teams: teams.map(cleanTeam),
@@ -113,6 +189,12 @@ function caFixtures(fixtures, sourceUrl) {
         label: fixture.name || "Test",
         series: fixture.competition?.name || "",
         start: fixture.startDateTime,
+        startDate: zonedDatePart(fixture.startDateTime, zone),
+        completed,
+        endedAt: completed ? fixture.endDateTime : "",
+        endDate: completed ? zonedDatePart(fixture.endDateTime, zone) : "",
+        result: completed ? (fixture.resultText || fixture.gameStatus || "") : "",
+        scores: completed ? caScores(fixture, teams) : [],
         days: Number(fixture.numberOfDays) || (fixture.isWomensMatch ? 4 : 5),
         venue: venueAddress([fixture.venue?.name, fixture.venue?.location].filter(Boolean).join(", ")),
         sourceUrl,
@@ -126,7 +208,7 @@ function isoDate(date) {
 }
 
 async function fetchEcbFixtureRecords(now) {
-  const start = new Date(now.getTime() - 2 * 24 * 60 * 60 * 1000);
+  const start = new Date(now.getTime() - 14 * DAY_MS);
   const end = new Date(now.getTime());
   end.setUTCMonth(end.getUTCMonth() + 18);
   const params = new URLSearchParams({
@@ -155,6 +237,17 @@ async function fetchEcbFixtureRecords(now) {
   return records;
 }
 
+function ecbScores(entry, sides) {
+  return sides.map(({ team, innings }) => {
+    const name = cleanTeam(team.fullName || "");
+    const values = (innings || [])
+      .filter((inning) => inning && inning.runs !== undefined)
+      .sort((left, right) => Number(left.inningsNumber) - Number(right.inningsNumber))
+      .map((inning) => formatScore(inning.runs, inning.wkts, inning.declared));
+    return values.length ? `${name} ${values.join(" & ")}` : null;
+  }).filter(Boolean);
+}
+
 function ecbFixtures(records) {
   const fixtures = [];
   for (const record of records) {
@@ -170,9 +263,15 @@ function ecbFixtures(records) {
     const women = String(teamA.type).toUpperCase() === "WOMEN" ||
       String(teamB.type).toUpperCase() === "WOMEN" ||
       isWomen(`${teamA.fullName} ${teamB.fullName}`);
+    const completed = entry.matchState === "C";
+    const sides = [
+      { team: teamA, innings: entry.team1?.innings },
+      { team: teamB, innings: entry.team2?.innings },
+    ];
     const label = (entry.description || "Test").replace(/\s+match$/i, "");
     const sourceUrl = women ? ECB_WOMEN_FIXTURES_URL : ECB_MEN_FIXTURES_URL;
     const matchId = entry.matchId?.id ?? record.id ?? `${teams.join("-")}-${start.toISOString()}`;
+    const startDate = localDatePart(entry.matchDate || record.timestamp);
     fixtures.push({
       id: `ecb-${matchId}`,
       teams,
@@ -180,6 +279,12 @@ function ecbFixtures(records) {
       label,
       series: record.tournamentLabel || record.tournamentId?.name || "",
       start: start.toISOString(),
+      startDate,
+      completed,
+      endedAt: completed ? (record.endTimestamp || "") : "",
+      endDate: completed ? (localDatePart(record.endTimestamp) || startDate) : "",
+      result: completed ? (entry.matchStatus?.text || "") : "",
+      scores: completed ? ecbScores(entry, sides) : [],
       days: women ? 4 : 5,
       venue: ecbVenueAddress(entry.venue),
       sourceUrl,
@@ -195,13 +300,64 @@ function dedupe(fixtures) {
   ])).values()].sort((a, b) => new Date(a.start) - new Date(b.start));
 }
 
+function fixtureEndTime(fixture) {
+  if (fixture.completed) {
+    const ended = fixture.endedAt ? new Date(fixture.endedAt) : null;
+    if (ended && !Number.isNaN(ended.getTime())) return ended.getTime();
+    const date = fixture.endDate || fixture.startDate || localDatePart(fixture.start);
+    return date ? Date.parse(`${date}T23:59:59Z`) : NaN;
+  }
+  const start = new Date(fixture.start).getTime();
+  if (Number.isNaN(start)) return NaN;
+  return start + (Math.max(1, fixture.days || 1) - 1) * DAY_MS;
+}
+
+function isFixtureVisible(fixture, now) {
+  const last = fixtureEndTime(fixture);
+  if (!Number.isFinite(last)) return false;
+  if (fixture.completed) return last >= now.getTime() - RESULT_RETENTION_MS;
+  return last >= now.getTime() - RECENT_WINDOW_MS;
+}
+
 function buildCalendar(fixtures, now = new Date()) {
   const stamp = formatUtc(now);
+  const cutoff = now.getTime() - RECENT_WINDOW_MS;
+  const resultCutoff = now.getTime() - RESULT_RETENTION_MS;
   const events = [];
   for (const fixture of fixtures) {
+    if (fixture.completed) {
+      const endedMs = fixtureEndTime(fixture);
+      if (!Number.isFinite(endedMs) || endedMs < resultCutoff) continue;
+      const startDate = fixture.startDate || localDatePart(fixture.start);
+      if (!startDate) continue;
+      const endDate = fixture.endDate || localDatePart(fixture.endedAt) || startDate;
+      const safeEnd = endDate >= startDate ? endDate : startDate;
+      const title = `${fixture.women ? "Women’s " : ""}${fixture.teams[0]} v. ${fixture.teams[1]} — ${fixture.label} (final)`;
+      const description = [
+        fixture.result && `Result: ${fixture.result}`,
+        fixture.scores?.length && `Scores: ${fixture.scores.join("; ")}`,
+        fixture.series && `Series: ${fixture.series}`,
+        `Official board source: ${fixture.sourceUrl}`,
+      ].filter(Boolean).join("\n");
+      events.push(eventLines({
+        uid: `${fixture.id}-result@ical.ndrwstn.github.io`,
+        stamp,
+        start: startDate,
+        end: nextDateString(safeEnd),
+        allDay: true,
+        summary: title,
+        location: fixture.venue || "TBD",
+        description,
+        url: fixture.sourceUrl,
+        alarm: false,
+      }));
+      continue;
+    }
     const start = new Date(fixture.start);
+    if (Number.isNaN(start.getTime())) continue;
     for (let day = 1; day <= fixture.days; day += 1) {
-      const dayStart = new Date(start.getTime() + (day - 1) * 24 * 60 * 60 * 1000);
+      const dayStart = new Date(start.getTime() + (day - 1) * DAY_MS);
+      if (dayStart.getTime() < cutoff) continue;
       const dayEnd = new Date(dayStart.getTime() + 7 * 60 * 60 * 1000);
       const title = `${fixture.women ? "Women’s " : ""}${fixture.teams[0]} v. ${fixture.teams[1]} — ${fixture.label} — Day ${day}`;
       const description = [
@@ -232,10 +388,10 @@ export async function buildIccTestCricketCalendar({ now = new Date() } = {}) {
   const caPages = await Promise.all(caUrls.map(async (url) => ({ url, html: await fetchHtml(url) })));
   const ca = caPages.flatMap(({ url, html }) => caFixtures(caFixtureData(html), url));
   const ecb = ecbFixtures(ecbRecords);
-  const fixtures = dedupe([...ca, ...ecb]).filter((fixture) => new Date(fixture.start).getTime() >= now.getTime() - 24 * 60 * 60 * 1000);
+  const fixtures = dedupe([...ca, ...ecb]).filter((fixture) => isFixtureVisible(fixture, now));
   console.log(`Official board discovery: Cricket Australia ${ca.length} Tests; ECB ${ecb.length} Tests; ${fixtures.length} selected.`);
   if (!fixtures.length) throw new Error("Official board sources produced no upcoming eligible Tests; refusing to overwrite the existing calendar.");
   return { calendar: buildCalendar(fixtures, now), fixtures };
 }
 
-export { caFixtures, dedupe, ecbFixtures };
+export { buildCalendar, caFixtures, dedupe, ecbFixtures };

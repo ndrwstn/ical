@@ -23,6 +23,12 @@ export function formatUtc(date) {
   return new Date(date).toISOString().replace(/[-:]/g, "").replace(/\.\d{3}/, "");
 }
 
+/** Formats a Date or YYYY-MM-DD string as an iCalendar DATE value (e.g. 20261205). */
+export function formatDate(date) {
+  if (typeof date === "string" && /^\d{4}-\d{2}-\d{2}$/.test(date)) return date.replaceAll("-", "");
+  return new Date(date).toISOString().slice(0, 10).replaceAll("-", "");
+}
+
 /**
  * Folds one content line at 75 UTF-8 octets, prefixing continuation lines with
  * a single space. Code points are never split across lines.
@@ -59,6 +65,7 @@ export function foldLine(line) {
  * @param {string} [options.description]
  * @param {string} [options.url]
  * @param {string} [options.status]
+ * @param {boolean} [options.allDay]  Emit DATE-only start/end values.
  * @param {boolean} [options.alarm]   Emit a display alarm at event start.
  */
 export function eventLines({
@@ -71,21 +78,27 @@ export function eventLines({
   description,
   url,
   status = "CONFIRMED",
+  allDay = false,
   alarm = true,
 }) {
   const lines = [
     "BEGIN:VEVENT",
     `UID:${uid}`,
     `DTSTAMP:${stamp || formatUtc(new Date())}`,
-    `DTSTART:${formatUtc(start)}`,
-    `DTEND:${formatUtc(end)}`,
   ];
+  if (allDay) {
+    lines.push(`DTSTART;VALUE=DATE:${formatDate(start)}`);
+    lines.push(`DTEND;VALUE=DATE:${formatDate(end)}`);
+  } else {
+    lines.push(`DTSTART:${formatUtc(start)}`);
+    lines.push(`DTEND:${formatUtc(end)}`);
+  }
   if (summary !== undefined) lines.push(`SUMMARY:${escapeText(summary)}`);
   if (location !== undefined) lines.push(`LOCATION:${escapeText(location)}`);
   if (description !== undefined) lines.push(`DESCRIPTION:${escapeText(description)}`);
   if (url !== undefined) lines.push(`URL:${url}`);
   if (status) lines.push(`STATUS:${status}`);
-  if (alarm) {
+  if (alarm && !allDay) {
     lines.push(
       "BEGIN:VALARM",
       "TRIGGER:PT0M",

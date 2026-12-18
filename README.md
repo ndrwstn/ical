@@ -6,15 +6,17 @@ GitHub Pages.
 | Feed             | URL                                                 | Source                                                           | Refresh |
 | ---------------- | --------------------------------------------------- | ---------------------------------------------------------------- | ------- |
 | UFC              | https://ndrwstn.github.io/ical/ufc.ics              | [ufc.com/events](https://www.ufc.com/events) and each event page | daily   |
-| ICC Test Cricket | https://ndrwstn.github.io/ical/icc-test-cricket.ics | Cricket Australia and ECB schedules                              | weekly  |
+| ICC Test Cricket | https://ndrwstn.github.io/ical/icc-test-cricket.ics | Cricket Australia and ECB schedules                              | daily   |
 | AFLW Cats        | https://ndrwstn.github.io/ical/aflw-cats.ics        | AFL fixture API                                                  | weekly  |
 | AFL Cats         | https://ndrwstn.github.io/ical/afl-cats.ics         | [Squiggle API](https://api.squiggle.com.au/)                     | weekly  |
 
 The landing page is https://ndrwstn.github.io/ical/.
 
 Each feed is filtered to upcoming events (the previous 24 hours are kept so
-events do not vanish during the day). Regenerated feeds are committed back to
-the repository, and the `public/` directory is deployed as the Pages artifact.
+events do not vanish during the day). Completed Test matches are replaced by a
+single all-day result event across the days actually played, carrying the result
+and innings scores for 48 hours. Regenerated feeds are committed back to the
+repository, and the `public/` directory is deployed as the Pages artifact.
 
 ## Local development
 

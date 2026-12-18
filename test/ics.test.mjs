@@ -7,6 +7,7 @@ import {
   escapeText,
   eventLines,
   foldLine,
+  formatDate,
   formatUtc,
   serialize,
 } from "../src/ics.mjs";
@@ -25,6 +26,11 @@ test("escapeText escapes the RFC 5545 special characters", () => {
 test("formatUtc renders a UTC timestamp without separators", () => {
   assert.equal(formatUtc(new Date("2026-12-05T18:50:23.123Z")), "20261205T185023Z");
   assert.equal(formatUtc("2026-01-02T03:04:05Z"), "20260102T030405Z");
+});
+
+test("formatDate renders an iCalendar DATE value", () => {
+  assert.equal(formatDate("2026-01-04"), "20260104");
+  assert.equal(formatDate(new Date("2026-01-04T00:00:00Z")), "20260104");
 });
 
 test("foldLine leaves short lines untouched", () => {
@@ -95,6 +101,22 @@ test("eventLines and calendarLines build a complete event", () => {
   assert.ok(calendar.endsWith("END:VCALENDAR\r\n"));
   assert.ok(calendar.includes("X-WR-CALNAME:Test\r\n"));
   assert.ok(calendar.includes("BEGIN:VEVENT\r\n"));
+});
+
+test("eventLines supports all-day events without a display alarm", () => {
+  const event = eventLines({
+    uid: "result@ical.ndrwstn.github.io",
+    stamp: "20260109T000000Z",
+    start: "2026-01-04",
+    end: "2026-01-09",
+    allDay: true,
+    summary: "Australia v. England — 5th Test (final)",
+    description: "Result: Australia win by 5 wickets",
+  });
+  assert.ok(event.includes("DTSTART;VALUE=DATE:20260104"));
+  assert.ok(event.includes("DTEND;VALUE=DATE:20260109"));
+  assert.ok(!event.includes("VALARM"));
+  assert.ok(!event.some((line) => line.startsWith("TRIGGER:")));
 });
 
 test("built calendars respect the 75-octet limit on every line", () => {

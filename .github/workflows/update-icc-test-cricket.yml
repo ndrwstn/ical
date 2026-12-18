@@ -13,7 +13,8 @@ on:
       - "package.json"
       - ".github/workflows/update-icc-test-cricket.yml"
   schedule:
-    - cron: "7 4 * * 1"
+    # Daily around 17:00 UTC (midday US Eastern; overnight Australian Eastern).
+    - cron: "17 17 * * *"
   workflow_dispatch:
 
 permissions:
