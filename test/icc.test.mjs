@@ -205,6 +205,20 @@ test("buildCalendar converts a completed Test into an all-day result event with 
   assert.doesNotMatch(calendar, /VALARM/);
 });
 
+test("buildCalendar keeps completed results within the two-month window", () => {
+  const completed = fixture({
+    completed: true,
+    endedAt: "2026-01-08T03:29:06.000Z",
+    endDate: "2026-01-08",
+    result: "Australia win by 5 wickets",
+    scores: ["Australia 567 & 161/5", "England 384 & 342"],
+  });
+  const calendar = buildCalendar([completed], new Date("2026-03-08T00:00:00Z"));
+
+  assert.equal((calendar.match(/BEGIN:VEVENT/g) || []).length, 1);
+  assert.match(calendar, /DTSTART;VALUE=DATE:20260104/);
+});
+
 test("buildCalendar drops completed results after the retention window", () => {
   const completed = fixture({
     completed: true,
@@ -213,7 +227,7 @@ test("buildCalendar drops completed results after the retention window", () => {
     result: "Australia win by 5 wickets",
     scores: ["Australia 567 & 161/5", "England 384 & 342"],
   });
-  const calendar = buildCalendar([completed], new Date("2026-01-11T00:00:00Z"));
+  const calendar = buildCalendar([completed], new Date("2026-04-01T00:00:00Z"));
 
   assert.doesNotMatch(calendar, /BEGIN:VEVENT/);
 });

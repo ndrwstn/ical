@@ -15,7 +15,7 @@ The landing page is https://ndrwstn.github.io/ical/.
 Each feed is filtered to upcoming events (the previous 24 hours are kept so
 events do not vanish during the day). Completed Test matches are replaced by a
 single all-day result event across the days actually played, carrying the result
-and innings scores for 48 hours. Regenerated feeds are committed back to the
+and innings scores for 60 days. Regenerated feeds are committed back to the
 repository, and the `public/` directory is deployed as the Pages artifact.
 
 ## Local development

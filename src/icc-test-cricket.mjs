@@ -15,7 +15,8 @@ const USER_AGENT = "ndrwstn-ical/1.0 (+https://github.com/ndrwstn/ical)";
 
 const DAY_MS = 24 * 60 * 60 * 1000;
 const RECENT_WINDOW_MS = DAY_MS;
-const RESULT_RETENTION_MS = 2 * DAY_MS;
+const RESULT_RETENTION_MS = 60 * DAY_MS;
+const ECB_LOOKBACK_MS = 75 * DAY_MS;
 
 const VENUE_ADDRESSES = new Map([
   ["Kingsmead, Durban", "Kingsmead Cricket Ground, 2 Kingsmead Way, Stamford Hill, Durban 4001, South Africa"],
@@ -208,7 +209,7 @@ function isoDate(date) {
 }
 
 async function fetchEcbFixtureRecords(now) {
-  const start = new Date(now.getTime() - 14 * DAY_MS);
+  const start = new Date(now.getTime() - ECB_LOOKBACK_MS);
   const end = new Date(now.getTime());
   end.setUTCMonth(end.getUTCMonth() + 18);
   const params = new URLSearchParams({
