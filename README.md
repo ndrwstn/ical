@@ -6,7 +6,7 @@ GitHub Pages.
 | Feed             | URL                                                 | Source                                                           | Refresh |
 | ---------------- | --------------------------------------------------- | ---------------------------------------------------------------- | ------- |
 | UFC              | https://ndrwstn.github.io/ical/ufc.ics              | [ufc.com/events](https://www.ufc.com/events) and each event page | daily   |
-| ICC Test Cricket | https://ndrwstn.github.io/ical/icc-test-cricket.ics | Cricket Australia and ECB schedules                              | daily   |
+| ICC Test Cricket | https://ndrwstn.github.io/ical/icc-test-cricket.ics | Cricket Australia, ECB and ESPN schedules                        | daily   |
 | AFLW Cats        | https://ndrwstn.github.io/ical/aflw-cats.ics        | AFL fixture API                                                  | weekly  |
 | AFL Cats         | https://ndrwstn.github.io/ical/afl-cats.ics         | [Squiggle API](https://api.squiggle.com.au/)                     | weekly  |
 
@@ -44,6 +44,10 @@ regenerate the committed feed.
 - AFLW fixtures come from the AFL API for `SEASON`, and ECB Tests come from
   ECB's public Pulselive fixture feed over a rolling 18-month window; neither
   needs a yearly config update.
+- The ICC feed merges Cricket Australia, ECB/Pulselive and ESPN schedules.
+  ESPN supplies all other international Tests (including Pakistan, West Indies,
+  Sri Lanka, Zimbabwe and Afghanistan) as well as recent results. A failure in
+  one source is logged and the remaining sources still publish.
 
 ## Deployment
 

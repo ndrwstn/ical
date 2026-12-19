@@ -92,7 +92,7 @@ test("ecbFixtures reads Tests from the Pulselive fixture feed", () => {
   assert.equal(fixtures[2].sourceUrl, "https://www.ecb.co.uk/england/women/fixtures");
 });
 
-test("ecbFixtures ignores non-Tests, untracked pairings and placeholder teams", () => {
+test("ecbFixtures ignores non-Tests and placeholder or youth teams while including other internationals", () => {
   const fixtures = ecbFixtures([
     record({ matchType: "ODI" }),
     record({
@@ -109,7 +109,8 @@ test("ecbFixtures ignores non-Tests, untracked pairings and placeholder teams", 
     }),
   ]);
 
-  assert.equal(fixtures.length, 0);
+  assert.equal(fixtures.length, 1);
+  assert.deepEqual(fixtures[0].teams, ["Ireland", "Bangladesh"]);
 });
 
 test("ecbFixtures captures the result, actual end date and innings scores of completed Tests", () => {
@@ -233,7 +234,25 @@ test("buildCalendar drops completed results after the retention window", () => {
 });
 
 test("dedupe collapses the same fixture from multiple boards", () => {
-  const fixture = { teams: ["England", "India"], women: false, start: "2027-03-12T11:00:00.000Z", label: "1st Test" };
+  const fixture = { teams: ["England", "India"], women: false, start: "2027-03-12T11:00:00.000Z", startDate: "2027-03-12", label: "1st Test" };
   const deduped = dedupe([fixture, { ...fixture, label: "1st Test" }]);
   assert.equal(deduped.length, 1);
+});
+
+test("dedupe tolerates reversed team order and slight time differences across sources", () => {
+  const left = {
+    teams: ["Pakistan", "West Indies"],
+    women: false,
+    start: "2027-03-12T04:00:00.000Z",
+    startDate: "2027-03-12",
+    label: "1st Test",
+  };
+  const right = {
+    ...left,
+    teams: ["West Indies", "Pakistan"],
+    start: "2027-03-12T04:15:00.000Z",
+  };
+  const deduped = dedupe([left, right]);
+  assert.equal(deduped.length, 1);
+  assert.deepEqual(deduped[0].teams, ["Pakistan", "West Indies"]);
 });

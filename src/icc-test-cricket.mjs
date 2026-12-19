@@ -1,11 +1,7 @@
+import { cleanTeam, eligible, isWomen } from "./cricket-common.mjs";
+import { espnFixtures, fetchEspnFixtureRecords } from "./espn-cricket.mjs";
 import { fetchJson, fetchText } from "./http.mjs";
 import { calendarLines, eventLines, formatUtc, serialize } from "./ics.mjs";
-
-const TRACKED_TEAMS = new Set(["Australia", "England", "India", "New Zealand", "South Africa"]);
-const INTERNATIONAL_TEAMS = new Set([
-  "Afghanistan", "Australia", "Bangladesh", "England", "India", "Ireland",
-  "New Zealand", "Pakistan", "South Africa", "Sri Lanka", "West Indies", "Zimbabwe"
-]);
 
 const CA_HOME = "https://www.cricket.com.au/";
 const ECB_FIXTURES_API = "https://cdp.platform.pulselive.com/fixtures";
@@ -68,20 +64,6 @@ function ecbVenueAddress(venue = {}) {
   const address = ECB_VENUE_ADDRESSES.get(Number(venue.id));
   if (address) return address;
   return [venue.fullName || venue.shortName, venue.city, venue.country].filter(Boolean).join(", ") || "TBD";
-}
-
-function cleanTeam(value = "") {
-  return String(value).replace(/\s+(Men|Women|W)$/i, "").trim();
-}
-
-function isWomen(value = "") {
-  return /\bwomen\b|\bwhite ferns\b/i.test(value);
-}
-
-function eligible(teams) {
-  const normalized = teams.map(cleanTeam);
-  return normalized.length === 2 && normalized.every((team) => INTERNATIONAL_TEAMS.has(team)) &&
-    normalized.some((team) => TRACKED_TEAMS.has(team));
 }
 
 function formatScore(runs, wickets, declared = false) {
@@ -295,10 +277,12 @@ function ecbFixtures(records) {
 }
 
 function dedupe(fixtures) {
-  return [...new Map(fixtures.map((fixture) => [
-    `${fixture.teams.join("|")}|${fixture.start}|${fixture.women}`,
-    fixture,
-  ])).values()].sort((a, b) => new Date(a.start) - new Date(b.start));
+  const byKey = new Map();
+  for (const fixture of fixtures) {
+    const key = `${fixture.teams.map(cleanTeam).sort().join("|")}|${fixture.startDate || localDatePart(fixture.start)}|${fixture.women}`;
+    if (!byKey.has(key)) byKey.set(key, fixture);
+  }
+  return [...byKey.values()].sort((a, b) => new Date(a.start) - new Date(b.start));
 }
 
 function fixtureEndTime(fixture) {
@@ -338,7 +322,7 @@ function buildCalendar(fixtures, now = new Date()) {
         fixture.result && `Result: ${fixture.result}`,
         fixture.scores?.length && `Scores: ${fixture.scores.join("; ")}`,
         fixture.series && `Series: ${fixture.series}`,
-        `Official board source: ${fixture.sourceUrl}`,
+        `Source: ${fixture.sourceUrl}`,
       ].filter(Boolean).join("\n");
       events.push(eventLines({
         uid: `${fixture.id}-result@ical.ndrwstn.github.io`,
@@ -365,7 +349,8 @@ function buildCalendar(fixtures, now = new Date()) {
         fixture.series && `Series: ${fixture.series}`,
         "Scheduled day estimate; actual play may change due to weather, light, or match conditions.",
         "Times use the board's scheduled match start where provided.",
-        `Official board source: ${fixture.sourceUrl}`,
+        fixture.hoursOfPlay && `Hours of play: ${fixture.hoursOfPlay}`,
+        `Source: ${fixture.sourceUrl}`,
       ].filter(Boolean).join("\n");
       events.push(eventLines({
         uid: `${fixture.id}-day-${day}@ical.ndrwstn.github.io`,
@@ -382,16 +367,39 @@ function buildCalendar(fixtures, now = new Date()) {
   return serialize(calendarLines({ prodid: "-//ndrwstn//ICC Test Cricket//EN", name: "ICC Test Cricket", events }));
 }
 
-export async function buildIccTestCricketCalendar({ now = new Date() } = {}) {
-  const [caHome, ecbRecords] = await Promise.all([fetchHtml(CA_HOME), fetchEcbFixtureRecords(now)]);
+async function loadCaFixtures() {
+  const caHome = await fetchHtml(CA_HOME);
   const caUrls = caSeriesUrls(caHome);
   if (!caUrls.length) throw new Error("Cricket Australia no longer exposed Test series links on its public schedule page.");
   const caPages = await Promise.all(caUrls.map(async (url) => ({ url, html: await fetchHtml(url) })));
-  const ca = caPages.flatMap(({ url, html }) => caFixtures(caFixtureData(html), url));
-  const ecb = ecbFixtures(ecbRecords);
-  const fixtures = dedupe([...ca, ...ecb]).filter((fixture) => isFixtureVisible(fixture, now));
-  console.log(`Official board discovery: Cricket Australia ${ca.length} Tests; ECB ${ecb.length} Tests; ${fixtures.length} selected.`);
-  if (!fixtures.length) throw new Error("Official board sources produced no upcoming eligible Tests; refusing to overwrite the existing calendar.");
+  return caPages.flatMap(({ url, html }) => caFixtures(caFixtureData(html), url));
+}
+
+async function loadEcbFixtures(now) {
+  return ecbFixtures(await fetchEcbFixtureRecords(now));
+}
+
+async function loadEspnFixtures(now) {
+  return espnFixtures(await fetchEspnFixtureRecords({ now }));
+}
+
+export async function buildIccTestCricketCalendar({ now = new Date() } = {}) {
+  const sources = [
+    { name: "Cricket Australia", load: () => loadCaFixtures() },
+    { name: "ECB", load: () => loadEcbFixtures(now) },
+    { name: "ESPN", load: () => loadEspnFixtures(now) },
+  ];
+  const results = await Promise.allSettled(sources.map((source) => source.load()));
+  const collected = results.map((result, index) => {
+    if (result.status === "fulfilled") return result.value;
+    const reason = result.reason?.message || String(result.reason);
+    console.warn(`ICC source ${sources[index].name} failed: ${reason}`);
+    return [];
+  });
+  const [ca, ecb, espn] = collected;
+  const fixtures = dedupe([...ca, ...ecb, ...espn]).filter((fixture) => isFixtureVisible(fixture, now));
+  console.log(`ICC sources: Cricket Australia ${ca.length} Tests; ECB ${ecb.length} Tests; ESPN ${espn.length} Tests; ${fixtures.length} selected.`);
+  if (!fixtures.length) throw new Error("All ICC Test sources failed or produced no upcoming eligible Tests; refusing to overwrite the existing calendar.");
   return { calendar: buildCalendar(fixtures, now), fixtures };
 }
 
